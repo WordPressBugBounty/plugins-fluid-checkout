@@ -5325,6 +5325,174 @@ msgstr ""
 "ಸಕ್ರಿಯಗೊಳಿಸುವವರೆಗೆ ಕೂಪನ್ ವಿಭಾಗವು ಕಾರ್ಟ್ ಪುಟದಲ್ಲಿ ಗೋಚರಿಸುವುದಿಲ್ಲ. <a "
 "href=\"%s\">WooCommerce ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಕೂಪನ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "ಸೈಡ್ ಕಾರ್ಟ್"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "ಸೈಡ್ ಕಾರ್ಟ್ ಡ್ರಾಯರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce ನಿಂದ ಮತ್ತು ಪ್ರಸ್ತುತ ಸಕ್ರಿಯವಾಗಿರುವ ಥೀಮ್‌ನಿಂದ ಮಿನಿ ಕಾರ್ಟ್ ಅನ್ನು "
+"ಪರದೆಯ ಬದಿಯಿಂದ ಸ್ಲೈಡ್ ಮಾಡುವ ಡ್ರಾಯರ್‌ನೊಂದಿಗೆ ಬದಲಾಯಿಸುತ್ತದೆ. ಕಾರ್ಟ್, ಚೆಕ್‌ಔಟ್, "
+"ಧನ್ಯವಾದ ಅಥವಾ ಆರ್ಡರ್ ಪೇ ಪುಟಗಳಿಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "ಹೆಚ್ಚಿನ ಆಯ್ಕೆಗಳನ್ನು ನೋಡಲು ಸೈಡ್ ಕಾರ್ಟ್ ಡ್ರಾಯರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ."
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "ಸ್ಥಾನ"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"ಸೈಡ್ ಕಾರ್ಟ್ ಡ್ರಾಯರ್ ಪರದೆಯ ಯಾವ ಬದಿಯಿಂದ ಜಾರುತ್ತದೆ ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಎಡದಿಂದ "
+"ಬಲಕ್ಕೆ ಮತ್ತು ಬಲದಿಂದ ಎಡಕ್ಕೆ ಭಾಷೆಗಳಿಗೆ ಒಂದೇ ಬದಿಯನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "ಸರಿ"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "ಎಡಕ್ಕೆ"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"ಡೆಸ್ಕ್‌ಟಾಪ್ ಸಾಧನಗಳಲ್ಲಿ ಕಾರ್ಟ್‌ಗೆ ಉತ್ಪನ್ನವನ್ನು ಸೇರಿಸಿದ ನಂತರ ಸೈಡ್ ಕಾರ್ಟ್ "
+"ತೆರೆಯಿರಿ."
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"ಟ್ಯಾಬ್ಲೆಟ್‌ಗಳು ಮತ್ತು ದೊಡ್ಡ ಪರದೆಗಳಲ್ಲಿ, ಪುಟದ ಪಕ್ಕದಲ್ಲಿ ಡ್ರಾಯರ್ ತೆರೆಯುತ್ತದೆ "
+"ಇದರಿಂದ ಖರೀದಿದಾರರು ಬ್ರೌಸ್ ಮಾಡುವುದನ್ನು ಮುಂದುವರಿಸಬಹುದು. ಫೋನ್‌ಗಳು ಮತ್ತು ಇತರ "
+"ಕಿರಿದಾದ ಪರದೆಗಳನ್ನು ಸೇರಿಸಲು ಕೆಳಗಿನ ಆಯ್ಕೆಯನ್ನು ಬಳಸಿ."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ತೆರೆಯಿರಿ"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"ಫೋನ್‌ಗಳು ಮತ್ತು ಇತರ ಕಿರಿದಾದ ಪರದೆಗಳಲ್ಲಿ, ಡ್ರಾಯರ್ ಪೂರ್ಣ ಪರದೆಯನ್ನು ಆವರಿಸುತ್ತದೆ. "
+"ಮೇಲಿನ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ ಮಾತ್ರ ಲಭ್ಯವಿರುತ್ತದೆ."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "ಮೊಬೈಲ್ ಸಾಧನಗಳಲ್ಲಿ ಕಾರ್ಟ್‌ಗೆ ಉತ್ಪನ್ನವನ್ನು ಸೇರಿಸಿದ ನಂತರ ಸೈಡ್ ಕಾರ್ಟ್ ತೆರೆಯಿರಿ."
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "ತೇಲುವ ಬಟನ್"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"ಸೈಡ್ ಕಾರ್ಟ್ ತೆರೆಯುವ ಫ್ಲೋಟಿಂಗ್ ಬಟನ್ ಅನ್ನು ಎಲ್ಲಿ ಪ್ರದರ್ಶಿಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ. "
+"ಪ್ರಸ್ತುತ ಸಕ್ರಿಯವಾಗಿರುವ ಥೀಮ್ ಅದರ ಹೆಡರ್‌ನಲ್ಲಿ ಕಾರ್ಟ್ ಬಟನ್ ಅನ್ನು "
+"ಪ್ರದರ್ಶಿಸದಿದ್ದಾಗ ಉಪಯುಕ್ತವಾಗಿದೆ."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "ಕೆಳಗಿನ ಬಲಭಾಗ"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "ಕೆಳಗಿನ ಎಡಭಾಗ"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ಮೇಲಿನ ಬಲಭಾಗ"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ಮೇಲಿನ ಎಡಭಾಗ"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"ಸೈಡ್ ಕಾರ್ಟ್‌ನಲ್ಲಿ ಕೂಪನ್ ಕೋಡ್‌ಗಳ ವಿಭಾಗವು ಎಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳಬೇಕೆಂದು ಆರಿಸಿ. "
+"WooCommerce ನಲ್ಲಿ ಕೂಪನ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "ಕಾರ್ಟ್ ಐಟಂಗಳ ನಂತರ"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "ಸೈಡ್ ಕಾರ್ಟ್ ಅಡಿಟಿಪ್ಪಣಿಯಲ್ಲಿ"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+"ಸೈಡ್ ಕಾರ್ಟ್‌ನಲ್ಲಿ ಕ್ರಾಸ್-ಸೆಲ್ಸ್ ವಿಭಾಗವು ಎಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ ಎಂಬುದನ್ನು "
+"ಆರಿಸಿ."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "ಕಾರ್ಟ್ ಬಟನ್ ವೀಕ್ಷಿಸಿ"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"ಸೈಡ್ ಕಾರ್ಟ್ ಅಡಿಟಿಪ್ಪಣಿಯಲ್ಲಿ ವ್ಯೂ ಕಾರ್ಟ್ ಬಟನ್ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆಯೇ ಮತ್ತು "
+"ಚೆಕ್ಔಟ್ ಬಟನ್‌ನೊಂದಿಗೆ ಅದನ್ನು ಹೇಗೆ ಹಾಕಲಾಗಿದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸಿ."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "ಅಕ್ಕಪಕ್ಕದಲ್ಲಿ"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ಜೋಡಿಸಲಾಗಿದೆ"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"ಸೈಡ್‌ಬಾರ್‌ಗೆ ವಿಜೆಟ್ ಸೇರಿಸದ ಹೊರತು, 1 ಕಾಲಮ್ ವಿನ್ಯಾಸವನ್ನು ಹೊಂದಿರುವ ಸ್ಪ್ಲಿಟ್ "
+"ಟೆಂಪ್ಲೇಟ್ ಅನ್ನು ದ್ವಿತೀಯ ಕಾಲಮ್ ಇಲ್ಲದೆ ತೋರಿಸಲಾಗುತ್ತದೆ. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">ಟ್ರಸ್ಟ್ ಬ್ಯಾಡ್ಜ್‌ಗಳನ್ನು</a> "
+"ಸಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು <a href=\"%2$s\">ಗೋಚರತೆ &gt; ವಿಜೆಟ್‌ಗಳಿಂದ</a> "
+"ವಿಜೆಟ್‌ಗಳನ್ನು ಸೇರಿಸಿ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "ದಯವಿಟ್ಟು ನಕ್ಷೆಯಲ್ಲಿ ವಿತರಣಾ ಸ್ಥಳವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

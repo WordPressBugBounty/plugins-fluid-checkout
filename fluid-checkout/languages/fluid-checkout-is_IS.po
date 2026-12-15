@@ -5300,6 +5300,169 @@ msgstr ""
 "á körfusíðunni fyrr en afsláttarmiðar eru virkjaðir. <a "
 "href=\"%s\">Virkjaðu afsláttarmiða í stillingum WooCommerce</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Hliðarvagn"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Virkja hliðarkörfuskúffuna"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Skiptir út litlu körfunni úr WooCommerce og úr virka þemanu fyrir skúffu "
+"sem rennur inn frá hlið skjásins. Á ekki við um körfu-, greiðslu-, þakkar- "
+"eða greiðslusíður pantana."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Virkjaðu hliðarkörfuskúffuna til að sjá fleiri valkosti"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Staða"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Veldu frá hvaða hlið skjásins hliðarkörfuskúffan rennur inn. Sama hliðin er "
+"notuð fyrir tungumál sem eru skrifuð frá vinstri til hægri og hægri til "
+"vinstri."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Hægri"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Vinstri"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Bæta í körfu"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "Opnaðu hliðarkörfuna eftir að þú hefur bætt vöru í körfuna á borðtölvum"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Á spjaldtölvum og stærri skjám opnast skúffan við hliðina á síðunni svo "
+"kaupendur geti haldið áfram að vafra. Notaðu valkostinn hér að neðan til að "
+"taka með síma og aðra þrönga skjái."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Opið einnig í farsíma"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Í símum og öðrum þröngum skjám nær skúffan yfir allan skjáinn. Aðeins í "
+"boði þegar stillingin hér að ofan er virk."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "Opnaðu hliðarkörfuna eftir að þú hefur bætt vöru í körfuna í snjalltækjum"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Fljótandi hnappur"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Veldu hvar á að birta fljótandi hnapp sem opnar hliðarkörfuna. Gagnlegt "
+"þegar virka þemað birtir ekki körfuhnapp í hausnum."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Neðst til hægri"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Neðst til vinstri"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Efst til hægri"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Efst til vinstri"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Veldu hvar afsláttarkóðahlutinn birtist í hliðarkörfunni. Á aðeins við "
+"þegar afsláttarmiðar eru virkir í WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Eftir körfuvörurnar"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Í hliðarkörfufótnum"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Veldu hvar krosssöluhlutinn birtist í hliðarkörfunni."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Skoða körfuhnappinn"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Stjórnaðu hvort hnappurinn „Skoða körfu“ birtist í hliðarfót körfunnar og "
+"hvernig hann birtist með hnappinum „Greiða“."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Hlið við hlið"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Staflað"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Skipt sniðmát með einum dálki birtist án aukadálks nema búnaður sé bætt við "
+"hliðarstikuna. Virkjaðu <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">traustmerki</a> og bættu við "
+"búnaði undir <a href=\"%2$s\">Útlit &gt; Búnaður</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Veldu afhendingarstað á kortinu."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

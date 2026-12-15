@@ -5393,6 +5393,169 @@ msgstr ""
 "на страници корпе док се купони не омогуће. <a href=\"%s\">Омогућите купоне "
 "у подешавањима WooCommerce-а</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Бочна колица"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Омогући бочну фиоку колица"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Замењује мини корпу из WooCommerce-а и из тренутно активне теме фиоком која "
+"се увлачи са стране екрана. Не односи се на корпу, страницу за плаћање, "
+"захвалницу или страницу за плаћање поруџбине."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Омогућите бочну фиоку колица да бисте видели више опција"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Позиција"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Изаберите са које стране екрана ће се увући бочна фиока колица. Иста страна "
+"се користи за језике који се пишу слева надесно и здесна налево."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Десно"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Лево"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Додај у корпу"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "Отворите бочну корпу након додавања производа у корпу на десктоп уређајима"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"На таблетима и већим екранима, фиока се отвара поред странице тако да купци "
+"могу да наставе са прегледањем. Користите опцију испод да бисте укључили "
+"телефоне и друге уређаје са уским екранима."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Отворено и на мобилном телефону"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"На телефонима и другим уређајима са уским екранима, фиока покрива цео "
+"екран. Доступно је само када је омогућено горе наведено подешавање."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "Отворите бочну корпу након додавања производа у корпу на мобилним уређајима"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Плутајуће дугме"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Изаберите где да се прикаже плутајуће дугме које отвара бочну корпу. "
+"Корисно када тренутно активна тема не приказује дугме за корпу у свом "
+"заглављу."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Доле десно"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Доле лево"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Горе десно"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Горе лево"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Изаберите где ће се одељак са купонима приказивати у бочној корпи. "
+"Примењује се само када су купони омогућени у WooCommerce-у."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Након артикала у корпи"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "У подножју бочне корпе"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Изаберите где ће се одељак за унакрсну продају појављивати у бочној корпи."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Дугме „Прикажи корпу“"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Контролишите да ли се дугме „Прикажи корпу“ појављује у подножју бочне "
+"стране корпе и како је распоређено са дугметом „Наплати“."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Један поред другог"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Наслојено"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Подељени шаблон са распоредом од 1 колоне се приказује без секундарне "
+"колоне, осим ако се виџет не дода у бочну траку. Омогућите <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">значке поверења</a> и додајте "
+"виџете из <a href=\"%2$s\">Изглед &gt; Виџети</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Молимо вас да изаберете локацију за испоруку на мапи."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

@@ -5301,6 +5301,173 @@ msgstr ""
 "ส่วนของรหัสส่วนลดจะไม่ปรากฏในหน้าตะกร้าสินค้าจนกว่าจะเปิดใช้งานรหัสส่วนลด "
 "<a href=\"%s\">โปรดเปิดใช้งานรหัสส่วนลดในการตั้งค่า WooCommerce</a>"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "รถเข็นข้าง"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "เปิดใช้งานลิ้นชักรถเข็นด้านข้าง"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"แทนที่ตะกร้าสินค้าขนาดเล็กจาก WooCommerce "
+"และธีมที่ใช้งานอยู่ปัจจุบันด้วยแถบเลื่อนที่เลื่อนเข้ามาจากด้านข้างของหน้าจอ "
+"ไม่สามารถใช้ได้กับหน้าตะกร้าสินค้า หน้าชำระเงิน หน้าขอบคุณ "
+"หรือหน้าชำระเงินค่าสินค้า"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "เปิดใช้งานลิ้นชักด้านข้างเพื่อดูตัวเลือกเพิ่มเติม"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "ตำแหน่ง"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"เลือกด้านใดด้านหนึ่งของหน้าจอที่ลิ้นชักด้านข้างจะเลื่อนเข้ามา "
+"ด้านเดียวกันนี้ใช้สำหรับภาษาที่เขียนจากซ้ายไปขวาและจากขวาไปซ้าย"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "ขวา"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "ซ้าย"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "เพิ่มลงในตะกร้า"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"บนอุปกรณ์เดสก์ท็อป "
+"ให้เปิดตะกร้าสินค้าด้านข้างหลังจากเพิ่มสินค้าลงในตะกร้าแล้ว"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"บนแท็บเล็ตและหน้าจอขนาดใหญ่ "
+"แถบเลื่อนจะเปิดออกด้านข้างของหน้าเว็บเพื่อให้ผู้ซื้อสามารถเลือกดูสินค้าต่อไป"
+"ได้ หากต้องการใช้งานกับโทรศัพท์และหน้าจอแคบอื่นๆ โปรดใช้ตัวเลือกด้านล่าง"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "เปิดใช้งานบนมือถือได้เช่นกัน"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"บนโทรศัพท์และหน้าจอแคบอื่นๆ แถบเมนูจะครอบคลุมเต็มหน้าจอ "
+"(ใช้งานได้เฉพาะเมื่อเปิดใช้งานการตั้งค่าด้านบนเท่านั้น)"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "บนอุปกรณ์มือถือ ให้เปิดตะกร้าสินค้าด้านข้างหลังจากเพิ่มสินค้าลงในตะกร้าแล้ว"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "ปุ่มลอย"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"เลือกตำแหน่งที่จะแสดงปุ่มลอยที่เปิดตะกร้าสินค้าด้านข้าง "
+"มีประโยชน์เมื่อธีมที่ใช้งานอยู่ปัจจุบันไม่แสดงปุ่มตะกร้าสินค้าในส่วนหัว"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "มุมล่างขวา"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "มุมล่างซ้าย"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "มุมบนขวา"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "มุมบนซ้าย"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"เลือกตำแหน่งที่จะแสดงส่วนรหัสคูปองในตะกร้าสินค้าด้านข้าง "
+"ใช้ได้เฉพาะเมื่อเปิดใช้งานคูปองใน WooCommerce เท่านั้น"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "หลังจากเลือกสินค้าในตะกร้าแล้ว"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "ในส่วนท้ายของตะกร้าสินค้าด้านข้าง"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "เลือกตำแหน่งที่จะแสดงส่วนสินค้าแนะนำเพิ่มเติมในตะกร้าสินค้าด้านข้าง"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "ปุ่มดูตะกร้าสินค้า"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"ควบคุมว่าปุ่ม &quot;ดูตะกร้าสินค้า&quot; "
+"จะปรากฏในส่วนท้ายของตะกร้าสินค้าด้านข้างหรือไม่ "
+"และจะจัดวางอย่างไรเมื่อแสดงร่วมกับปุ่ม &quot;ชำระเงิน&quot;"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "เคียงข้างกัน"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ซ้อนกัน"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"เทมเพลตแบบแบ่งหน้าจอที่มีเลย์เอาต์ 1 คอลัมน์ จะแสดงผลโดยไม่มีคอลัมน์รอง "
+"เว้นแต่จะมีการเพิ่มวิดเจ็ตลงในแถบด้านข้าง เปิดใช้ <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">งานตราสัญลักษณ์ความ</a> "
+"น่าเชื่อถือและเพิ่มวิดเจ็ตได้จาก <a href=\"%2$s\">เมนู ลักษณะที่ปรากฏ &gt; "
+"วิดเจ็ต</a>"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "โปรดเลือกสถานที่จัดส่งบนแผนที่"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

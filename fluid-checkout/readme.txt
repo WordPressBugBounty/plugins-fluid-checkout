@@ -3,8 +3,8 @@ Contributors: diegoversiani
 Tags: woocommerce, checkout, woocommerce checkout, one page checkout, multi-step checkout
 Requires PHP: 7.4
 Requires at least: 6.5
-Tested up to: 7.1
-Stable tag: 5.0.1
+Tested up to: 7.2
+Stable tag: 5.1.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -27,8 +27,7 @@ Trusted by thousands of active WooCommerce sites.
 
 Try the checkout yourself before you install:
 
-* [Fluid Checkout Lite demo: the free checkout](https://demos.fluidcheckout.com/multi-step/cart/?add-to-cart=14&quantity=2)
-* [Fluid Checkout PRO demo: cart, checkout and thank you pages](https://demos.fluidcheckout.com/pro/?add-to-cart=14&quantity=2)
+* [Fluid Checkout PRO demo: cart, checkout and thank you pages](https://demos.fluidcheckout.com)
 
 = Why use Fluid Checkout =
 
@@ -107,6 +106,8 @@ Fluid Checkout PRO is a single plugin with everything for your checkout: all fea
 
 * **Optimized cart page and edit cart at checkout**: Cart contents and totals update automatically, with no "Update cart" button. Mobile friendly quantity buttons, inline stock messages, cross sells and a layout that matches your checkout. Customers can also change quantities or remove products right on the checkout page, so you might even skip the cart page.
 
+* **Side cart drawer**: Shoppers open the cart from the site header without leaving the page they are on. They can review items, apply coupon codes, and go to checkout from a drawer that matches your checkout design. Optionally open the drawer right after a product is added to the cart.
+
 * **Design templates and layouts**: Choose the Classic, Boxed, Split or Minimalist design. Use a 1 column or 2 column layout, show the order summary at the top on mobile, and switch to a breadcrumbs style progress bar that shows each step name.
 
 * **Checkout design customization without code**: Use the Design editor to change colors, styles for buttons and form fields and more from the settings page, with a live preview. No custom CSS or theme code required.
@@ -131,7 +132,7 @@ Fluid Checkout PRO is a single plugin with everything for your checkout: all fea
 
 [See all Fluid Checkout PRO features](https://fluidcheckout.com/)
 
-[Try the Fluid Checkout PRO demo](https://demos.fluidcheckout.com/pro/?add-to-cart=14&quantity=2)
+[Try the Fluid Checkout PRO demo](https://demos.fluidcheckout.com)
 
 
 == Fully Customizable ==
@@ -397,16 +398,50 @@ Fluid Checkout Lite users can get help on our [support page](https://fluidchecko
 
 == Screenshots ==
 
-1. Step 1 - Contact: Email, account creation and newsletter sign-up
-2. Step 2 - Shipping: Shipping address, shipping method, additional order notes
-3. Step 3 - Billing: Billing address and company information
-4. Step 4 - Payment: Payment options and discounts
-5. Single Step: All fields are displayed in one single step.
-6. Settings: Multi-step or single-step layout, choose a logo and header color, enable/disable features
-7. Theme Deli: The checkout page looks and feels like your website, even with highly styled themes
+1. Multi-step checkout that guides shoppers one step at a time: contact, shipping, payment.
+2. The same checkout on a phone.
+3. The same Boxed checkout running on the Flatsome theme, with the theme's header, fonts, form fields, and buttons.
+4. Change the layout and design from WP Admin with a live preview. No code needed.
+5. Payment step with the coupon field tucked away, so shoppers aren't sent off hunting for codes.
+6. One-page checkout, with every section on a single page.
+7. Shipping step with shipping methods before the address, and earlier steps available to review.
+8. Fields are checked as they are filled in, with feedback when something needs attention.
+9. Show trust badges in the checkout header, next to the order summary, and payment logos below the Place order button.
 
 
 == Changelog ==
+
+= 5.1.0 - 2026-12-14 =
+
+* Bump tested up to WordPress 7.2 and WooCommerce 11.4
+* Added: Support for side cart feature (PRO feature).
+* Added: Compatibility with theme Synex.
+* Added: Compatibility with plugin GLS for WooCommerce (by GLS).
+* Added: Compatibility with plugin Helcim Commerce for WooCommerce.
+* Added: Compatibility with plugin WCFM - WooCommerce Multivendor Marketplace (by WC Lovers).
+* Improved: Compatibility with plugin Klarna Payments for WooCommerce 4.14.
+* Improved: Coupon code messages at checkout, including on block themes and with the Astra, Neve, and Woodmart themes.
+* Improved: Show the `not-allowed` cursor on links and buttons that do nothing in the live preview.
+* Improved: Keep the page content in place in the live preview when switching between pages with and without a scrollbar.
+* Improved: Turn off the highlighted background for billing and shipping address sections by default.
+* Improved: Show a short inline notice under the Design template options when Split and 1 column are selected, with links to trust badges and widgets. Hide the notice when trust badge widget areas are enabled and sidebars already have widgets.
+* Fixed: Compatibility with theme Twenty Twenty-Four. Fix select fields height and extra spacing at checkout, missing spacing above the search field of open select fields, and the order summary Continue button style on mobile.
+* Fixed: Compatibility with theme Twenty Twenty-One. Checkout radio buttons and checkboxes.
+* Fixed: Compatibility with theme Woodmart. Prevent the sticky order summary from briefly sitting under the theme header while scrolling when the site header is shown at checkout.
+* Fixed: Coupon code Apply button overflowing the coupon code field when the form field height is changed in the design editor (PRO feature).
+* Fixed: Two error messages shown below the same checkout field when placing the order fails.
+* Fixed: Saved addresses and other values filled by the page being copied to other fields after the live preview reloads.
+* Fixed: Keep the country and state selected in the live preview after it reloads.
+* Fixed: Background of the guest checkout section separator not matching the background behind it with some design templates and themes.
+* Fixed: Duplicate "Enter your address to view shipping options" message on the cart page when no address is entered yet.
+* Fixed: Coupon code field includes an autocomplete attribute so browser form checks no longer flag the field.
+* Fixed: State and country fields rendered as a hidden input no longer use a label `for` attribute that points at that hidden input. The label is restored when the state field becomes a text box or dropdown.
+* Fixed: Address fields filled by autofill being cleared while the checkout is updating, or not triggering a checkout update.
+* Fixed: Google API key field squeezed to a tiny width on the Address autocomplete settings when the admin language uses longer button labels.
+* Fixed: Extra processing on every option read on the site caused by settings profiles.
+* Fixed: Shipping and billing postcode no longer cleared by a raced checkout update, which could save the order with zero tax while the ZIP still appeared on the order address.
+* Fixed: Fatal error caused by infinite recursion when flushing the object cache while another plugin translates strings using saved options.
+* Fixed: Selected shipping method not shown in the order summary and review text with plugins that use custom keys for shipping packages.
 
 = 5.0.1 - 2026-11-18 =
 
@@ -468,25 +503,5 @@ Fluid Checkout Lite users can get help on our [support page](https://fluidchecko
 * Removed: Option to disable the integrated coupon code section. It is always enabled when WooCommerce coupons are available.
 * Removed: Option `fc_local_pickup_display_clear_shipping_methods_button` not relevant for new Local Pickup feature.
 * Removed: Option to prevent automatic selection of the first shipping method. Use the filter `fc_prevent_shipping_method_autoselect` to prevent it with code.
-
-= 4.2.8 - 2026-10-26 =
-
-* Added checks whether the plugin is active before loading it, preparing for the upcoming release of Lite and PRO 5.0.
-
-= 4.2.7 - 2026-08-19 =
-
-* Bump tested up to WordPress 7.1+
-* Added: Compatibility with theme Sober (by Uixthemes).
-* Added: Compatibility with plugin CartFlows.
-* Fixed: Clear the state field when the country changes, so a state code from the previous country is not reused by mistake.
-* Fixed: Keep the selected country and state after a page refresh when address fields are re-initialized.
-* Fixed: TomSelect fields not changing value when pressing TAB after pre-selecting options using the keyboard arrow keys.
-* Fixed: Error when updating checkout before international phone utils finish loading, when that PRO feature is enabled.
-* Fixed: Fatal error when opening the WordPress block editor with WooCommerce Stripe active, caused by checking shipping needs while the cart is not available.
-
-= 4.2.6 - 2026-07-28 =
-
-* Bump tested up to upcoming WooCommerce 11.0.0 (RC).
-* Fixed: JavaScript error that could stop checkout updates and shipping totals from refreshing.
 
 [See complete changelog](https://fluidcheckout.com/docs/changelog-fluid-checkout/)

@@ -5345,6 +5345,175 @@ msgstr ""
 "قوزغىتىلمىغۇچە سېۋەت بېتىدە كۆرۈنمەيدۇ. <a href=\"%s\">WooCommerce "
 "تەڭشەكلىرىدە چەكلىمە كودلىرىنى قوزغىتىڭ</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "يان تەرەپتىكى ھارۋا"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "يان تەرەپتىكى ھارۋا تارتمىسىنى قوزغىتىش"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce دىكى ۋە ھازىر ئاكتىپ بولغان تېمىدىكى كىچىك سېۋەتنى ئېكراننىڭ "
+"يان تەرىپىدىن سىيرىلىپ كىرىدىغان تارتما بىلەن ئالماشتۇرىدۇ. سېۋەت، پۇل "
+"تۆلەش، رەھمەت ياكى زاكاز ھەققى بەتلىرىگە ماس كەلمەيدۇ."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "تېخىمۇ كۆپ تاللاشلارنى كۆرۈش ئۈچۈن يان تەرەپتىكى ھارۋا تارتمىسىنى قوزغىتىڭ"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "ئورنى"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"يان تەرەپتىكى سېۋەت تارتمىسىنىڭ ئېكراننىڭ قايسى تەرىپىدىن "
+"سىيرىلىدىغانلىقىنى تاللاڭ. سولدىن ئوڭغا ۋە ئوڭدىن سولغا يېزىلىدىغان تىللار "
+"ئۈچۈن ئوخشاش تەرەپ ئىشلىتىلىدۇ."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "ئوڭ"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "سول"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "سېۋەتكە قوشۇش"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"ئۈستەل يۈزى ئۈسكۈنىلىرىدە مەھسۇلاتنى سېۋەتكە قوشقاندىن كېيىن يان سېۋەتنى "
+"ئېچىڭ"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"تاختا كومپيۇتېر ۋە چوڭ ئېكرانلاردا، تور بەتنىڭ يېنىغا تارتما ئېچىلىدۇ، شۇڭا "
+"خېرىدارلار تور كۆرۈشنى داۋاملاشتۇرالايدۇ. تېلېفون ۋە باشقا تار ئېكرانلارنى "
+"قوشۇش ئۈچۈن تۆۋەندىكى تاللاشنى ئىشلىتىڭ."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "يانفوندا ئېچىش"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"تېلېفونلار ۋە باشقا تار ئېكرانلاردا، بۇ تارتما پۈتۈن ئېكراننى قاپلايدۇ. "
+"پەقەت يۇقىرىدىكى تەڭشەك قوزغىتىلغاندىلا ئىشلىتىشكە بولىدۇ."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "يانفونلاردا مەھسۇلاتنى سېۋەتكە قوشقاندىن كېيىن يان سېۋەتنى ئېچىڭ"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "لەيلىمە كۇنۇپكىسى"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"يان تەرەپتىكى سېۋەتنى ئاچىدىغان لەيلىمە كۇنۇپكىنى قەيەردە كۆرسىتىشنى "
+"تاللاڭ. ھازىر ئاكتىپ تېما ئۆزىنىڭ باشلىقىدا سېۋەت كۇنۇپكىسىنى كۆرسەتمىگەندە "
+"پايدىلىق."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "ئاستىنقى ئوڭ تەرەپ"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "ئاستىنقى سول"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ئۈستۈنكى ئوڭ تەرەپ"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ئۈستۈنكى سول"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"يان سېۋەتتە كۇپون كودلىرى بۆلىكىنىڭ قەيەردە كۆرسىتىلىدىغانلىقىنى تاللاڭ. "
+"پەقەت WooCommerce دا كۇپونلار قوزغىتىلغاندىلا قوللىنىلىدۇ."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "سېۋەت بۇيۇملىرىدىن كېيىن"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "يان تەرەپتىكى ھارۋا ئاستى تەرىپىدە"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+"يان تەرەپتىكى سېۋەتتە ئۆزئارا سېتىش بۆلىكىنىڭ قەيەردە كۆرسىتىلىدىغانلىقىنى "
+"تاللاڭ."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "سېۋەتنى كۆرۈش كۇنۇپكىسى"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"«سېۋەتنى كۆرۈش» كۇنۇپكىسىنىڭ يان سېۋەت ئاستى تەرىپىدە پەيدا "
+"بولۇش-بولماسلىقىنى ۋە ئۇنىڭ «تۆلەش» كۇنۇپكىسى ئارقىلىق قانداق "
+"ئورۇنلاشتۇرۇلىدىغانلىقىنى كونترول قىلىڭ."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "يانمۇ-يان"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ئۈستى-ئۈستىگە قويۇلغان"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"يان بالداققا ۋىجېت قوشۇلمىغان بولسا، بىر ئىستونلۇق لايىھە بىلەن بۆلۈنگەن "
+"قېلىپ ئىككىنچى ئىستونسىز كۆرسىتىلىدۇ. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">ئىشەنچ بەلگىسىنى</a> قوزغىتىڭ "
+"ۋە <a href=\"%2$s\">كۆرۈنۈش &gt; ۋىجېتلار</a> دىن ۋىجېتلارنى قوشۇڭ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "خەرىتىدىن يەتكۈزۈش ئورنىنى تاللاڭ."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

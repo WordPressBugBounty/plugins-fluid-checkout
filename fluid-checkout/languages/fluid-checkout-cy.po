@@ -5353,6 +5353,176 @@ msgstr ""
 "cwpon yn ymddangos ar dudalen y fasged nes bod cwponau wedi&#39;u galluogi. "
 "<a href=\"%s\">Galluogwch gwponau yng ngosodiadau WooCommerce</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Cart ochr"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Galluogi drôr y cart ochr"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Yn disodli&#39;r drol fach o WooCommerce ac o&#39;r thema sydd ar waith ar "
+"hyn o bryd gyda drôr sy&#39;n llithro i mewn o ochr y sgrin. Nid yw&#39;n "
+"berthnasol i&#39;r tudalennau trol, talu, diolch, na thalu archebion."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Galluogwch y drôr troli ochr i weld mwy o opsiynau"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Safle"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Dewiswch o ba ochr i&#39;r sgrin y mae drôr y trol ochr yn llithro i mewn. "
+"Defnyddir yr un ochr ar gyfer ieithoedd o&#39;r chwith i&#39;r dde a&#39;r "
+"dde i&#39;r chwith."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Dde"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Chwith"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Ychwanegu at y fasged"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Agorwch y fasged ochr ar ôl ychwanegu cynnyrch at y fasged ar ddyfeisiau "
+"bwrdd gwaith"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Ar dabledi a sgriniau mwy, mae&#39;r drôr yn agor wrth ymyl y dudalen fel y "
+"gall siopwyr barhau i bori. Defnyddiwch yr opsiwn isod i gynnwys ffonau a "
+"sgriniau cul eraill."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Ar agor ar ffôn symudol hefyd"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Ar ffonau a sgriniau cul eraill, mae&#39;r drôr yn gorchuddio&#39;r sgrin "
+"lawn. Dim ond ar gael pan fydd y gosodiad uchod wedi&#39;i alluogi."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Agorwch y fasged ochr ar ôl ychwanegu cynnyrch at y fasged ar ddyfeisiau "
+"symudol"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Botwm arnofiol"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Dewiswch ble i arddangos botwm arnofiol sy&#39;n agor y drol ochr. Yn "
+"ddefnyddiol pan nad yw&#39;r thema sydd ar hyn o bryd yn arddangos botwm "
+"trol yn ei phennawd."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Isaf ar y dde"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Chwith isaf"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Uchaf ar y dde"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Chwith uchaf"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Dewiswch ble mae&#39;r adran codau cwpon yn ymddangos yn y fasged ochr. Dim "
+"ond pan fydd cwponau wedi&#39;u galluogi yn WooCommerce y mae&#39;n "
+"berthnasol."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Ar ôl eitemau&#39;r fasged"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Yn nhroedyn y drol ochr"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Dewiswch ble mae&#39;r adran traws-werthu yn ymddangos yn y fasged ochr."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Botwm gweld y fasged"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Rheolwch a yw&#39;r botwm Gweld y fasged yn ymddangos yn nhroedyn ochr y "
+"fasged a sut mae wedi&#39;i osod allan gyda&#39;r botwm Talu."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Ochr yn ochr"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Wedi&#39;i bentyrru"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Mae templed hollt gyda chynllun 1 golofn yn dangos heb yr ail golofn oni "
+"bai bod teclyn yn cael ei ychwanegu at y bar ochr. Galluogwch <a "
+"href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">fathodynnau "
+"ymddiriedaeth</a> ac ychwanegwch declynnau o <a href=\"%2$s\">Ymddangosiad "
+"&gt; Declynnau</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Dewiswch leoliad dosbarthu ar y map."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

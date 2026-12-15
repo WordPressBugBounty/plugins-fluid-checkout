@@ -5302,6 +5302,174 @@ msgstr ""
 "<a href=\"%s\">Vui lòng kích hoạt mã giảm giá trong cài đặt WooCommerce</a> "
 "."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Xe đẩy bên hông"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Kích hoạt ngăn kéo xe đẩy bên hông"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Thay thế giỏ hàng mini của WooCommerce và giao diện hiện tại bằng một ngăn "
+"kéo trượt vào từ cạnh màn hình. Không áp dụng cho các trang giỏ hàng, thanh "
+"toán, cảm ơn hoặc trang trả tiền đơn hàng."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Kích hoạt ngăn kéo bên hông xe đẩy để xem thêm tùy chọn."
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Chức vụ"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Chọn phía nào của màn hình mà ngăn kéo xe đẩy bên hông sẽ trượt vào. Cùng "
+"một phía được sử dụng cho cả ngôn ngữ từ trái sang phải và từ phải sang "
+"trái."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Phải"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Bên trái"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Thêm vào giỏ hàng"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Trên thiết bị máy tính để bàn, hãy mở giỏ hàng bên cạnh sau khi thêm sản "
+"phẩm vào giỏ hàng."
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Trên máy tính bảng và màn hình lớn hơn, ngăn kéo sẽ mở ra bên cạnh trang để "
+"người mua sắm có thể tiếp tục duyệt. Sử dụng tùy chọn bên dưới để bao gồm "
+"điện thoại và các màn hình hẹp khác."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Cũng có thể mở trên thiết bị di động"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Trên điện thoại và các thiết bị có màn hình hẹp khác, ngăn kéo sẽ che phủ "
+"toàn bộ màn hình. Chức năng này chỉ khả dụng khi cài đặt ở trên được bật."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Mở giỏ hàng bên cạnh sau khi thêm sản phẩm vào giỏ hàng trên thiết bị di "
+"động."
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Nút nổi"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Chọn vị trí hiển thị nút nổi mở giỏ hàng bên cạnh. Hữu ích khi giao diện "
+"hiện tại không hiển thị nút giỏ hàng trong phần tiêu đề."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Góc dưới bên phải"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Góc dưới bên trái"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Góc trên bên phải"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Góc trên bên trái"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Chọn vị trí hiển thị mục mã giảm giá trong giỏ hàng bên cạnh. Chỉ áp dụng "
+"khi tính năng mã giảm giá được bật trong WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Sau khi thêm các mặt hàng vào giỏ hàng"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Trong phần chân trang của giỏ hàng"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Chọn vị trí hiển thị mục sản phẩm bán kèm trong giỏ hàng bên cạnh."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Nút xem giỏ hàng"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Tùy chỉnh việc nút &quot;Xem giỏ hàng&quot; có xuất hiện ở chân trang giỏ "
+"hàng bên cạnh hay không và cách bố trí của nó so với nút &quot;Thanh "
+"toán&quot;."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Cạnh nhau"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Xếp chồng"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Mẫu chia đôi với bố cục 1 cột sẽ hiển thị mà không có cột phụ trừ khi bạn "
+"thêm tiện ích vào thanh bên. Bật huy <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">hiệu chứng nhận độ tin cậy</a> "
+"và thêm tiện ích từ <a href=\"%2$s\">Giao diện &gt; Tiện ích</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Vui lòng chọn địa điểm giao hàng trên bản đồ."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

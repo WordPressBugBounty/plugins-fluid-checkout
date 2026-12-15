@@ -5565,6 +5565,175 @@ msgstr ""
 "aparecerá na página do carrinho até que os cupons sejam ativados. <a "
 "href=\"%s\">Ative os cupons nas configurações do WooCommerce</a>."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Carrinho lateral"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Ativar a gaveta lateral do carrinho"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Substitui o mini carrinho do WooCommerce e do tema atualmente ativo por uma "
+"gaveta que desliza lateralmente a partir da borda da tela. Não se aplica às "
+"páginas do carrinho, finalização da compra, agradecimento ou pagamento do "
+"pedido."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Ative a gaveta lateral para ver mais opções"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Cargo"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Selecione de qual lado da tela a gaveta do carrinho lateral se desliza. O "
+"mesmo lado é usado tanto para idiomas que se escrevem da esquerda para a "
+"direita quanto para aqueles que se escrevem da direita para a esquerda."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Certo"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Esquerda"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Adicionar ao carrinho"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Abrir o carrinho lateral após adicionar um produto ao carrinho em "
+"dispositivos de mesa"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Em tablets e telas maiores, a gaveta se abre ao lado da página para que os "
+"compradores possam continuar navegando. Use a opção abaixo para incluir "
+"celulares e outras telas estreitas."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Acesse também pelo celular"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Em celulares e outras telas estreitas, a gaveta ocupa toda a tela. "
+"Disponível apenas quando a configuração acima estiver ativada."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Abrir o carrinho lateral após adicionar um produto ao carrinho em "
+"dispositivos móveis"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Botão flutuante"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Selecione onde exibir um botão flutuante que abre o carrinho lateral. Útil "
+"quando o tema ativo no momento não exibe um botão de carrinho no cabeçalho."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Canto inferior direito"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Canto inferior esquerdo"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Canto superior direito"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Canto superior esquerdo"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Escolha onde a seção de códigos de cupom aparece no carrinho lateral. Isso "
+"só se aplica quando os cupons estão ativados no WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Após os itens do carrinho"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "No rodapé do carrinho lateral"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Escolha onde a seção de vendas cruzadas aparecerá no carrinho lateral."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Botão “Ver carrinho”"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Defina se o botão “Ver carrinho” aparece no rodapé lateral do carrinho e "
+"como ele é posicionado em relação ao botão “Finalizar compra”."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Lado a lado"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Empilhado"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"O modelo dividido com layout de 1 coluna é exibido sem a coluna secundária, "
+"a menos que um widget seja adicionado à barra lateral. Ative <a "
+"href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">emblemas de "
+"confiança</a> e adicione widgets em <a href=\"%2$s\">Aparência > "
+"Widgets</a>."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Selecione um local de entrega no mapa."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

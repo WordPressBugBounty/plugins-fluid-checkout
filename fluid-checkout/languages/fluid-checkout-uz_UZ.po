@@ -5455,6 +5455,176 @@ msgstr ""
 "kupon bo‘limi savat sahifasida ko‘rinmaydi. <a href=\"%s\">WooCommerce "
 "sozlamalarida kuponlarni yoqing</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Yon aravacha"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Yon aravacha tortmasini yoqish"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce’dan va hozirda faol mavzudan mini-savatni ekranning yon "
+"tomonidan suriladigan tortma bilan almashtiradi. Savat, to‘lov, rahmat yoki "
+"buyurtma to‘lovi sahifalariga taalluqli emas."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Ko&#39;proq variantlarni ko&#39;rish uchun yon arava tortmasini yoqing"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Lavozim"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Yon savat tortmasi ekranning qaysi tomonidan sirpanishini tanlang. Xuddi "
+"shu tomon chapdan o&#39;ngga va o&#39;ngdan chapga tillar uchun ishlatiladi."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "O&#39;ng"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Chapga"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Savatchaga qo&#39;shish"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Ish stoli qurilmalarida savatga mahsulot qo&#39;shgandan so&#39;ng, yon "
+"savatni oching"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Planshetlar va katta ekranlarda, xaridorlar ko&#39;rib chiqishda davom "
+"etishlari uchun tortma sahifaning yonida ochiladi. Telefonlar va boshqa tor "
+"ekranlarni qo&#39;shish uchun quyidagi variantdan foydalaning."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Mobil qurilmada ham ochish"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Telefonlar va boshqa tor ekranlarda tortma butun ekranni qoplaydi. Faqat "
+"yuqoridagi sozlama yoqilgan bo&#39;lsagina mavjud."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Mobil qurilmalarda savatga mahsulot qo&#39;shgandan so&#39;ng, yon savatni "
+"oching"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Suzuvchi tugma"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Yon savatni ochadigan suzuvchi tugmani qayerda ko&#39;rsatishni tanlang. "
+"Hozirgi faol mavzu sarlavhasida savat tugmasi ko&#39;rsatilmaganda foydali."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Pastki o&#39;ng"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Pastki chap"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Yuqori o&#39;ng"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Yuqori chap"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Yon savatda kupon kodlari bo&#39;limi qayerda ko&#39;rsatilishini tanlang. "
+"Faqat WooCommerce’da kuponlar yoqilgan bo&#39;lsa amal qiladi."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Savatdagi narsalardan keyin"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Yon aravachaning pastki qismida"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+"Yon savatda o&#39;zaro savdo bo&#39;limi qayerda paydo bo&#39;lishini "
+"tanlang."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Savatni ko&#39;rish tugmasi"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"&quot;Savatni ko&#39;rish&quot; tugmasi yon savat pastki qismida paydo "
+"bo&#39;lishini va uning &quot;To&#39;lov&quot; tugmasi bilan qanday "
+"joylashtirilishini boshqaring."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Yonma-yon"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Ustma-ust joylashtirilgan"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Yon panelga vidjet qo&#39;shilmasa, 1 ustunli tartib bilan ajratilgan "
+"shablon ikkilamchi ustunsiz ko&#39;rsatiladi. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">Ishonch nishonlarini</a> yoqing "
+"va <a href=\"%2$s\">Tashqi ko&#39;rinish &gt; Vidjetlar</a> bo&#39;limidan "
+"vidjetlar qo&#39;shing."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Xaritada yetkazib berish joyini tanlang."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

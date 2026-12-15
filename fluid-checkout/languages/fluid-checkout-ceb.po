@@ -5429,6 +5429,175 @@ msgstr ""
 "makita sa panid sa cart hangtod nga ma-enable ang mga coupon. <a "
 "href=\"%s\">I-enable ang mga coupon sa mga setting sa WooCommerce</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Kariton sa kilid"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "I-enable ang side cart drawer"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Ilisan ang mini cart gikan sa WooCommerce ug gikan sa kasamtangang aktibo "
+"nga tema og drawer nga mo-slide gikan sa kilid sa screen. Dili kini magamit "
+"sa mga panid sa cart, checkout, thank you, o order pay."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "I-enable ang side cart drawer aron makakita og dugang mga opsyon"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Posisyon"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Pilia kung asa nga kilid sa screen mosulod ang side cart drawer. Ang "
+"parehas nga kilid gigamit para sa mga pinulongan gikan sa wala ngadto sa "
+"tuo ug tuo ngadto sa wala."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Tuo"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Wala"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Idugang sa kariton"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Ablihi ang side cart human sa pagdugang og produkto sa cart sa mga desktop "
+"device"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Sa mga tablet ug mas dagkong mga screen, ang drawer moabli tupad sa panid "
+"aron ang mga mamalitay makapadayon sa pag-browse. Gamita ang opsyon sa ubos "
+"aron ilakip ang mga telepono ug uban pang pig-ot nga mga screen."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Ablihi usab sa mobile"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Sa mga telepono ug uban pang nipis nga mga screen, ang drawer motabon sa "
+"tibuok screen. Magamit lang kon ang setting sa ibabaw naka-enable."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Ablihi ang side cart human sa pagdugang og produkto sa cart sa mga mobile "
+"device"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Naglutaw nga buton"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Pilia kung asa ipakita ang naglutaw nga buton nga magbukas sa side cart. "
+"Mapuslanon kung ang kasamtangang aktibo nga tema wala magpakita og buton sa "
+"cart sa header niini."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Ubos nga tuo"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Ubos nga wala"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Ibabaw nga tuo"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Ibabaw nga wala"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Pilia kung asa makita ang seksyon sa mga coupon code sa side cart. Magamit "
+"lang kini kung ang mga kupon gi-enable sa WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Human sa mga butang sa kariton"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Sa footer sa kilid sa kariton"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Pilia kung asa makita ang cross-sells section sa side cart."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Buton sa pagtan-aw sa kariton"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Kontrolaha kung ang buton sa View cart makita ba sa footer sa side cart ug "
+"kung giunsa kini pagkahan-ay gamit ang buton sa Checkout."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Magkauban"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Gipatong-patong"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Ang split template nga adunay 1 ka column layout makita nga wala ang "
+"secondary column gawas kung adunay widget nga idugang sa sidebar. I-enable "
+"<a href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">ang trust "
+"badges</a> ug idugang ang mga widget gikan sa <a href=\"%2$s\">Appearance "
+"&gt; Widgets</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Palihug pagpili og lokasyon sa pagpadala sa mapa."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

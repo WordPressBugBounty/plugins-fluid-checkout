@@ -5353,6 +5353,173 @@ msgstr ""
 "కార్ట్ పేజీలో కూపన్ విభాగం కనిపించదు. <a href=\"%s\">WooCommerce "
 "సెట్టింగ్‌లలో కూపన్‌లను ఎనేబుల్ చేయండి</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "సైడ్ కార్ట్"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "సైడ్ కార్ట్ డ్రాయర్‌ను ఎనేబుల్ చేయండి"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce మరియు ప్రస్తుతం యాక్టివ్‌గా ఉన్న థీమ్‌లోని మినీ కార్ట్‌ను, "
+"స్క్రీన్ పక్క నుండి లోపలికి జారే డ్రాయర్‌తో భర్తీ చేస్తుంది. ఇది కార్ట్, "
+"చెక్అవుట్, థ్యాంక్యూ, లేదా ఆర్డర్ పే పేజీలకు వర్తించదు."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "మరిన్ని ఎంపికలను చూడటానికి సైడ్ కార్ట్ డ్రాయర్‌ను ఎనేబుల్ చేయండి"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "స్థానం"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"స్క్రీన్‌కు ఏ వైపు నుండి సైడ్ కార్ట్ డ్రాయర్ లోపలికి జారుతుందో ఎంచుకోండి. "
+"ఎడమ నుండి కుడికి మరియు కుడి నుండి ఎడమకు భాషలకు ఒకే వైపును ఉపయోగిస్తారు."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "కుడి"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "ఎడమవైపు"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "కార్ట్‌కు జోడించండి"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"డెస్క్‌టాప్ పరికరాలలో కార్ట్‌కు ఉత్పత్తిని జోడించిన తర్వాత సైడ్ కార్ట్‌ను "
+"తెరవండి"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"టాబ్లెట్‌లు మరియు పెద్ద స్క్రీన్‌లపై, డ్రాయర్ పేజీ పక్కన తెరుచుకుంటుంది, "
+"తద్వారా కొనుగోలుదారులు బ్రౌజింగ్ కొనసాగించవచ్చు. ఫోన్‌లు మరియు ఇతర సన్నని "
+"స్క్రీన్‌లను చేర్చడానికి దిగువన ఉన్న ఎంపికను ఉపయోగించండి."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "మొబైల్‌లో కూడా తెరవండి"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"ఫోన్‌లు మరియు ఇతర సన్నని స్క్రీన్‌లపై, డ్రాయర్ పూర్తి స్క్రీన్‌ను "
+"ఆక్రమిస్తుంది. పైన పేర్కొన్న సెట్టింగ్ ఎనేబుల్ చేసినప్పుడు మాత్రమే ఇది "
+"అందుబాటులో ఉంటుంది."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "మొబైల్ పరికరాలలో కార్ట్‌కు ఉత్పత్తిని జోడించిన తర్వాత సైడ్ కార్ట్‌ను తెరవండి"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "తేలియాడే బటన్"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"సైడ్ కార్ట్‌ను తెరిచే ఫ్లోటింగ్ బటన్‌ను ఎక్కడ ప్రదర్శించాలో ఎంచుకోండి. "
+"ప్రస్తుతం యాక్టివ్‌గా ఉన్న థీమ్ దాని హెడర్‌లో కార్ట్ బటన్‌ను "
+"ప్రదర్శించనప్పుడు ఇది ఉపయోగపడుతుంది."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "దిగువ కుడి"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "దిగువ ఎడమ"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "కుడివైపు పైభాగంలో"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ఎగువ ఎడమ"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"సైడ్ కార్ట్‌లో కూపన్ కోడ్‌ల విభాగం ఎక్కడ కనిపించాలో ఎంచుకోండి. "
+"WooCommerceలో కూపన్‌లు ఎనేబుల్ చేయబడినప్పుడు మాత్రమే ఇది వర్తిస్తుంది."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "కార్ట్ అంశాల తర్వాత"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "సైడ్ కార్ట్ ఫుటర్‌లో"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "సైడ్ కార్ట్‌లో క్రాస్-సెల్స్ విభాగం ఎక్కడ కనిపించాలో ఎంచుకోండి."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "కార్ట్ బటన్‌ను వీక్షించండి"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"సైడ్ కార్ట్ ఫుటర్‌లో వ్యూ కార్ట్ బటన్ కనిపించాలా వద్దా మరియు చెక్అవుట్ "
+"బటన్‌తో అది ఎలా అమర్చబడి ఉంటుందో నియంత్రించండి."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "పక్కపక్కన"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "పేర్చబడింది"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"సైడ్‌బార్‌కు విడ్జెట్‌ను జోడిస్తే తప్ప, 1 కాలమ్ లేఅవుట్‌తో ఉన్న స్ప్లిట్ "
+"టెంప్లేట్ రెండవ కాలమ్ లేకుండా కనిపిస్తుంది. <a href=\"%2$s\">Appearance "
+"&gt; Widgets</a> నుండి <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">ట్రస్ట్ బ్యాడ్జ్‌లను</a> "
+"ఎనేబుల్ చేసి, విడ్జెట్‌లను జోడించండి."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "దయచేసి మ్యాప్‌లో డెలివరీ ప్రదేశాన్ని ఎంచుకోండి."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

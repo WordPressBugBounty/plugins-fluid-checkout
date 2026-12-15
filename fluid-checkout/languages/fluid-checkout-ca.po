@@ -5430,6 +5430,176 @@ msgstr ""
 "apareixerà a la pàgina del carretó fins que els cupons estiguin activats. "
 "<a href=\"%s\">Activa els cupons a la configuració de WooCommerce</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Carret lateral"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Activa el calaix lateral del carretó"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Substitueix el mini carretó de WooCommerce i del tema actiu actualment per "
+"un calaix que es llisca des del lateral de la pantalla. No s&#39;aplica a "
+"les pàgines del carretó, del pagament, de les d&#39;agraïment o del "
+"pagament de la comanda."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Activa el calaix lateral del carretó per veure més opcions"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Posició"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Seleccioneu des de quin costat de la pantalla voleu que el calaix lateral "
+"del carretó s&#39;introdueixi. El mateix costat s&#39;utilitza per als "
+"idiomes que s&#39;escrivin d&#39;esquerra a dreta i de dreta a esquerra."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Dreta"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Esquerra"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Afegeix a la cistella"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Obre el carretó lateral després d&#39;afegir un producte al carretó en "
+"dispositius d&#39;escriptori"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"En tauletes i pantalles més grans, el calaix s&#39;obre al costat de la "
+"pàgina perquè els compradors puguin continuar navegant. Feu servir "
+"l&#39;opció següent per incloure telèfons i altres pantalles estretes."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Obert també al mòbil"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"En telèfons i altres pantalles estretes, el calaix cobreix tota la "
+"pantalla. Només disponible quan la configuració anterior està habilitada."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Obre el carretó lateral després d&#39;afegir un producte al carretó en "
+"dispositius mòbils"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Botó flotant"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Seleccioneu on voleu mostrar un botó flotant que obri el carretó lateral. "
+"És útil quan el tema actiu actualment no mostra un botó de carretó a la "
+"capçalera."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "A baix a la dreta"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "A baix a l&#39;esquerra"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "A dalt a la dreta"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "A dalt a l&#39;esquerra"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Trieu on apareix la secció de codis de cupó al carretó lateral. Només "
+"s&#39;aplica quan els cupons estan habilitats a WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Articles després del carretó"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Al peu de pàgina lateral del carretó"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Trieu on apareix la secció de vendes creuades al carretó lateral."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Botó Veure cistella"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Controla si el botó Veure cistella de la compra apareix al peu de pàgina "
+"lateral del cistella i com es distribueix amb el botó Finalitzar compra."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Costat al costat"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Apilat"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"La plantilla dividida amb un disseny d&#39;1 columna es mostra sense la "
+"columna secundària tret que s&#39;afegeixi un widget a la barra lateral. "
+"Activeu <a href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">els "
+"distintius de confiança</a> i afegiu widgets des <a "
+"href=\"%2$s\">d&#39;Aparença &gt; Widgets</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Si us plau, seleccioneu una ubicació de lliurament al mapa."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

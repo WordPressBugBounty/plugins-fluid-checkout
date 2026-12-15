@@ -5271,6 +5271,169 @@ msgstr ""
 "নকৰালৈকে কাৰ্ট পৃষ্ঠাত কুপন অংশটো দেখা নাযায়। <a href=\"%s\">WooCommerce "
 "সংহতিসমূহত কুপনসমূহ সামৰ্থবান কৰক</a> ।"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "কাষৰ গাড়ী"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "কাষৰ কাৰ্টৰ ড্ৰয়াৰ সক্ৰিয় কৰক"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce ৰ পৰা আৰু বৰ্তমান সক্ৰিয় থিমৰ পৰা মিনি কাৰ্টক এটা ড্ৰয়াৰৰ "
+"সৈতে সলনি কৰে যি পৰ্দাৰ কাষৰ পৰা স্লাইড কৰে। কাৰ্ট, চেকআউট, ধন্যবাদ, বা "
+"অৰ্ডাৰ পে পেজত প্ৰযোজ্য নহয়।"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "অধিক বিকল্প চাবলৈ কাষৰ কাৰ্ট ড্ৰয়াৰ সামৰ্থবান কৰক"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "অৱস্থান"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"পৰ্দাৰ কোনটো ফালৰ পৰা কাষৰ কাৰ্ট ড্ৰয়াৰটো স্লাইড ইন হয় নিৰ্ব্বাচন কৰক। "
+"বাওঁফালৰ পৰা সোঁফাললৈ আৰু সোঁফালৰ পৰা বাওঁফাললৈ একেটা ফাল ব্যৱহাৰ কৰা হয়।"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "শুদ্ধ"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "বাওঁ"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "কাৰ্টত যোগ কৰক"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "ডেস্কটপ ডিভাইচসমূহত কাৰ্টত এটা উৎপাদন যোগ কৰাৰ পিছত কাষৰ কাৰ্ট খোলক"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"টেবলেট আৰু ডাঙৰ পৰ্দাত পেজৰ কাষত ড্ৰয়াৰটো খোল খায় যাতে বজাৰ কৰা লোকসকলে "
+"ব্ৰাউজ কৰি থাকিব পাৰে। ফোন আৰু অন্যান্য সংকীৰ্ণ পৰ্দা অন্তৰ্ভুক্ত কৰিবলৈ "
+"তলৰ বিকল্পটো ব্যৱহাৰ কৰক।"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "মোবাইলতো খোলা"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"ফোন আৰু অন্যান্য সংকীৰ্ণ পৰ্দাত ড্ৰয়াৰে সম্পূৰ্ণ পৰ্দাখন আবৰি ৰাখে। ওপৰৰ "
+"সংহতি সামৰ্থবান হ&#39;লেহে উপলব্ধ।"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "মোবাইল ডিভাইচত কাৰ্টত এটা প্ৰডাক্ট যোগ কৰাৰ পিছত চাইড কাৰ্টটো খুলিব"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "ভাসমান বুটাম"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"কাষৰ কাৰ্ট খোলে এটা ভাসমান বুটাম ক&#39;ত প্ৰদৰ্শন কৰিব নিৰ্ব্বাচন কৰক। "
+"উপযোগী যেতিয়া বৰ্তমানে সক্ৰিয় থিমে ইয়াৰ হেডাৰত এটা কাৰ্ট বুটাম প্ৰদৰ্শন "
+"নকৰে।"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "তলৰ সোঁফালে"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "তলৰ বাওঁফালে"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ওপৰৰ সোঁফালে"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ওপৰত বাওঁফালে"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"কাষৰ কাৰ্টত কুপন ক&#39;ড অংশ ক&#39;ত দেখা যায় বাছক। কেৱল তেতিয়াহে "
+"প্ৰযোজ্য যেতিয়া WooCommerce ত কুপনসমূহ সক্ৰিয় কৰা হয়।"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "গাড়ীৰ বস্তুবোৰৰ পিছত"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "কাষৰ গাড়ীৰ ফুটাৰত"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "কাষৰ গাড়ীত ক্ৰছ-চেলছ অংশটো ক’ত দেখা যায় বাছক।"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "কাৰ্ট বুটাম চাওক"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"কাষৰ কাৰ্ট ফুটাৰত কাৰ্ট দৰ্শন বুটাম উপস্থিত হয় নে নহয় আৰু ইয়াক চেকআউট "
+"বুটামৰ সৈতে কেনেকৈ ৰখা হয় নিয়ন্ত্ৰণ কৰক।"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "কাষে কাষে"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ষ্টেক কৰা হৈছে"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"1 স্তম্ভ পৰিকল্পনাৰ সৈতে বিভক্ত সাঁচ গৌণ স্তম্ভ অবিহনে দেখুৱায় যদিহে "
+"কাষবাৰত এটা ৱিজেট যোগ কৰা নহয়। <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">বিশ্বাস বেজসমূহ</a> সামৰ্থবান "
+"কৰক আৰু <a href=\"%2$s\">ৰূপ &gt; ৱিজেটসমূহৰ</a> পৰা ৱিজেটসমূহ যোগ কৰক।"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "অনুগ্ৰহ কৰি মানচিত্ৰত এটা ডেলিভাৰীৰ স্থান নিৰ্বাচন কৰক।"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

@@ -4922,6 +4922,157 @@ msgstr ""
 "WooCommerce ではクーポンコードが無効になっています。クーポンを有効にするまで、カートページにクーポンセクションは表示されません。<a "
 "href=\"%s\">WooCommerce の設定でクーポンを有効にする</a>。"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "サイドカート"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "サイドカートの引き出しを有効にする"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerceおよび現在有効なテーマのミニカートを、画面の横からスライドして表示されるドロワーに置き換えます。カート、チェックアウト、完了画面、"
+"および注文決済ページには適用されません。"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "サイドカートの引き出しを展開して、その他のオプションを表示してください"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "役職"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"サイドカートの引き出しが画面のどちら側からスライドして出てくるかを選択してください。左から右へ、または右から左へ読む言語の場合でも、同じ側が使用されます"
+"。"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "そう"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "左"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "カートに入れる"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "デスクトップ端末で商品をカートに追加した後、サイドカートを開く"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"タブレットや大画面では、ドロワーがページの横に表示されるため、買い物客はそのまま閲覧を続けることができます。スマートフォンやその他の画面幅の狭いデバイス"
+"にも対応させるには、以下のオプションをご利用ください。"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "モバイルでも閲覧可能です"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr "スマートフォンやその他の画面幅が狭いデバイスでは、ドロワーが画面全体を覆います。この機能は、上記の設定が有効になっている場合にのみ利用可能です。"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "モバイル端末で商品をカートに追加した後、サイドカートを開く"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "フローティングボタン"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr "サイドカートを表示するフローティングボタンの表示位置を選択します。現在有効なテーマのヘッダーにカートボタンが表示されない場合に便利です。"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "右下"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "左下"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "右上"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "左上"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr "サイドカート内のクーポンコードセクションの表示位置を選択してください。WooCommerceでクーポン機能が有効になっている場合にのみ適用されます。"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "カートの商品の後"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "サイドカートのフッター内"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "サイドカート内のクロスセルセクションを表示する場所を選択してください。"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "「カートを表示」ボタン"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr "サイドカートのフッターに「カートを表示」ボタンが表示されるかどうか、および「チェックアウト」ボタンとの配置方法を設定します。"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "並んで"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "積み重ねられた"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"1列レイアウトの分割テンプレートでは、サイドバーにウィジェットを追加しない限り、2列目は表示されません。 <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">信頼バッジ</a> を有効にし、<a "
+"href=\"%2$s\">「外観」>「ウィジェット」</a> からウィジェットを追加してください。"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "地図上で配送先を選択してください。"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

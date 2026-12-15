@@ -8,7 +8,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language-Team: Fluid Checkout\n"
 "Last-Translator: Fluid Checkout\n"
-"POT-Creation-Date: 2026-11-18 20:47+0000\n"
+"POT-Creation-Date: 2026-12-14 20:49+0000\n"
 "Report-Msgid-Bugs-To: https://fluidcheckout.com/support\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
@@ -27,27 +27,27 @@ msgid "Apply"
 msgstr ""
 
 #. translators: %s: Form field label
-#: inc/checkout-coupon-codes.php:422, inc/checkout-hide-optional-fields.php:472
+#: inc/checkout-coupon-codes.php:425, inc/checkout-hide-optional-fields.php:472
 msgid "Add %s"
 msgstr ""
 
-#: inc/checkout-coupon-codes.php:519
+#: inc/checkout-coupon-codes.php:522
 msgid "Remove"
 msgstr ""
 
-#: inc/checkout-coupon-codes.php:605, inc/admin/admin-notice-db-migrations-applied.php:59, inc/admin/admin-notice-new-settings-page.php:53, inc/admin/admin-notice-settings-legacy-cleanup.php:126, inc/admin/admin-settings-renderer.php:403
+#: inc/checkout-coupon-codes.php:608, inc/admin/admin-notice-db-migrations-applied.php:59, inc/admin/admin-notice-new-settings-page.php:53, inc/admin/admin-notice-settings-legacy-cleanup.php:126, inc/admin/admin-settings-renderer.php:403
 msgid "Dismiss"
 msgstr ""
 
-#: inc/checkout-fields.php:173
+#: inc/checkout-fields.php:181
 msgid "Order number and receipt will be sent to this email address."
 msgstr ""
 
-#: inc/checkout-fields.php:200
+#: inc/checkout-fields.php:208
 msgid "Account password"
 msgstr ""
 
-#: inc/checkout-fields.php:268
+#: inc/checkout-fields.php:276
 msgid "Apartment, unit, building, floor, etc."
 msgstr ""
 
@@ -304,11 +304,11 @@ msgstr ""
 msgid "Display widgets on the checkout footer. Only displayed if using the plugin's checkout footer."
 msgstr ""
 
-#: inc/settings.php:498
+#: inc/settings.php:530
 msgid "Settings profiles"
 msgstr ""
 
-#: inc/settings.php:499
+#: inc/settings.php:531
 msgid "Settings profile"
 msgstr ""
 
@@ -362,7 +362,7 @@ msgstr ""
 msgid "Set separate colors for light and dark mode."
 msgstr ""
 
-#: inc/admin/admin-design-editor-promo.php:128, inc/admin/admin-setting-type-fc-addons.php:395, inc/admin/admin-setting-type-fc-promo.php:89, inc/admin/admin-settings-cart.php:334, inc/admin/admin-settings-order-pay.php:67, inc/admin/admin-settings-order-received.php:68
+#: inc/admin/admin-design-editor-promo.php:128, inc/admin/admin-setting-type-fc-addons.php:395, inc/admin/admin-setting-type-fc-promo.php:89, inc/admin/admin-settings-cart.php:516, inc/admin/admin-settings-order-pay.php:67, inc/admin/admin-settings-order-received.php:68
 msgid "Learn more"
 msgstr ""
 
@@ -594,37 +594,37 @@ msgctxt "Dummy product name in the admin preview"
 msgid "T-Shirt"
 msgstr ""
 
-#: inc/admin/admin-preview-dummy-data.php:480
+#: inc/admin/admin-preview-dummy-data.php:502
 msgctxt "Dummy order update in the admin preview"
 msgid "We received your order and will send you an update when it ships."
 msgstr ""
 
-#: inc/admin/admin-preview-dummy-data.php:505
+#: inc/admin/admin-preview-dummy-data.php:527
 msgctxt "Dummy download in the admin preview"
 msgid "User guide"
 msgstr ""
 
-#: inc/admin/admin-preview.php:828
+#: inc/admin/admin-preview.php:928
 msgid "This preview has expired. Reload the admin page to start a new preview."
 msgstr ""
 
-#: inc/admin/admin-preview.php:828
+#: inc/admin/admin-preview.php:928
 msgid "Preview expired"
 msgstr ""
 
-#: inc/admin/admin-preview.php:837
+#: inc/admin/admin-preview.php:937
 msgid "Orders cannot be placed in the preview."
 msgstr ""
 
-#: inc/admin/admin-preview.php:846
+#: inc/admin/admin-preview.php:946
 msgid "Logging in is not available in the preview."
 msgstr ""
 
-#: inc/admin/admin-preview.php:924
+#: inc/admin/admin-preview.php:1024
 msgid "Accounts cannot be created in the preview."
 msgstr ""
 
-#: inc/admin/admin-preview.php:983
+#: inc/admin/admin-preview.php:1083
 msgid "Requests to other sites are blocked in the preview."
 msgstr ""
 
@@ -1444,7 +1444,7 @@ msgstr ""
 msgid "Make the order summary stay visible on the cart page while scrolling"
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:150, inc/admin/admin-settings-checkout.php:480, inc/admin/admin-settings-checkout.php:487
+#: inc/admin/admin-settings-cart.php:150, inc/admin/admin-settings-cart.php:380, inc/admin/admin-settings-checkout.php:480, inc/admin/admin-settings-checkout.php:487
 msgid "Coupon codes"
 msgstr ""
 
@@ -1452,7 +1452,7 @@ msgstr ""
 msgid "Select position where to display the coupon codes section on the cart page. Only applicable when AJAX cart is enabled, and if use of coupon codes are enabled in the WooCommerce settings."
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:156, inc/admin/admin-settings-cart.php:185, inc/admin/admin-settings-cart.php:206, inc/admin/admin-settings-checkout.php:401, inc/admin/admin-settings-checkout.php:504, inc/admin/admin-settings-checkout.php:700
+#: inc/admin/admin-settings-cart.php:156, inc/admin/admin-settings-cart.php:185, inc/admin/admin-settings-cart.php:206, inc/admin/admin-settings-cart.php:363, inc/admin/admin-settings-cart.php:386, inc/admin/admin-settings-cart.php:407, inc/admin/admin-settings-cart.php:428, inc/admin/admin-settings-checkout.php:401, inc/admin/admin-settings-checkout.php:504, inc/admin/admin-settings-checkout.php:700
 msgid "Hidden"
 msgstr ""
 
@@ -1508,7 +1508,7 @@ msgstr ""
 msgid "Display as a cart section"
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:200
+#: inc/admin/admin-settings-cart.php:200, inc/admin/admin-settings-cart.php:401
 msgid "Cross-sells"
 msgstr ""
 
@@ -1552,27 +1552,139 @@ msgstr ""
 msgid "Items"
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:321
-msgid "Cart page optimization"
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:282
+msgid "Replaces the mini cart from WooCommerce and from the currently active theme with a drawer that slides in from the side of the screen. Does not apply to the cart, checkout, thank you, or order pay pages."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:306
+msgid "Select which side of the screen the side cart drawer slides in from. The same side is used for left-to-right and right-to-left languages."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
 msgstr ""
 
 #: inc/admin/admin-settings-cart.php:326
+msgid "On tablets and larger screens, the drawer opens beside the page so shoppers can keep browsing. Use the option below to include phones and other narrow screens."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:342
+msgid "On phones and other narrow screens, the drawer covers the full screen. Only available when the setting above is enabled."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:359
+msgid "Select where to display a floating button that opens the side cart. Useful when the currently active theme does not display a cart button in its header."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:382
+msgid "Choose where the coupon codes section appears in the side cart. Only applies when coupons are enabled in WooCommerce."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:424
+msgid "Control whether the View cart button appears in the side cart footer and how it is laid out with the Checkout button."
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:503
+msgid "Cart page optimization"
+msgstr ""
+
+#: inc/admin/admin-settings-cart.php:508
 msgid "Give your cart the same clear, conversion-focused layout as your checkout."
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:328
+#: inc/admin/admin-settings-cart.php:510
 msgid "Match the cart layout to the checkout page for a consistent purchase journey."
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:329
+#: inc/admin/admin-settings-cart.php:511
 msgid "Keep the cart always updated in the background, no full page reloads when quantities change."
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:330
+#: inc/admin/admin-settings-cart.php:512
 msgid "Place coupon codes, shipping, and cross-sells exactly where they convert best."
 msgstr ""
 
-#: inc/admin/admin-settings-cart.php:331
+#: inc/admin/admin-settings-cart.php:513
 msgid "Keep the order summary visible while scrolling, and add trust symbols where shoppers need reassurance."
 msgstr ""
 
@@ -2060,12 +2172,17 @@ msgstr ""
 msgid "Define the visibility of the additional order notes field."
 msgstr ""
 
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+#: inc/admin/admin-settings-checkout.php:772
+msgid "Split template with 1 column layout shows without the secondary column unless a widget is added to the sidebar. Enable <a href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+
 #. translators: %s: URL to the WooCommerce general settings page.
-#: inc/admin/admin-settings-checkout.php:742
+#: inc/admin/admin-settings-checkout.php:837
 msgid "Coupon codes are disabled in WooCommerce. The coupon section will not appear on the checkout page until coupons are enabled. <a href=\"%s\">Enable coupons in WooCommerce settings</a>."
 msgstr ""
 
-#: inc/admin/admin-settings-checkout.php:735
+#: inc/admin/admin-settings-checkout.php:830
 msgid "Coupon codes are disabled in WooCommerce. The coupon section will not appear on the cart page until coupons are enabled. <a href=\"%s\">Enable coupons in WooCommerce settings</a>."
 msgstr ""
 
@@ -2422,7 +2539,7 @@ msgstr ""
 msgid "Phone number validation types used when precise validation is enabled."
 msgstr ""
 
-#: inc/admin/admin-settings-international-phone.php:244, inc/admin/admin-settings-preview.php:470, inc/admin/admin-settings-preview.php:476
+#: inc/admin/admin-settings-international-phone.php:244, inc/admin/admin-settings-preview.php:492, inc/admin/admin-settings-preview.php:498
 msgid "Mobile"
 msgstr ""
 
@@ -2574,7 +2691,7 @@ msgstr ""
 msgid "Allows customers to make payments for orders that are either created manually by the store admin or not completed during checkout."
 msgstr ""
 
-#: inc/admin/admin-settings-order-pay.php:109, inc/admin/admin-settings-page.php:648, inc/admin/admin-settings-preview.php:113, inc/admin/admin-settings-trust-symbols.php:164
+#: inc/admin/admin-settings-order-pay.php:109, inc/admin/admin-settings-page.php:648, inc/admin/admin-settings-preview.php:119, inc/admin/admin-settings-trust-symbols.php:164
 msgid "Order pay"
 msgstr ""
 
@@ -2755,7 +2872,7 @@ msgstr ""
 msgid "Cart"
 msgstr ""
 
-#: inc/admin/admin-settings-page.php:647, inc/admin/admin-settings-preview.php:107, inc/admin/admin-settings-trust-symbols.php:136
+#: inc/admin/admin-settings-page.php:647, inc/admin/admin-settings-preview.php:113, inc/admin/admin-settings-trust-symbols.php:136
 msgid "Thank you"
 msgstr ""
 
@@ -2815,7 +2932,7 @@ msgstr ""
 msgid "Close settings menu"
 msgstr ""
 
-#: inc/admin/admin-settings-page.php:1405, inc/admin/admin-settings-preview.php:325
+#: inc/admin/admin-settings-page.php:1405, inc/admin/admin-settings-preview.php:347
 msgid "Preview"
 msgstr ""
 
@@ -2827,98 +2944,98 @@ msgstr ""
 msgid "Settings navigation"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:323, inc/admin/admin-settings-preview.php:449, inc/admin/admin-settings-preview.php:449
+#: inc/admin/admin-settings-preview.php:345, inc/admin/admin-settings-preview.php:471, inc/admin/admin-settings-preview.php:471
 msgid "Expand preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:324
+#: inc/admin/admin-settings-preview.php:346
 msgid "Collapse preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:326, inc/admin/admin-settings-preview.php:526, inc/admin/admin-settings-preview.php:526
+#: inc/admin/admin-settings-preview.php:348, inc/admin/admin-settings-preview.php:548, inc/admin/admin-settings-preview.php:548
 msgid "Show header and footer"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:327, inc/admin/admin-settings-preview.php:382
+#: inc/admin/admin-settings-preview.php:349, inc/admin/admin-settings-preview.php:404
 msgid "Hide header and footer"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:443, inc/admin/admin-settings-preview.php:580
+#: inc/admin/admin-settings-preview.php:465, inc/admin/admin-settings-preview.php:602
 msgid "Page preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:469
+#: inc/admin/admin-settings-preview.php:491
 msgid "Preview viewport"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:478, inc/admin/admin-settings-preview.php:484
+#: inc/admin/admin-settings-preview.php:500, inc/admin/admin-settings-preview.php:506
 msgid "Tablet"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:486, inc/admin/admin-settings-preview.php:492
+#: inc/admin/admin-settings-preview.php:508, inc/admin/admin-settings-preview.php:514
 msgid "Desktop"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:496
+#: inc/admin/admin-settings-preview.php:518
 msgid "Preview width"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:501, inc/admin/admin-settings-preview.php:502
+#: inc/admin/admin-settings-preview.php:523, inc/admin/admin-settings-preview.php:524
 msgid "Decrease width"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:508, inc/admin/admin-settings-preview.php:509
+#: inc/admin/admin-settings-preview.php:530, inc/admin/admin-settings-preview.php:531
 msgid "Preview width in pixels"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:516, inc/admin/admin-settings-preview.php:517
+#: inc/admin/admin-settings-preview.php:538, inc/admin/admin-settings-preview.php:539
 msgid "Increase width"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:534
+#: inc/admin/admin-settings-preview.php:556
 msgid "Preview as"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:535, inc/admin/admin-settings-preview.php:537
+#: inc/admin/admin-settings-preview.php:557, inc/admin/admin-settings-preview.php:559
 msgid "Guest"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:540, inc/admin/admin-settings-preview.php:542
+#: inc/admin/admin-settings-preview.php:562, inc/admin/admin-settings-preview.php:564
 msgid "Logged in"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:556
+#: inc/admin/admin-settings-preview.php:578
 msgid "Preview page"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:575
+#: inc/admin/admin-settings-preview.php:597
 msgid "Expand preview for a closer look"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:619
+#: inc/admin/admin-settings-preview.php:641
 msgid "Fluid Checkout PRO"
 msgstr ""
 
 #. translators: %s: HTML link to Fluid Checkout PRO pricing page
-#: inc/admin/admin-settings-preview.php:624
+#: inc/admin/admin-settings-preview.php:646
 msgid "Available with %s."
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:641
+#: inc/admin/admin-settings-preview.php:663
 msgid "Turn them on"
 msgstr ""
 
 #. translators: %s: HTML link to the setting that enables the optimizations of the page
-#: inc/admin/admin-settings-preview.php:646
+#: inc/admin/admin-settings-preview.php:668
 msgid "Optimizations for this page are turned off. %s to preview the page."
 msgstr ""
 
 #. translators: %s: preview page label, e.g. Checkout
-#: inc/admin/admin-settings-preview.php:680
+#: inc/admin/admin-settings-preview.php:702
 msgid "%s preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:694
+#: inc/admin/admin-settings-preview.php:716
 msgid "Isolated session · nothing is saved"
 msgstr ""
 
@@ -3862,7 +3979,7 @@ msgstr ""
 msgid "When enabled, the shipping email field from the Bluehost plugin will be added to the checkout form."
 msgstr ""
 
-#: inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:102, inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:405, inc/compat/plugins/compat-plugin-gls-shipping-for-woocommerce.php:148, inc/compat/plugins/compat-plugin-hungarian-pickup-points-for-woocommerce.php:138, inc/compat/plugins/compat-plugin-mondialrelay-wordpress.php:142, inc/compat/plugins/compat-plugin-omniva-woocommerce.php:109, inc/compat/plugins/compat-plugin-packlink-pro-shipping.php:114, inc/compat/plugins/compat-plugin-seur.php:105, inc/compat/plugins/compat-plugin-woo-carrier-agents.php:124
+#: inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:102, inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:405, inc/compat/plugins/compat-plugin-gls-for-woocommerce.php:142, inc/compat/plugins/compat-plugin-gls-shipping-for-woocommerce.php:148, inc/compat/plugins/compat-plugin-hungarian-pickup-points-for-woocommerce.php:138, inc/compat/plugins/compat-plugin-mondialrelay-wordpress.php:142, inc/compat/plugins/compat-plugin-omniva-woocommerce.php:109, inc/compat/plugins/compat-plugin-packlink-pro-shipping.php:114, inc/compat/plugins/compat-plugin-seur.php:105, inc/compat/plugins/compat-plugin-woo-carrier-agents.php:124
 msgid "Selecting a pickup point is required before proceeding."
 msgstr ""
 
@@ -3934,6 +4051,10 @@ msgstr ""
 
 #: inc/compat/plugins/compat-plugin-wc-brt-fermopoint-shipping-methods.php:153
 msgid "Selecting a collection point is required when shipping with FermoPoint."
+msgstr ""
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
 msgstr ""
 
 #: inc/compat/plugins/compat-plugin-woo-cart-abandonment-recovery-pro.php:394
@@ -4049,7 +4170,7 @@ msgstr ""
 msgid "Theme Betheme"
 msgstr ""
 
-#: inc/compat/themes/compat-theme-betheme.php:189, inc/compat/themes/compat-theme-bookshelf.php:107, inc/compat/themes/compat-theme-kapee.php:129, inc/compat/themes/compat-theme-nyture.php:82, inc/compat/themes/compat-theme-porto.php:224, inc/compat/themes/compat-theme-pressmart.php:187, inc/compat/themes/compat-theme-thegem.php:165, inc/compat/themes/compat-theme-woodmart.php:186
+#: inc/compat/themes/compat-theme-betheme.php:189, inc/compat/themes/compat-theme-bookshelf.php:107, inc/compat/themes/compat-theme-kapee.php:129, inc/compat/themes/compat-theme-nyture.php:82, inc/compat/themes/compat-theme-porto.php:224, inc/compat/themes/compat-theme-pressmart.php:187, inc/compat/themes/compat-theme-thegem.php:165, inc/compat/themes/compat-theme-woodmart.php:206
 msgid "Checkout progress"
 msgstr ""
 
@@ -4169,23 +4290,23 @@ msgstr ""
 msgid "Output the checkout steps section from The Gem theme when using Fluid Checkout header and footer."
 msgstr ""
 
-#: inc/compat/themes/compat-theme-woodmart.php:179
+#: inc/compat/themes/compat-theme-woodmart.php:199
 msgid "Theme Woodmart"
 msgstr ""
 
-#: inc/compat/themes/compat-theme-woodmart.php:187
+#: inc/compat/themes/compat-theme-woodmart.php:207
 msgid "Output the checkout steps section from the Woodmart theme when using Fluid Checkout header and footer."
 msgstr ""
 
-#: inc/compat/themes/compat-theme-woodmart.php:195
+#: inc/compat/themes/compat-theme-woodmart.php:215
 msgid "Checkout options"
 msgstr ""
 
-#: inc/compat/themes/compat-theme-woodmart.php:196
+#: inc/compat/themes/compat-theme-woodmart.php:216
 msgid "Disable the theme checkout options"
 msgstr ""
 
-#: inc/compat/themes/compat-theme-woodmart.php:197
+#: inc/compat/themes/compat-theme-woodmart.php:217
 msgid "The options display product image, quantity field, remove button and link to product page added by the theme are disabled by default."
 msgstr ""
 
@@ -4437,7 +4558,7 @@ msgstr ""
 msgid "Logged in as %1$s. <a href=\"%2$s\">Log out</a>"
 msgstr ""
 
-#: templates/fc/checkout-steps/checkout/payment.php:69
+#: templates/fc/checkout-steps/checkout/payment.php:70
 msgid "Your order has a total amount due of %s. No further payment is needed."
 msgstr ""
 

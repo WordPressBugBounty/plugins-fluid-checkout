@@ -5276,6 +5276,169 @@ msgstr ""
 "कूपन सेक्शन दिखाई नहीं देगा। <a href=\"%s\">WooCommerce सेटिंग्स में जाकर "
 "कूपन सक्रिय करें</a> ।"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "साइड कार्ट"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "साइड कार्ट ड्रॉअर को सक्षम करें"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"यह WooCommerce और वर्तमान में सक्रिय थीम से मिनी कार्ट को स्क्रीन के किनारे "
+"से स्लाइड करके खुलने वाले ड्रॉअर से बदल देता है। यह कार्ट, चेकआउट, धन्यवाद "
+"पेज या ऑर्डर भुगतान पेज पर लागू नहीं होता है।"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "अधिक विकल्प देखने के लिए साइड कार्ट ड्रॉअर को सक्षम करें।"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "पद"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"स्क्रीन के किस तरफ से साइड कार्ट ड्रॉअर अंदर आएगा, यह चुनें। बाएं से दाएं "
+"और दाएं से बाएं दोनों भाषाओं के लिए एक ही तरफ का उपयोग किया जाता है।"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "सही"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "बाएं"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "कार्ट में जोड़ें"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "डेस्कटॉप डिवाइस पर कार्ट में उत्पाद जोड़ने के बाद साइड कार्ट खोलें।"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"टैबलेट और बड़ी स्क्रीन पर, ड्रॉअर पेज के बगल में खुलता है ताकि ग्राहक "
+"ब्राउज़ करना जारी रख सकें। फ़ोन और अन्य छोटी स्क्रीन को शामिल करने के लिए "
+"नीचे दिए गए विकल्प का उपयोग करें।"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "मोबाइल पर भी खोलें"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"फ़ोन और अन्य छोटी स्क्रीन वाले उपकरणों पर, ड्रॉअर पूरी स्क्रीन को ढक लेता "
+"है। यह सुविधा केवल तभी उपलब्ध होती है जब ऊपर दी गई सेटिंग चालू हो।"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "मोबाइल डिवाइस पर कार्ट में उत्पाद जोड़ने के बाद साइड कार्ट खोलें।"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "फ्लोटिंग बटन"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"साइड कार्ट खोलने वाले फ्लोटिंग बटन को प्रदर्शित करने के लिए स्थान चुनें। यह "
+"तब उपयोगी होता है जब वर्तमान में सक्रिय थीम के हेडर में कार्ट बटन प्रदर्शित "
+"नहीं होता है।"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "नीचे दाएं"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "तली छोड़ें"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ठीक तरह से ऊपर"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "बाएं से बाएं"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"साइड कार्ट में कूपन कोड सेक्शन कहाँ दिखाई देगा, यह चुनें। यह विकल्प केवल "
+"तभी लागू होगा जब WooCommerce में कूपन सक्षम हों।"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "कार्ट में आइटम डालने के बाद"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "साइड कार्ट फ़ूटर में"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "साइड कार्ट में क्रॉस-सेल्स सेक्शन कहाँ दिखाई देगा, यह चुनें।"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "कार्ट देखें बटन"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"यह नियंत्रित करें कि साइड कार्ट फ़ूटर में &#39;कार्ट देखें&#39; बटन दिखाई "
+"देता है या नहीं और चेकआउट बटन के साथ इसका लेआउट कैसा होता है।"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "अगल बगल"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "स्टैक्ड"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"एक कॉलम लेआउट वाला स्प्लिट टेम्प्लेट सेकेंडरी कॉलम के बिना दिखाई देता है, "
+"जब तक कि साइडबार में कोई विजेट न जोड़ा जाए। <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">ट्रस्ट बैज को</a> सक्षम करें और "
+"<a href=\"%2$s\">अपीयरेंस &gt; विजेट्स</a> से विजेट जोड़ें।"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "कृपया मानचित्र पर डिलीवरी स्थान का चयन करें।"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

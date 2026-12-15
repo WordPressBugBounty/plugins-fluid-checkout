@@ -5432,6 +5432,179 @@ msgstr ""
 "се показва на страницата с количката, докато купоните не бъдат активирани. "
 "<a href=\"%s\">Активирайте купоните в настройките на WooCommerce</a>."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Странична количка"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Активиране на страничното чекмедже на количката"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Заменя мини кошницата от WooCommerce и от текущо активната тема с изскачащо "
+"меню, което се отваря отстрани на екрана. Не се прилага за страниците "
+"„Кошница“, „Финализиране на поръчката“, „Благодарност“ и „Плащане на "
+"поръчката“."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Отворете страничното чекмедже, за да видите повече опции"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Длъжност"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Изберете от коя страна на екрана да се плъзга чекмеджето на страничната "
+"количка. Една и съща страна се използва както за езици, които се пишат "
+"отляво надясно, така и за езици, които се пишат отдясно наляво."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Дясно"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Наляво"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Добави в кошницата"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Отворете страничната кошница, след като добавите продукт в кошницата на "
+"настолни устройства"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"На таблети и по-големи екрани менюто се отваря до страницата, за да могат "
+"купувачите да продължат да разглеждат. Използвайте опцията по-долу, за да "
+"включите телефони и други екрани с по-тясна ширина."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Достъпно и на мобилни устройства"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"На телефони и други устройства с тесни екрани панелът за навигация заема "
+"целия екран. Тази функция е достъпна само когато горната настройка е "
+"активирана."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Отворете страничната кошница, след като добавите продукт в кошницата на "
+"мобилните устройства"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Плаващ бутон"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Изберете къде да се показва плаващ бутон, който отваря страничната кошница. "
+"Това е полезно, когато текущата активна тема не показва бутон за кошница в "
+"заглавната си част."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "В долния десен ъгъл"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "В долния ляв ъгъл"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "В горния десен ъгъл"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "В горния ляв ъгъл"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Изберете къде да се показва разделът с кодовете за отстъпки в страничната "
+"количка. Важи само ако отстъпките са активирани в WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "След продуктите в количката"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "В долната част на страничната колона"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+"Изберете къде да се показва разделът с допълнителни предложения в "
+"страничната кошница."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Бутон „Преглед на количката“"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Управлявайте дали бутонът „Преглед на количката“ да се показва в страничния "
+"подзаглавен блок на количката и как да бъде подреден спрямо бутона "
+"„Плащане“."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Един до друг"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Натрупани"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Шаблонът с разделено оформление с 1 колона се показва без втората колона, "
+"освен ако в страничната лента не бъде добавен виджет. Активирайте <a "
+"href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">значки за "
+"доверие</a> и добавете джаджи от <a href=\"%2$s\">Външен вид > Джаджи</a>."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Моля, изберете място за доставка на картата."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

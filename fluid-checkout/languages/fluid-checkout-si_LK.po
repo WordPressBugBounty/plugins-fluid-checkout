@@ -5256,6 +5256,170 @@ msgstr ""
 "කොටස කරත්ත පිටුවේ දිස් නොවේ. <a href=\"%s\">WooCommerce සැකසුම් තුළ කූපන් "
 "පත් සක්‍රීය කරන්න</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "පැති කරත්තය"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "පැති කරත්ත ලාච්චුව සක්‍රීය කරන්න"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce වෙතින් සහ දැනට ක්‍රියාකාරී තේමාවෙන් කුඩා කරත්තය තිරයේ පැත්තෙන් "
+"ලිස්සා යන ලාච්චුවකින් ප්‍රතිස්ථාපනය කරයි. කරත්තය, පිටවීම, ස්තුති දීම හෝ "
+"ඇණවුම් ගෙවීම් පිටු සඳහා අදාළ නොවේ."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "තවත් විකල්ප බැලීමට පැති කරත්ත ලාච්චුව සක්‍රීය කරන්න."
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "තනතුර"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"පැති කරත්ත ලාච්චුව තිරයේ කුමන පැත්තෙන් ලිස්සා යනවාද යන්න තෝරන්න. වමේ සිට "
+"දකුණට සහ දකුණේ සිට වමට යන භාෂා සඳහා එකම පැත්ත භාවිතා වේ."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "හරි"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "වම"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "ගැලට එක් කරන්න"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"ඩෙස්ක්ටොප් උපාංගවල කරත්තයට නිෂ්පාදනයක් එකතු කිරීමෙන් පසු පැති කරත්තය විවෘත "
+"කරන්න."
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"ටැබ්ලට් පරිගණක සහ විශාල තිරවල, සාප්පු යන්නන්ට බ්‍රවුස් කිරීම දිගටම කරගෙන "
+"යාමට හැකි වන පරිදි ලාච්චුව පිටුව අසලින් විවෘත වේ. දුරකථන සහ අනෙකුත් පටු තිර "
+"ඇතුළත් කිරීමට පහත විකල්පය භාවිතා කරන්න."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "ජංගම දුරකථනයෙන් ද විවෘත කරන්න"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"දුරකථන සහ අනෙකුත් පටු තිරවල, ලාච්චුව සම්පූර්ණ තිරය ආවරණය කරයි. ඉහත සැකසුම "
+"සබල කර ඇති විට පමණක් ලබා ගත හැකිය."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "ජංගම උපාංගවල කරත්තයට නිෂ්පාදනයක් එකතු කිරීමෙන් පසු පැති කරත්තය විවෘත කරන්න"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "පාවෙන බොත්තම"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"පැති කරත්තය විවෘත කරන පාවෙන බොත්තමක් පෙන්විය යුතු ස්ථානය තෝරන්න. දැනට "
+"ක්‍රියාකාරී තේමාව එහි ශීර්ෂයේ කරත්ත බොත්තමක් නොපෙන්වන විට ප්‍රයෝජනවත් වේ."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "පහළ දකුණ"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "පහළ වම්පස"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ඉහළ දකුණ"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ඉහළ වමේ"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"පැති කරත්තයේ කූපන් කේත කොටස දිස්වන ස්ථානය තෝරන්න. WooCommerce හි කූපන් පත් "
+"සක්‍රීය කර ඇති විට පමණක් අදාළ වේ."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "කරත්ත අයිතමවලට පසු"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "පැති කරත්ත පාදකයේ"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "පැති කරත්තයේ හරස් විකුණුම් අංශය දිස්වන ස්ථානය තෝරන්න."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "කරත්ත බොත්තම බලන්න"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"පැති කරත්ත පාදකයේ View කරත්ත බොත්තම දිස්වන්නේද යන්න සහ Checkout බොත්තම සමඟ "
+"එය සකසා ඇති ආකාරය පාලනය කරන්න."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "පැත්තෙන් පැත්තට"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ගොඩගැසී ඇත"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"පැති තීරුවට විජට් එකක් එකතු නොකළහොත් ද්විතීයික තීරුවකින් තොරව තීරු 1ක "
+"පිරිසැලසුමක් සහිත බෙදුම් අච්චුව පෙන්වයි. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">විශ්වාස ලාංඡන</a> සක්‍රීය කර <a "
+"href=\"%2$s\">පෙනුම &gt; විජට්</a> වලින් විජට් එකතු කරන්න."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "කරුණාකර සිතියමේ බෙදාහැරීමේ ස්ථානයක් තෝරන්න."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

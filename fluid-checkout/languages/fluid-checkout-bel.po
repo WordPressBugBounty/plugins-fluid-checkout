@@ -5356,6 +5356,172 @@ msgstr ""
 "старонцы кошыка, пакуль купоны не будуць уключаны. <a href=\"%s\">Уключыце "
 "купоны ў наладах WooCommerce</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Бакавы кошык"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Уключыць бакавую скрыню кошыка"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Замяняе міні-кошык з WooCommerce і з бягучай актыўнай тэмы на скрыню, якая "
+"высоўваецца збоку экрана. Не распаўсюджваецца на кошык, афармленне замовы, "
+"падзяку або старонкі аплаты замовы."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Уключыце бакавую скрыню кошыка, каб убачыць больш варыянтаў"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Пазіцыя"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Выберыце, з якога боку экрана будзе высоўвацца бакавая скрыня кошыка. Адзін "
+"і той жа бок выкарыстоўваецца для моў з напісаннем злева направа і справа "
+"налева."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Права"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Злева"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Дадаць у кошык"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "Адкрыць бакавы кошык пасля дадання тавару ў кошык на настольных прыладах"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"На планшэтах і большых экранах скрыня адкрываецца побач са старонкай, каб "
+"пакупнікі маглі працягваць прагляд. Скарыстайцеся опцыяй ніжэй, каб "
+"уключыць тэлефоны і іншыя вузкія экраны."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Адкрыць таксама на мабільным тэлефоне"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"На тэлефонах і іншых прыладах з вузкімі экранамі высуўное меню ахоплівае "
+"ўвесь экран. Даступна толькі пры ўключанай вышэйзгаданай наладзе."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "Адкрыйце бакавы кошык пасля дадання тавару ў кошык на мабільных прыладах"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Плаваючая кнопка"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Выберыце, дзе адлюстроўваць плаваючую кнопку, якая адкрывае бакавы кошык. "
+"Карысна, калі ў бягучай актыўнай тэме няма кнопкі кошыка ў загалоўку."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Унізе справа"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Унізе злева"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Уверсе справа"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Уверсе злева"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Выберыце, дзе ў бакавым кошыку будзе адлюстроўвацца раздзел з кодамі "
+"купонаў. Дзейнічае толькі тады, калі купоны ўключаны ў WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Пасля тавараў у кошыку"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "У ніжнім калантытуле кошыка збоку"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+"Выберыце, дзе ў бакавым кошыку будзе адлюстроўвацца раздзел перакрыжаваных "
+"продажаў."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Кнопка прагляду кошыка"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Кантралюйце, ці з&#39;яўляецца кнопка «Праглядзець кошык» у бакавым ніжнім "
+"калантытуле кошыка і як яна размяшчаецца разам з кнопкай «Аформіць заказ»."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Побач"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Складзеныя"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Падзелены шаблон з макетам з 1 калонкай адлюстроўваецца без дадатковай "
+"калонкі, калі на бакавую панэль не дададзены віджэт. Уключыце <a "
+"href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">значкі даверу</a> "
+"і дадайце віджэты ў раздзеле <a href=\"%2$s\">&quot;Знешні выгляд&quot; "
+"&gt; &quot;Віджэты&quot;</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Калі ласка, выберыце месца дастаўкі на карце."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

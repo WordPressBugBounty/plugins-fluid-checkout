@@ -19,6 +19,26 @@ Additional labels for beta builds are available as extensions to the MAJOR.MINOR
 
 [See latest changes in the plugin's readme.txt](https://github.com/fluid-checkout/fluid-checkout/blob/main/readme.txt)
 
+= 4.2.8 - 2026-10-26 =
+
+* Added checks whether the plugin is active before loading it, preparing for the upcoming release of Lite and PRO 5.0.
+
+= 4.2.7 - 2026-08-19 =
+
+* Bump tested up to WordPress 7.1+
+* Added: Compatibility with theme Sober (by Uixthemes).
+* Added: Compatibility with plugin CartFlows.
+* Fixed: Clear the state field when the country changes, so a state code from the previous country is not reused by mistake.
+* Fixed: Keep the selected country and state after a page refresh when address fields are re-initialized.
+* Fixed: TomSelect fields not changing value when pressing TAB after pre-selecting options using the keyboard arrow keys.
+* Fixed: Error when updating checkout before international phone utils finish loading, when that PRO feature is enabled.
+* Fixed: Fatal error when opening the WordPress block editor with WooCommerce Stripe active, caused by checking shipping needs while the cart is not available.
+
+= 4.2.6 - 2026-07-28 =
+
+* Bump tested up to upcoming WooCommerce 11.0.0 (RC).
+* Fixed: JavaScript error that could stop checkout updates and shipping totals from refreshing.
+
 = 4.2.5 - 2026-07-26 =
 
 * Bump tested up to WordPress 7.0.2 and WooCommerce 10.9.4

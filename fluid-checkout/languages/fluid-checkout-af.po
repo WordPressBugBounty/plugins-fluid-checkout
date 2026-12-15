@@ -5347,6 +5347,175 @@ msgstr ""
 "die mandjiebladsy verskyn totdat koepons geaktiveer is nie. <a "
 "href=\"%s\">Aktiveer koepons in WooCommerce-instellings</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Sykar"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Aktiveer die symandjielaai"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Vervang die mini-mandjie van WooCommerce en van die tans aktiewe tema met "
+"&#39;n laai wat van die kant van die skerm af inskuif. Geld nie vir die "
+"mandjie-, afhandeling-, dankie- of bestellingsbetalingsbladsye nie."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Aktiveer die symandjielaai om meer opsies te sien"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Posisie"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Kies van watter kant van die skerm die sykarretjielaai inskuif. Dieselfde "
+"kant word gebruik vir tale wat van links na regs en regs na links geskryf "
+"word."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Regs"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Links"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Voeg by mandjie"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Maak die symandjie oop nadat jy &#39;n produk by die mandjie op "
+"rekenaartoestelle gevoeg het"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Op tablette en groter skerms maak die laai langs die bladsy oop sodat "
+"kopers kan aanhou blaai. Gebruik die opsie hieronder om fone en ander smal "
+"skerms in te sluit."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Maak ook oop op selfoon"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Op fone en ander smal skerms dek die laai die volle skerm. Slegs beskikbaar "
+"wanneer die bogenoemde instelling geaktiveer is."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Maak die symandjie oop nadat jy &#39;n produk by die mandjie op mobiele "
+"toestelle gevoeg het"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Swewende knoppie"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Kies waar &#39;n swewende knoppie vertoon moet word wat die symandjie "
+"oopmaak. Nuttig wanneer die tans aktiewe tema nie &#39;n mandjieknoppie in "
+"sy koptekst vertoon nie."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Regs onder"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Links onder"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Regs bo"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Links bo"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Kies waar die koeponkode-afdeling in die symandjie verskyn. Geld slegs "
+"wanneer koepons in WooCommerce geaktiveer is."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Na die mandjie-items"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "In die symandjie-voetskrif"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Kies waar die kruisverkope-afdeling in die symandjie verskyn."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Bekyk mandjie-knoppie"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Beheer of die &quot;Bekyk mandjie&quot;-knoppie in die symandjie-voetskrif "
+"verskyn en hoe dit met die &quot;Kasino&quot;-knoppie uitgelê word."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Sy aan sy"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Gestapel"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"Gesplete sjabloon met 1 kolom uitleg word sonder die sekondêre kolom "
+"vertoon, tensy &#39;n widget by die sybalk gevoeg word. Aktiveer <a "
+"href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">vertrouenskentekens</a> en voeg "
+"widgets by vanaf <a href=\"%2$s\">Voorkoms &gt; Widgets</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Kies asseblief &#39;n afleweringsligging op die kaart."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

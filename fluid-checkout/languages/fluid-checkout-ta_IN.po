@@ -5475,6 +5475,181 @@ msgstr ""
 "இயக்கப்படும் வரை, கார்ட் பக்கத்தில் கூப்பன் பகுதி தோன்றாது. <a "
 "href=\"%s\">WooCommerce அமைப்புகளில் கூப்பன்களை இயக்கவும்</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "பக்க வண்டி"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "பக்கவாட்டு வண்டி இழுப்பறையை இயக்கவும்"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce மற்றும் தற்போது செயலில் உள்ள தீமில் இருக்கும் மினி கார்ட்டை, "
+"திரையின் பக்கவாட்டிலிருந்து உள்ளே சரியும் ஒரு டிராயரால் இது மாற்றுகிறது. "
+"இது கார்ட், செக்அவுட், நன்றி அல்லது ஆர்டர் கட்டணப் பக்கங்களுக்குப் "
+"பொருந்தாது."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "கூடுதல் விருப்பங்களைக் காண, பக்கவாட்டு வண்டி இழுப்பறையை இயக்கவும்."
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "பதவி"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"திரையின் எந்தப் பக்கத்திலிருந்து பக்கவாட்டு கார்ட் டிராயர் உள்ளே சரியும் "
+"என்பதைத் தேர்ந்தெடுக்கவும். இடமிருந்து வலமாகவும், வலமிருந்து இடமாகவும் "
+"எழுதப்படும் மொழிகளுக்கு ஒரே பக்கம் பயன்படுத்தப்படுகிறது."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "சரி"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "இடது"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "கூடையில் சேர்க்கவும்"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"டெஸ்க்டாப் சாதனங்களில் கார்ட்டில் ஒரு பொருளைச் சேர்த்த பிறகு, பக்கவாட்டு "
+"கார்ட்டைத் திறக்கவும்."
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"டேப்லெட்டுகள் மற்றும் பெரிய திரைகளில், வாடிக்கையாளர்கள் தொடர்ந்து உலாவும் "
+"வகையில், டிராயர் பக்கத்தின் அருகிலேயே திறக்கும். தொலைபேசிகள் மற்றும் பிற "
+"குறுகிய திரைகளையும் உள்ளடக்க, கீழே உள்ள விருப்பத்தைப் பயன்படுத்தவும்."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "மொபைலிலும் திறக்கவும்"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"தொலைபேசிகள் மற்றும் பிற குறுகிய திரைகளில், இந்த டிராயர் முழுத் திரையையும் "
+"மறைத்துவிடும். மேலே உள்ள அமைப்பு இயக்கப்பட்டிருக்கும்போது மட்டுமே இது "
+"கிடைக்கும்."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"மொபைல் சாதனங்களில் கார்ட்டில் ஒரு பொருளைச் சேர்த்த பிறகு, பக்கவாட்டு "
+"கார்ட்டைத் திறக்கவும்."
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "மிதக்கும் பொத்தான்"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"பக்கவாட்டு கார்ட்டைத் திறக்கும் மிதக்கும் பொத்தானை எங்கு காண்பிக்க வேண்டும் "
+"என்பதைத் தேர்ந்தெடுக்கவும். தற்போது செயலில் உள்ள தீம் அதன் ஹெடரில் கார்ட் "
+"பொத்தானைக் காண்பிக்காதபோது இது பயனுள்ளதாக இருக்கும்."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "கீழ் வலது"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "கீழ் இடது"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "மேல் வலது"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "மேல் இடது"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"பக்க வண்டியில் கூப்பன் குறியீடுகள் பகுதி எங்கு தோன்ற வேண்டும் என்பதைத் "
+"தேர்வு செய்யவும். WooCommerce-இல் கூப்பன்கள் இயக்கப்பட்டிருந்தால் மட்டுமே "
+"இது பொருந்தும்."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "வண்டியில் உள்ள பொருட்களுக்குப் பிறகு"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "பக்கவாட்டு கார்ட்ஃபூட்டரில்"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr ""
+"பக்க வண்டியில் குறுக்கு விற்பனைப் பிரிவு தோன்றும் இடத்தைத் "
+"தேர்ந்தெடுக்கவும்."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "வண்டியைப் பார்க்கும் பொத்தான்"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"பக்கவாட்டு கார்ட் அடிக்குறிப்பில் &#39;கார்ட்டைக் காண்க&#39; பொத்தான் தோன்ற "
+"வேண்டுமா என்பதையும், &#39;செக்அவுட்&#39; பொத்தானைக் கொண்டு அது எவ்வாறு "
+"அமைக்கப்பட வேண்டும் என்பதையும் கட்டுப்படுத்தவும்."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "அருகருகே"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "அடுக்கப்பட்ட"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"பக்கப்பட்டியில் ஒரு விட்ஜெட் சேர்க்கப்படாவிட்டால், 1 நெடுவரிசை தளவமைப்புடன் "
+"கூடிய பிரிக்கப்பட்ட டெம்ப்ளேட் இரண்டாம் நெடுவரிசை இல்லாமல் காட்டப்படும். <a "
+"href=\"%2$s\">தோற்றம் &gt; விட்ஜெட்டுகள்</a> என்பதிலிருந்து <a "
+"href=\"%1$s\" data-fc-settings-nav-link=\"trust_symbols\">நம்பகப் "
+"பேட்ஜ்களை</a> இயக்கி விட்ஜெட்டுகளைச் சேர்க்கவும்."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "வரைபடத்தில் விநியோக இடத்தைத் தேர்ந்தெடுக்கவும்."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

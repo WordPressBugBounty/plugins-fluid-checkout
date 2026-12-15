@@ -5322,6 +5322,173 @@ msgstr ""
 "varukorgssidan förrän rabattkoderna har aktiverats. <a href=\"%s\">Aktivera "
 "rabattkoder i WooCommerce-inställningarna</a>."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Sidovagn"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Aktivera sidolådan"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"Ersätter minikorgen från WooCommerce och det för närvarande aktiva temat "
+"med en utdragbar meny som glider in från sidan av skärmen. Gäller inte "
+"sidorna för varukorgen, kassan, tack-sidan eller betalningssidan."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Öppna sidolådan för att se fler alternativ"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Befattning"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Välj från vilken sida av skärmen sidovagnens låda ska glida in. Samma sida "
+"används för både språk som skrivs från vänster till höger och från höger "
+"till vänster."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Okej"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Vänster"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Lägg i varukorgen"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"Öppna sidovagnen efter att du har lagt till en produkt i varukorgen på "
+"stationära enheter"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"På surfplattor och större skärmar öppnas menyn bredvid sidan så att "
+"kunderna kan fortsätta att bläddra. Använd alternativet nedan för att "
+"inkludera mobiltelefoner och andra smala skärmar."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Finns även på mobilen"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"På mobiltelefoner och andra smala skärmar täcker menyn hela skärmen. Denna "
+"funktion är endast tillgänglig när inställningen ovan är aktiverad."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"Öppna sidovagnen efter att du har lagt till en produkt i varukorgen på "
+"mobila enheter"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Flytande knapp"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Välj var en flytande knapp som öppnar sidvagnen ska visas. Detta är "
+"praktiskt när det aktuella temat inte visar någon vagnsknapp i sidhuvudet."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Nederst till höger"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Nederst till vänster"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Överst till höger"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Överst till vänster"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Välj var avsnittet med kupongkoder ska visas i sidomenyn. Gäller endast när "
+"kuponger är aktiverade i WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Efter varorna i varukorgen"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "I sidovagnens sidfot"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Välj var avsnittet med korsförsäljning ska visas i sidokorgen."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "Knappen ”Visa varukorgen”"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"Ställ in om knappen ”Visa varukorgen” ska visas i sidfoten för varukorgen "
+"och hur den ska placeras i förhållande till knappen ”Gå till kassan”."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Sida vid sida"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Staplade"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"En delad mall med enkolumnslayout visas utan den sekundära kolumnen så "
+"länge ingen widget läggs till i sidofältet. Aktivera <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">förtroendemärken</a> och lägg "
+"till widgetar från <a href=\"%2$s\">Utseende > Widgets</a>."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Välj en leveransadress på kartan."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

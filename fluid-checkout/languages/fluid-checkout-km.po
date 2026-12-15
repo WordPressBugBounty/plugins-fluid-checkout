@@ -5340,6 +5340,171 @@ msgstr ""
 "ផ្នែកគូប៉ុងនឹងមិនបង្ហាញនៅលើទំព័ររទេះទេ រហូតដល់គូប៉ុងត្រូវបានបើក។ <a "
 "href=\"%s\">សូមបើកគូប៉ុងនៅក្នុងការកំណត់ WooCommerce</a> ។"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "រទេះ​ចំហៀង"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "បើកដំណើរការថតរទេះចំហៀង"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"ជំនួសរទេះខ្នាតតូចពី WooCommerce "
+"និងពីស្បែកសកម្មបច្ចុប្បន្នជាមួយនឹងថតដែលរអិលចូលពីចំហៀងអេក្រង់។ "
+"មិនអនុវត្តចំពោះរទេះ ការទូទាត់ប្រាក់ ការថ្លែងអំណរគុណ "
+"ឬទំព័របង់ប្រាក់បញ្ជាទិញទេ។"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "បើកថតរទេះចំហៀងដើម្បីមើលជម្រើសច្រើនទៀត"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "តំណែង"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"ជ្រើសរើសផ្នែកណាមួយនៃអេក្រង់ដែលថតរទេះចំហៀងរអិលចូល។ "
+"ផ្នែកដូចគ្នានេះត្រូវបានប្រើសម្រាប់ភាសាពីឆ្វេងទៅស្តាំ និងពីស្តាំទៅឆ្វេង។"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "ស្តាំ"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "ឆ្វេង"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "បន្ថែមទៅក្នុងរទេះ"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "បើករទេះចំហៀងបន្ទាប់ពីបន្ថែមផលិតផលទៅក្នុងរទេះនៅលើឧបករណ៍កុំព្យូទ័រលើតុ"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"នៅលើថេប្លេត និងអេក្រង់ធំជាងនេះ ថតនឹងបើកនៅក្បែរទំព័រ "
+"ដូច្នេះអ្នកទិញទំនិញអាចបន្តរកមើលបាន។ "
+"ប្រើជម្រើសខាងក្រោមដើម្បីរួមបញ្ចូលទូរស័ព្ទ និងអេក្រង់តូចចង្អៀតផ្សេងទៀត។"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "បើកនៅលើទូរសព្ទដៃផងដែរ"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"នៅលើទូរសព្ទ និងអេក្រង់តូចចង្អៀតផ្សេងទៀត ថតគ្របដណ្តប់លើអេក្រង់ពេញ។ "
+"អាចប្រើបានតែនៅពេលដែលការកំណត់ខាងលើត្រូវបានបើកប៉ុណ្ណោះ។"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "បើករទេះចំហៀងបន្ទាប់ពីបន្ថែមផលិតផលទៅក្នុងរទេះនៅលើឧបករណ៍ចល័ត"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "ប៊ូតុងអណ្តែត"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"ជ្រើសរើសកន្លែងដែលត្រូវបង្ហាញប៊ូតុងអណ្តែតដែលបើករទេះចំហៀង។ "
+"មានប្រយោជន៍នៅពេលដែលស្បែកសកម្មបច្ចុប្បន្នមិនបង្ហាញប៊ូតុងរទេះនៅក្នុងបឋមកថារបស់"
+"វា។"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "ខាងស្តាំខាងក្រោម"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "ខាងក្រោមឆ្វេង"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ខាងស្តាំខាងលើ"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ខាងលើឆ្វេង"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"ជ្រើសរើសកន្លែងដែលផ្នែកលេខកូដគូប៉ុងលេចឡើងនៅក្នុងរទេះចំហៀង។ "
+"អនុវត្តតែនៅពេលដែលគូប៉ុងត្រូវបានបើកនៅក្នុង WooCommerce ប៉ុណ្ណោះ។"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "បន្ទាប់ពីទំនិញក្នុងរទេះ"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "នៅក្នុងបាតកថារទេះចំហៀង"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "ជ្រើសរើសកន្លែងដែលផ្នែកលក់ឆ្លងលេចឡើងនៅក្នុងរទេះចំហៀង។"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "ប៊ូតុងមើលរទេះ"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"គ្រប់គ្រងថាតើប៊ូតុង មើលរទេះ លេចឡើងនៅក្នុងបាតកថារទេះចំហៀងឬអត់ "
+"និងរបៀបដែលវាត្រូវបានរៀបចំជាមួយប៊ូតុង ទូទាត់ប្រាក់។"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "នៅក្បែរគ្នា"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ជង់​គ្នា"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"គំរូ​បំបែក​ដែល​មាន​ប្លង់​ជួរឈរ​មួយ​នឹង​បង្ហាញ​ដោយ​គ្មាន​ជួរឈរ​បន្ទាប់បន្សំ "
+"លុះត្រា​តែ​មាន​ធាតុក្រាហ្វិក​មួយ​ត្រូវ​បាន​បន្ថែម​ទៅ​របារ​ចំហៀង។ បើក <a "
+"href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">​សញ្ញា​ទំនុកចិត្ត</a> "
+"ហើយ​បន្ថែម​ធាតុក្រាហ្វិក​ពី <a href=\"%2$s\">Appearance &gt; Widgets</a> ។"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "សូមជ្រើសរើសទីតាំងដឹកជញ្ជូននៅលើផែនទី។"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

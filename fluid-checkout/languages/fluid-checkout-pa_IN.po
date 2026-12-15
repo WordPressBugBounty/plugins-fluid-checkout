@@ -5261,6 +5261,170 @@ msgstr ""
 "ਦਿਖਾਈ ਨਹੀਂ ਦੇਵੇਗਾ ਜਦੋਂ ਤੱਕ ਕੂਪਨ ਸਮਰੱਥ ਨਹੀਂ ਹੁੰਦੇ। <a "
 "href=\"%s\">WooCommerce ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕੂਪਨ ਸਮਰੱਥ ਕਰੋ</a> ।"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "ਸਾਈਡ ਕਾਰਟ"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "ਸਾਈਡ ਕਾਰਟ ਦਰਾਜ਼ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce ਅਤੇ ਮੌਜੂਦਾ ਕਿਰਿਆਸ਼ੀਲ ਥੀਮ ਤੋਂ ਮਿੰਨੀ ਕਾਰਟ ਨੂੰ ਇੱਕ ਦਰਾਜ਼ ਨਾਲ ਬਦਲਦਾ "
+"ਹੈ ਜੋ ਸਕ੍ਰੀਨ ਦੇ ਪਾਸੇ ਤੋਂ ਅੰਦਰ ਸਲਾਈਡ ਕਰਦਾ ਹੈ। ਕਾਰਟ, ਚੈੱਕਆਉਟ, ਧੰਨਵਾਦ, ਜਾਂ "
+"ਆਰਡਰ ਭੁਗਤਾਨ ਪੰਨਿਆਂ &#39;ਤੇ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦਾ।"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "ਹੋਰ ਵਿਕਲਪ ਦੇਖਣ ਲਈ ਸਾਈਡ ਕਾਰਟ ਦਰਾਜ਼ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "ਸਥਿਤੀ"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"ਚੁਣੋ ਕਿ ਸਾਈਡ ਕਾਰਟ ਦਰਾਜ਼ ਸਕ੍ਰੀਨ ਦੇ ਕਿਸ ਪਾਸੇ ਤੋਂ ਅੰਦਰ ਸਲਾਈਡ ਕਰਦਾ ਹੈ। "
+"ਖੱਬੇ-ਤੋਂ-ਸੱਜੇ ਅਤੇ ਸੱਜੇ-ਤੋਂ-ਖੱਬੇ ਭਾਸ਼ਾਵਾਂ ਲਈ ਇੱਕੋ ਪਾਸੇ ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਜਾਂਦੀ "
+"ਹੈ।"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "ਸੱਜਾ"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "ਖੱਬੇ"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "ਠੇਲ੍ਹੇ ਵਿੱਚ ਪਾਓ"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "ਡੈਸਕਟੌਪ ਡਿਵਾਈਸਾਂ &#39;ਤੇ ਕਾਰਟ ਵਿੱਚ ਉਤਪਾਦ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਸਾਈਡ ਕਾਰਟ ਖੋਲ੍ਹੋ।"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"ਟੈਬਲੇਟਾਂ ਅਤੇ ਵੱਡੀਆਂ ਸਕ੍ਰੀਨਾਂ &#39;ਤੇ, ਦਰਾਜ਼ ਪੰਨੇ ਦੇ ਨਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ ਤਾਂ ਜੋ "
+"ਖਰੀਦਦਾਰ ਬ੍ਰਾਊਜ਼ਿੰਗ ਜਾਰੀ ਰੱਖ ਸਕਣ। ਫ਼ੋਨ ਅਤੇ ਹੋਰ ਤੰਗ ਸਕ੍ਰੀਨਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨ ਲਈ "
+"ਹੇਠਾਂ ਦਿੱਤੇ ਵਿਕਲਪ ਦੀ ਵਰਤੋਂ ਕਰੋ।"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "ਮੋਬਾਈਲ &#39;ਤੇ ਵੀ ਖੋਲ੍ਹੋ"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"ਫ਼ੋਨਾਂ ਅਤੇ ਹੋਰ ਤੰਗ ਸਕ੍ਰੀਨਾਂ &#39;ਤੇ, ਦਰਾਜ਼ ਪੂਰੀ ਸਕ੍ਰੀਨ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ। "
+"ਸਿਰਫ਼ ਉਦੋਂ ਹੀ ਉਪਲਬਧ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਉੱਪਰ ਦਿੱਤੀ ਸੈਟਿੰਗ ਚਾਲੂ ਹੁੰਦੀ ਹੈ।"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "ਮੋਬਾਈਲ ਡਿਵਾਈਸਾਂ &#39;ਤੇ ਕਾਰਟ ਵਿੱਚ ਉਤਪਾਦ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਸਾਈਡ ਕਾਰਟ ਖੋਲ੍ਹੋ।"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "ਫਲੋਟਿੰਗ ਬਟਨ"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"ਚੁਣੋ ਕਿ ਸਾਈਡ ਕਾਰਟ ਨੂੰ ਖੋਲ੍ਹਣ ਵਾਲੇ ਫਲੋਟਿੰਗ ਬਟਨ ਨੂੰ ਕਿੱਥੇ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਨਾ ਹੈ। "
+"ਉਪਯੋਗੀ ਜਦੋਂ ਮੌਜੂਦਾ ਕਿਰਿਆਸ਼ੀਲ ਥੀਮ ਆਪਣੇ ਹੈਡਰ ਵਿੱਚ ਕਾਰਟ ਬਟਨ ਨਹੀਂ ਪ੍ਰਦਰਸ਼ਿਤ "
+"ਕਰਦਾ ਹੈ।"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "ਹੇਠਾਂ ਸੱਜੇ"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "ਹੇਠਾਂ ਖੱਬੇ"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ਉੱਪਰ ਸੱਜੇ"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ਉੱਪਰ ਖੱਬੇ"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"ਚੁਣੋ ਕਿ ਸਾਈਡ ਕਾਰਟ ਵਿੱਚ ਕੂਪਨ ਕੋਡ ਸੈਕਸ਼ਨ ਕਿੱਥੇ ਦਿਖਾਈ ਦੇਵੇਗਾ। ਸਿਰਫ਼ ਉਦੋਂ ਲਾਗੂ "
+"ਹੁੰਦਾ ਹੈ ਜਦੋਂ WooCommerce ਵਿੱਚ ਕੂਪਨ ਸਮਰੱਥ ਹੁੰਦੇ ਹਨ।"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "ਕਾਰਟ ਆਈਟਮਾਂ ਤੋਂ ਬਾਅਦ"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "ਸਾਈਡ ਕਾਰਟ ਫੁੱਟਰ ਵਿੱਚ"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "ਚੁਣੋ ਕਿ ਸਾਈਡ ਕਾਰਟ ਵਿੱਚ ਕਰਾਸ-ਸੇਲਜ਼ ਸੈਕਸ਼ਨ ਕਿੱਥੇ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "ਕਾਰਟ ਬਟਨ ਦੇਖੋ"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"ਕੰਟਰੋਲ ਕਰੋ ਕਿ ਕੀ ਕਾਰਟ ਵੇਖੋ ਬਟਨ ਸਾਈਡ ਕਾਰਟ ਫੁੱਟਰ ਵਿੱਚ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ ਅਤੇ "
+"ਇਸਨੂੰ ਚੈੱਕਆਉਟ ਬਟਨ ਨਾਲ ਕਿਵੇਂ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "ਨਾਲ-ਨਾਲ"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "ਸਟੈਕਡ"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"1 ਕਾਲਮ ਲੇਆਉਟ ਵਾਲਾ ਸਪਲਿਟ ਟੈਂਪਲੇਟ ਸੈਕੰਡਰੀ ਕਾਲਮ ਤੋਂ ਬਿਨਾਂ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ ਜਦੋਂ "
+"ਤੱਕ ਕਿ ਸਾਈਡਬਾਰ ਵਿੱਚ ਇੱਕ ਵਿਜੇਟ ਨਹੀਂ ਜੋੜਿਆ ਜਾਂਦਾ। <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">ਟਰੱਸਟ ਬੈਜ ਨੂੰ</a> ਸਮਰੱਥ ਬਣਾਓ "
+"ਅਤੇ <a href=\"%2$s\">ਦਿੱਖ &gt; ਵਿਜੇਟਸ</a> ਤੋਂ ਵਿਜੇਟ ਸ਼ਾਮਲ ਕਰੋ।"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "ਕਿਰਪਾ ਕਰਕੇ ਨਕਸ਼ੇ &#39;ਤੇ ਡਿਲੀਵਰੀ ਸਥਾਨ ਚੁਣੋ।"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

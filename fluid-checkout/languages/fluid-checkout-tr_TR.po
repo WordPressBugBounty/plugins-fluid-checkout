@@ -5503,6 +5503,171 @@ msgstr ""
 "etkinleştirilene kadar sepet sayfasında kupon bölümü görünmeyecektir. <a "
 "href=\"%s\">WooCommerce ayarlarından kuponları etkinleştirin</a>."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "Yan sepet"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "Yan sepet çekmecesini etkinleştirin"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce’teki ve şu anda etkin olan temadaki mini sepeti, ekranın "
+"kenarından kayarak açılan bir çekmeceyle değiştirir. Sepet, ödeme, teşekkür "
+"ve sipariş ödeme sayfalarına uygulanmaz."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "Daha fazla seçenek görmek için yan sepet çekmecesini açın"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "Pozisyon"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"Yan çekmecenin ekranın hangi tarafından içeri kayacağını seçin. Soldan sağa "
+"ve sağdan sola yazılan diller için aynı taraf kullanılır."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "Doğru"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "Sol"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "Sepete ekle"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "Masaüstü cihazlarda sepete bir ürün ekledikten sonra yan sepeti açın"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"Tabletlerde ve daha geniş ekranlarda, çekmece sayfanın yanında açılır; "
+"böylece alışveriş yapanlar gezinmeye devam edebilir. Akıllı telefonları ve "
+"diğer dar ekranları da dahil etmek için aşağıdaki seçeneği kullanın."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "Mobil cihazlarda da erişilebilir"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"Telefonlarda ve diğer dar ekranlarda, çekmece ekranın tamamını kaplar. "
+"Yalnızca yukarıdaki ayar etkinleştirildiğinde kullanılabilir."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "Mobil cihazlarda sepete bir ürün ekledikten sonra yan sepeti açın"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "Yüzen düğme"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"Yan sepeti açan kayan düğmenin nerede görüntüleneceğini seçin. Bu özellik, "
+"o anda etkin olan temanın başlığında sepet düğmesi bulunmadığında "
+"kullanışlıdır."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "Sağ alt köşe"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "Sol alt köşe"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "Sağ üst köşe"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "Sol üst köşe"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"Yan sepet içinde kupon kodları bölümünün nerede görüneceğini seçin. Bu "
+"seçenek, yalnızca WooCommerce’de kuponlar etkinleştirildiğinde geçerlidir."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "Sepetteki ürünler"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "Yan sepetin altbilgisinde"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "Yan sepet içinde çapraz satış bölümünün nerede görüneceğini seçin."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "\"Sepeti Görüntüle\" düğmesi"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"“Sepeti Görüntüle” düğmesinin yan sepet altbilgisinde görünip "
+"görünmeyeceğini ve “Ödeme” düğmesiyle birlikte nasıl düzenleneceğini "
+"belirleyin."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "Yan yana"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "Üst üste dizilmiş"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"1 sütunlu düzeni olan bölünmüş şablon, kenar çubuğuna bir widget "
+"eklenmedikçe ikincil sütun olmadan görüntülenir. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">güven rozetlerini</a> "
+"etkinleştirin ve <a href=\"%2$s\">Görünüm > Widget'lar</a> bölümünden "
+"widget'lar ekleyin."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "Lütfen harita üzerinde bir teslimat yeri seçin."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

@@ -5100,6 +5100,167 @@ msgstr ""
 "קודי קופון מושבתים ב-WooCommerce. מדור הקופונים לא יופיע בדף עגלת הקניות עד "
 "להפעלת הקופונים. <a href=\"%s\">הפעל קופונים בהגדרות WooCommerce</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "עגלת צד"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "הפעל את מגירת העגלה הצדדית"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"מחליף את עגלת הקניות הקטנה מ-WooCommerce ומתבנית הפעילה כעת במגירה הנכנסת "
+"פנימה מצד המסך. לא חל על עגלת הקניות, התשלום, התודה או דפי התשלום עבור "
+"הזמנות."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "הפעל את מגירת העגלה הצדדית כדי לראות אפשרויות נוספות"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "מַצָב"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"בחר מאיזה צד של המסך מגירת העגלה הצדדית נכנסת. אותו צד משמש לשפות שנכתבות "
+"משמאל לימין ומימין לשמאל."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "יָמִינָה"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "שְׁמֹאל"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "הוסף לעגלה"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "פתח את עגלת הקניות הצדדית לאחר הוספת מוצר לעגלה במחשבים שולחניים"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"בטאבלטים ובמסכים גדולים יותר, המגירה נפתחת לצד הדף כך שקונים יכולים להמשיך "
+"לגלוש. השתמשו באפשרות למטה כדי לכלול טלפונים ומסכים צרים אחרים."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "פתוח גם בנייד"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"בטלפונים ובמסכים צרים אחרים, המגירה מכסה את כל המסך. זמין רק כאשר ההגדרה "
+"לעיל מופעלת."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "פתח את עגלת הקניות הצדדית לאחר הוספת מוצר לעגלה במכשירים ניידים"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "כפתור צף"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"בחר היכן להציג כפתור צף שפותח את עגלת הקניות הצדדית. שימושי כאשר ערכת הנושא "
+"הפעילה כעת אינה מציגה כפתור עגלה בכותרת שלה."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "למטה מימין"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "למטה משמאל"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "למעלה מימין"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "למעלה משמאל"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"בחרו היכן יופיע מדור קודי הקופון בעגלת הצד. תקף רק כאשר קופונים מופעלים "
+"ב-WooCommerce."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "אחרי פריטי העגלה"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "בתחתית העגלה הצדדית"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "בחר היכן יופיע מדור המכירות הצולבות בעגלת הצד."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "כפתור הצג עגלה"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"קבע האם לחצן &quot;הצג עגלה&quot; מופיע בתחתית עגלת הקניות הצדדית וכיצד הוא "
+"מוצג יחד עם לחצן &quot;קופה&quot;."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "זֶה בְּצַד זֶה"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "מְגוּבָּב"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"תבנית מפוצלת עם פריסת עמודה אחת מוצגת ללא העמודה המשנית אלא אם כן נוסף "
+"ווידג&#39;ט לסרגל הצד. הפעל <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">תגי אמון</a> והוסף "
+"ווידג&#39;טים דרך <a href=\"%2$s\">מראה &gt; ווידג&#39;טים</a> ."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "אנא בחר מיקום משלוח על המפה."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

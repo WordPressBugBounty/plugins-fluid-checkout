@@ -4817,6 +4817,151 @@ msgstr ""
 "WooCommerce 中已禁用优惠券代码。在启用优惠券之前，购物车页面上不会显示优惠券区域。<a href=\"%s\">在 WooCommerce "
 "设置中启用优惠券</a>。"
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "侧车"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "启用侧边推车抽屉"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr "将 WooCommerce 以及当前启用主题中的迷你购物车替换为从屏幕侧边滑出的抽屉式购物车。此功能不适用于购物车、结账、感谢页或订单支付页面。"
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "启用侧边抽屉以查看更多选项"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "职位"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr "请选择侧边推车抽屉从屏幕的哪一侧滑入。无论从左到右还是从右到左的语言，均使用同一侧。"
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "对"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "左"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "加入购物车"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "在桌面设备上将商品加入购物车后，打开侧边购物车"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr "在平板电脑和更大屏幕上，侧边栏会显示在页面旁边，以便购物者继续浏览。请使用下方的选项，以涵盖手机和其他窄屏设备。"
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "移动端也可访问"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr "在手机和其他窄屏设备上，抽屉会覆盖整个屏幕。仅在启用上述设置时可用。"
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "在移动设备上将商品加入购物车后，打开侧边购物车"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "悬浮按钮"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr "选择要显示浮动按钮的位置，点击该按钮可打开侧边购物车。当当前启用的主题在页眉中未显示购物车按钮时，此功能非常有用。"
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "右下角"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "左下角"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "右上角"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "左上角"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr "选择优惠码区域在侧边购物车中的显示位置。仅当 WooCommerce 中启用了优惠券功能时才适用。"
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "购物车中的商品之后"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "在侧边栏页脚中"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "选择“交叉销售”板块在侧边购物车中的显示位置。"
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "“查看购物车”按钮"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr "控制“查看购物车”按钮是否显示在侧边购物车页面的页脚中，以及该按钮与“结账”按钮的布局方式。"
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "并排"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "堆叠"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"采用单栏布局的分栏模板在未向侧边栏添加小工具时，不会显示次级栏目。 启用 <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">信任徽章</a>，并从 <a "
+"href=\"%2$s\">“外观” > “小工具”</a> 中添加小工具。"
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "请在地图上选择一个送货地点。"
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

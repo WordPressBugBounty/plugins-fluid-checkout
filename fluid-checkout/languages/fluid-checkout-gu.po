@@ -5245,6 +5245,168 @@ msgstr ""
 "વિભાગ કાર્ટ પૃષ્ઠ પર દેખાશે નહીં. <a href=\"%s\">WooCommerce સેટિંગ્સમાં "
 "કૂપન્સ સક્ષમ કરો</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "સાઇડ કાર્ટ"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "સાઇડ કાર્ટ ડ્રોઅર સક્ષમ કરો"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce અને હાલમાં સક્રિય થીમમાંથી મીની કાર્ટને સ્ક્રીનની બાજુથી સ્લાઇડ "
+"થતા ડ્રોઅરથી બદલે છે. કાર્ટ, ચેકઆઉટ, આભાર અથવા ઓર્ડર પે પેજ પર લાગુ પડતું "
+"નથી."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "વધુ વિકલ્પો જોવા માટે સાઇડ કાર્ટ ડ્રોઅરને સક્ષમ કરો"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "પદ"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"સ્ક્રીનની કઈ બાજુથી સાઇડ કાર્ટ ડ્રોઅર સ્લાઇડ કરે છે તે પસંદ કરો. ડાબેથી "
+"જમણે અને જમણેથી ડાબે ભાષાઓ માટે સમાન બાજુનો ઉપયોગ થાય છે."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "અધિકાર"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "ડાબે"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "કાર્ટમાં ઉમેરો"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "ડેસ્કટોપ ડિવાઇસ પર કાર્ટમાં પ્રોડક્ટ ઉમેર્યા પછી સાઇડ કાર્ટ ખોલો"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"ટેબ્લેટ અને મોટી સ્ક્રીન પર, ડ્રોઅર પેજની બાજુમાં ખુલે છે જેથી ખરીદદારો "
+"બ્રાઉઝ કરવાનું ચાલુ રાખી શકે. ફોન અને અન્ય સાંકડી સ્ક્રીનનો સમાવેશ કરવા "
+"માટે નીચેના વિકલ્પનો ઉપયોગ કરો."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "મોબાઇલ પર પણ ખોલો"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"ફોન અને અન્ય સાંકડી સ્ક્રીન પર, ડ્રોઅર પૂર્ણ સ્ક્રીનને આવરી લે છે. ઉપરોક્ત "
+"સેટિંગ સક્ષમ હોય ત્યારે જ ઉપલબ્ધ."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "મોબાઇલ ઉપકરણો પર કાર્ટમાં ઉત્પાદન ઉમેર્યા પછી સાઇડ કાર્ટ ખોલો"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "ફ્લોટિંગ બટન"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"સાઇડ કાર્ટ ખોલતું ફ્લોટિંગ બટન ક્યાં પ્રદર્શિત કરવું તે પસંદ કરો. જ્યારે "
+"હાલમાં સક્રિય થીમ તેના હેડરમાં કાર્ટ બટન પ્રદર્શિત ન કરે ત્યારે ઉપયોગી."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "નીચે જમણે"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "નીચે ડાબે"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "ઉપર જમણે"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "ઉપર ડાબી બાજુ"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"બાજુના કાર્ટમાં કૂપન કોડ્સ વિભાગ ક્યાં દેખાય છે તે પસંદ કરો. WooCommerce "
+"માં કૂપન્સ સક્ષમ હોય ત્યારે જ લાગુ પડે છે."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "કાર્ટની વસ્તુઓ પછી"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "બાજુના કાર્ટ ફૂટરમાં"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "બાજુના કાર્ટમાં ક્રોસ-સેલ્સ વિભાગ ક્યાં દેખાય છે તે પસંદ કરો."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "કાર્ટ જુઓ બટન"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"બાજુના કાર્ટ ફૂટરમાં વ્યૂ કાર્ટ બટન દેખાય છે કે નહીં અને ચેકઆઉટ બટન વડે તે "
+"કેવી રીતે ગોઠવાય છે તે નિયંત્રિત કરો."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "બાજુ બાજુ"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "સ્ટેક્ડ"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"૧ કૉલમ લેઆઉટ સાથે સ્પ્લિટ ટેમ્પ્લેટ ગૌણ કૉલમ વિના દેખાય છે સિવાય કે "
+"સાઇડબારમાં વિજેટ ઉમેરવામાં આવે. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">ટ્રસ્ટ બેજેસ</a> સક્ષમ કરો અને "
+"<a href=\"%2$s\">દેખાવ &gt; વિજેટ્સમાંથી</a> વિજેટ્સ ઉમેરો."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "કૃપા કરીને નકશા પર ડિલિવરી સ્થાન પસંદ કરો."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

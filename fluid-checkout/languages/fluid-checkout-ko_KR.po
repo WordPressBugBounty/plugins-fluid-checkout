@@ -4907,6 +4907,159 @@ msgstr ""
 "WooCommerce에서 쿠폰 코드가 비활성화되어 있습니다. 쿠폰이 활성화될 때까지 장바구니 페이지에 쿠폰 섹션이 표시되지 않습니다. "
 "<a href=\"%s\">WooCommerce 설정에서 쿠폰 활성화하기</a>."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "사이드 카트"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "사이드 카트 서랍을 열기"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"WooCommerce 및 현재 활성화된 테마의 미니 장바구니를 화면 측면에서 미끄러지듯 나타나는 드로어로 대체합니다. 장바구니, 결제, "
+"감사, 주문 결제 페이지에는 적용되지 않습니다."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "사이드 카트 서랍을 열면 더 많은 옵션을 확인할 수 있습니다."
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "직책"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"화면 양쪽 중 사이드 카트 서랍이 어느 쪽에서 미끄러져 들어오도록 할지 선택하세요. 좌에서 우로 읽는 언어와 우에서 좌로 읽는 언어 "
+"모두 동일한 쪽이 사용됩니다."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "맞아요"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "왼쪽"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "장바구니에 담기"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr "데스크톱 기기에서 장바구니에 상품을 추가한 후 측면 장바구니를 열기"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"태블릿이나 더 큰 화면에서는 드로어가 페이지 옆에 열리므로, 쇼핑객은 계속해서 상품을 둘러볼 수 있습니다. 휴대폰이나 기타 화면이 좁은 "
+"기기도 포함하려면 아래 옵션을 사용하세요."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "모바일에서도 이용 가능"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr "휴대폰이나 기타 화면이 좁은 기기에서는 드로어가 화면 전체를 가립니다. 이 기능은 위의 설정이 활성화된 경우에만 사용할 수 있습니다."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr "모바일 기기에서 장바구니에 상품을 추가한 후 측면 장바구니를 열어주세요"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "플로팅 버튼"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"사이드 장바구니를 여는 플로팅 버튼을 표시할 위치를 선택하세요. 현재 활성화된 테마의 헤더에 장바구니 버튼이 표시되지 않을 때 "
+"유용합니다."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "오른쪽 아래"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "왼쪽 아래"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "오른쪽 상단"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "왼쪽 상단"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr "사이드 카트에서 쿠폰 코드 섹션이 표시될 위치를 선택하세요. WooCommerce에서 쿠폰 기능이 활성화된 경우에만 적용됩니다."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "장바구니 상품 이후"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "사이드 카트 하단부"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "사이드 카트에서 교차 판매 섹션이 표시될 위치를 선택하세요."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "장바구니 보기 버튼"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr "측면 장바구니 하단부에 ‘장바구니 보기’ 버튼이 표시될지 여부와 ‘결제’ 버튼과의 배치 방식을 설정할 수 있습니다."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "나란히"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "쌓인"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"1열 레이아웃의 분할 템플릿은 사이드바에 위젯을 추가하지 않으면 보조 열이 표시되지 않습니다. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">신뢰 배지</a>를 활성화하고 <a "
+"href=\"%2$s\">외관 > 위젯</a>에서 위젯을 추가하세요."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "지도에서 배송지를 선택해 주세요."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

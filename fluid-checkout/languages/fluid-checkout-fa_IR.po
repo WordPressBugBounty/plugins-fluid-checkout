@@ -5254,6 +5254,173 @@ msgstr ""
 "نشوند، در صفحه سبد خرید نمایش داده نمی‌شود. <a href=\"%s\">کوپن‌ها را در "
 "تنظیمات ووکامرس فعال کنید</a> ."
 
+#: inc/admin/admin-settings-cart.php:268, inc/admin/admin-settings-cart.php:280, inc/admin/admin-settings-preview.php:107
+msgid "Side cart"
+msgstr "سبد خرید جانبی"
+
+#: inc/admin/admin-settings-cart.php:281
+msgid "Enable the side cart drawer"
+msgstr "کشوی کناری چرخ دستی را فعال کنید"
+
+#: inc/admin/admin-settings-cart.php:282
+msgid ""
+"Replaces the mini cart from WooCommerce and from the currently active theme "
+"with a drawer that slides in from the side of the screen. Does not apply to "
+"the cart, checkout, thank you, or order pay pages."
+msgstr ""
+"سبد خرید کوچک ووکامرس و قالب فعال فعلی را با یک کشو که از کنار صفحه نمایش "
+"به داخل کشیده می‌شود، جایگزین می‌کند. این قابلیت برای صفحات سبد خرید، "
+"پرداخت، تشکر یا پرداخت سفارش اعمال نمی‌شود."
+
+#: inc/admin/admin-settings-cart.php:293
+msgid "Enable the side cart drawer to see more options"
+msgstr "کشوی کناری سبد خرید را فعال کنید تا گزینه‌های بیشتری ببینید"
+
+#: inc/admin/admin-settings-cart.php:304
+msgid "Position"
+msgstr "موقعیت"
+
+#: inc/admin/admin-settings-cart.php:306
+msgid ""
+"Select which side of the screen the side cart drawer slides in from. The "
+"same side is used for left-to-right and right-to-left languages."
+msgstr ""
+"انتخاب کنید که کشوی چرخ دستی کناری از کدام سمت صفحه نمایش به داخل کشیده "
+"شود. همان سمت برای زبان‌های چپ به راست و راست به چپ استفاده می‌شود."
+
+#: inc/admin/admin-settings-cart.php:310
+msgid "Right"
+msgstr "درست"
+
+#: inc/admin/admin-settings-cart.php:311
+msgid "Left"
+msgstr "چپ"
+
+#: inc/admin/admin-settings-cart.php:324
+msgid "Add to cart"
+msgstr "افزودن به سبد خرید"
+
+#: inc/admin/admin-settings-cart.php:325
+msgid "Open the side cart after adding a product to the cart on desktop devices"
+msgstr ""
+"بعد از افزودن محصول به سبد خرید در دستگاه‌های رومیزی، سبد خرید جانبی را باز "
+"کنید"
+
+#: inc/admin/admin-settings-cart.php:326
+msgid ""
+"On tablets and larger screens, the drawer opens beside the page so shoppers "
+"can keep browsing. Use the option below to include phones and other narrow "
+"screens."
+msgstr ""
+"در تبلت‌ها و صفحات نمایش بزرگتر، کشو در کنار صفحه باز می‌شود تا خریداران "
+"بتوانند به گشت و گذار ادامه دهند. از گزینه زیر برای گنجاندن تلفن‌ها و سایر "
+"صفحات نمایش باریک استفاده کنید."
+
+#: inc/admin/admin-settings-cart.php:341
+msgid "Open also on mobile"
+msgstr "همچنین روی موبایل باز می‌شود"
+
+#: inc/admin/admin-settings-cart.php:342
+msgid ""
+"On phones and other narrow screens, the drawer covers the full screen. Only "
+"available when the setting above is enabled."
+msgstr ""
+"در تلفن‌ها و سایر صفحات نمایش باریک، کشو تمام صفحه را می‌پوشاند. فقط زمانی "
+"که تنظیم بالا فعال باشد، در دسترس است."
+
+#: inc/admin/admin-settings-cart.php:349
+msgid "Open the side cart after adding a product to the cart on mobile devices"
+msgstr ""
+"بعد از افزودن محصول به سبد خرید در دستگاه‌های تلفن همراه، سبد خرید جانبی را "
+"باز کنید"
+
+#: inc/admin/admin-settings-cart.php:357
+msgid "Floating button"
+msgstr "دکمه شناور"
+
+#: inc/admin/admin-settings-cart.php:359
+msgid ""
+"Select where to display a floating button that opens the side cart. Useful "
+"when the currently active theme does not display a cart button in its "
+"header."
+msgstr ""
+"انتخاب کنید که دکمه شناوری که سبد خرید جانبی را باز می‌کند، کجا نمایش داده "
+"شود. این گزینه زمانی مفید است که قالب فعال فعلی، دکمه سبد خرید را در سربرگ "
+"خود نمایش نمی‌دهد."
+
+#: inc/admin/admin-settings-cart.php:364
+msgid "Bottom right"
+msgstr "پایین سمت راست"
+
+#: inc/admin/admin-settings-cart.php:365
+msgid "Bottom left"
+msgstr "پایین سمت چپ"
+
+#: inc/admin/admin-settings-cart.php:366
+msgid "Top right"
+msgstr "بالا سمت راست"
+
+#: inc/admin/admin-settings-cart.php:367
+msgid "Top left"
+msgstr "بالا سمت چپ"
+
+#: inc/admin/admin-settings-cart.php:382
+msgid ""
+"Choose where the coupon codes section appears in the side cart. Only "
+"applies when coupons are enabled in WooCommerce."
+msgstr ""
+"انتخاب کنید که بخش کدهای تخفیف در سبد خرید کناری کجا نمایش داده شود. فقط "
+"زمانی اعمال می‌شود که کوپن‌ها در ووکامرس فعال باشند."
+
+#: inc/admin/admin-settings-cart.php:387, inc/admin/admin-settings-cart.php:408
+msgid "After the cart items"
+msgstr "بعد از اقلام سبد خرید"
+
+#: inc/admin/admin-settings-cart.php:388, inc/admin/admin-settings-cart.php:409
+msgid "In the side cart footer"
+msgstr "در پاورقی سبد خرید کناری"
+
+#: inc/admin/admin-settings-cart.php:403
+msgid "Choose where the cross-sells section appears in the side cart."
+msgstr "انتخاب کنید که بخش فروش متقابل در سبد خرید کناری کجا نمایش داده شود."
+
+#: inc/admin/admin-settings-cart.php:422
+msgid "View cart button"
+msgstr "دکمه مشاهده سبد خرید"
+
+#: inc/admin/admin-settings-cart.php:424
+msgid ""
+"Control whether the View cart button appears in the side cart footer and "
+"how it is laid out with the Checkout button."
+msgstr ""
+"کنترل کنید که آیا دکمه «مشاهده سبد خرید» در پاورقی سبد خرید نمایش داده شود "
+"یا خیر و نحوه چیدمان آن با دکمه «پرداخت» چگونه باشد."
+
+#: inc/admin/admin-settings-cart.php:429
+msgid "Side by side"
+msgstr "در کنار هم"
+
+#: inc/admin/admin-settings-cart.php:430
+msgid "Stacked"
+msgstr "انباشته"
+
+#: inc/admin/admin-settings-checkout.php:772
+#. translators: 1: URL to the Trust badges settings page. 2: URL to the WordPress Widgets screen.
+msgid ""
+"Split template with 1 column layout shows without the secondary column "
+"unless a widget is added to the sidebar. Enable <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">trust badges</a> and add "
+"widgets from <a href=\"%2$s\">Appearance > Widgets</a>."
+msgstr ""
+"قالب تقسیم‌شده با طرح‌بندی تک ستونه بدون ستون ثانویه نمایش داده می‌شود، مگر "
+"اینکه ویجتی به نوار کناری اضافه شود. <a href=\"%1$s\" "
+"data-fc-settings-nav-link=\"trust_symbols\">نشان‌های اعتماد</a> را فعال "
+"کنید و ویجت‌ها را از <a href=\"%2$s\">نمایش &gt; ویجت‌ها</a> اضافه کنید."
+
+#: inc/compat/plugins/compat-plugin-wc-multivendor-marketplace.php:306
+msgid "Please select a delivery location on the map."
+msgstr "لطفا محل تحویل را روی نقشه انتخاب کنید."
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"
