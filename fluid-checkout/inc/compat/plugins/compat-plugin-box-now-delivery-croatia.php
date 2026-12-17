@@ -188,9 +188,9 @@ class FluidCheckout_BoxNowDeliveryCroatia extends FluidCheckout {
 			$html .= '<div id="box_now_selected_locker_details">';
 			$html .= '<div style="font-family: Arial, sans-serif; margin-top: 10px;">';
 			$html .= '<p style="margin-bottom: 10px; color: rgb(132 195 62);"><b>Izabrani paketomat</b></p>';
-			$html .= '<p style="margin-bottom: 5px; font-size: 14px;"><b>Ime paketomata:</b> ' . esc_html( $terminal_data[ 'company' ] ) . '</p>';
-			$html .= '<p style="margin-bottom: 5px; font-size: 14px;"><b>Adresa paketomata:</b> ' . esc_html( $terminal_data[ 'address_1' ] ) . '</p>';
-			$html .= '<p style="margin-bottom: 5px; font-size: 14px;"><b>Poštanski broj:</b> ' . esc_html( $terminal_data[ 'postcode' ] ) . '</p>';
+			$html .= '<p style="margin-bottom: 5px; font-size: 14px;"><b>Ime paketomata:</b> ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'company' ] ) ) . '</p>';
+			$html .= '<p style="margin-bottom: 5px; font-size: 14px;"><b>Adresa paketomata:</b> ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'address_1' ] ) ) . '</p>';
+			$html .= '<p style="margin-bottom: 5px; font-size: 14px;"><b>Poštanski broj:</b> ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'postcode' ] ) ) . '</p>';
 			$html .= '</div>';
 			$html .= '</div>';
 		}
@@ -208,19 +208,23 @@ class FluidCheckout_BoxNowDeliveryCroatia extends FluidCheckout {
 		// Get session field value
 		$terminal_data = WC()->session->get( self::SESSION_FIELD_NAME );
 
-		// Bail if terminal data is not available
-		if ( empty( $terminal_data ) ) { return; }
+		// Bail if terminal data is not available or not a string
+		if ( empty( $terminal_data ) || ! is_string( $terminal_data ) ) { return; }
 
 		// Decode terminal data
 		$terminal_data = json_decode( $terminal_data, true );
 
-		// Assign terminal object property values to the corresponding array keys
+		// Bail if terminal data is invalid
+		if ( ! is_array( $terminal_data ) ) { return; }
+
+		// Assign terminal object property values to the corresponding array keys.
+		// Sanitize here and escape when the address is printed.
 		$selected_terminal_data = array(
-			'company' => isset( $terminal_data[ 'boxnowLockerName' ] ) ? esc_html( $terminal_data[ 'boxnowLockerName' ] ) : '',
-			'address_1' => isset( $terminal_data[ 'boxnowLockerAddressLine1' ] ) ? $terminal_data[ 'boxnowLockerAddressLine1' ] : '',
-			'postcode' => isset( $terminal_data[ 'boxnowLockerPostalCode' ] ) ? esc_html( $terminal_data[ 'boxnowLockerPostalCode' ] ) : '',
+			'company' => isset( $terminal_data[ 'boxnowLockerName' ] ) ? sanitize_text_field( $terminal_data[ 'boxnowLockerName' ] ) : '',
+			'address_1' => isset( $terminal_data[ 'boxnowLockerAddressLine1' ] ) ? sanitize_text_field( $terminal_data[ 'boxnowLockerAddressLine1' ] ) : '',
+			'postcode' => isset( $terminal_data[ 'boxnowLockerPostalCode' ] ) ? sanitize_text_field( $terminal_data[ 'boxnowLockerPostalCode' ] ) : '',
 			// The plugin sets the city as the second address line so we use it as the city
-			'city' => isset( $terminal_data[ 'boxnowLockerAddressLine2' ] ) ? esc_html( $terminal_data[ 'boxnowLockerAddressLine2' ] ) : '',
+			'city' => isset( $terminal_data[ 'boxnowLockerAddressLine2' ] ) ? sanitize_text_field( $terminal_data[ 'boxnowLockerAddressLine2' ] ) : '',
 		);
 
 		return $selected_terminal_data;
@@ -241,7 +245,7 @@ class FluidCheckout_BoxNowDeliveryCroatia extends FluidCheckout {
 		// Output custom hidden fields
 		echo '<div id="box_now-custom_checkout_fields" class="form-row fc-no-validation-icon">';
 		echo '<div class="woocommerce-input-wrapper">';
-		echo '<input type="hidden" id="box_now-terminal" name="box_now-terminal" value="'. esc_attr( $selected_terminal ) .'" class="validate-box-now">';
+		echo '<input type="hidden" id="box_now-terminal" name="box_now-terminal" value="'. FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $selected_terminal ) ) .'" class="validate-box-now">';
 		echo '</div>';
 		echo '</div>';
 	}

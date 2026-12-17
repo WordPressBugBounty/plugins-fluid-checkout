@@ -537,7 +537,7 @@ class FluidCheckout_GLSForWooCommerce extends FluidCheckout {
 		// Output the pickup point field, used to validate whether a pickup point is selected before proceeding
 		echo '<div id="gls_for_woocommerce-custom_checkout_fields" class="form-row fc-no-validation-icon">';
 		echo '<div class="woocommerce-input-wrapper">';
-		echo '<input type="hidden" id="gls_for_woocommerce-pickup_point" name="gls_for_woocommerce-pickup_point" value="' . esc_attr( $this->get_selected_pickup_point_label( $method_id ) ) . '" class="validate-gls-for-woocommerce">';
+		echo '<input type="hidden" id="gls_for_woocommerce-pickup_point" name="gls_for_woocommerce-pickup_point" value="' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $this->get_selected_pickup_point_label( $method_id ) ) ) . '" class="validate-gls-for-woocommerce">';
 		echo '</div>';
 		echo '</div>';
 	}

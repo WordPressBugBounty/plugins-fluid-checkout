@@ -8,7 +8,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language-Team: Fluid Checkout\n"
 "Last-Translator: Fluid Checkout\n"
-"POT-Creation-Date: 2026-12-14 20:49+0000\n"
+"POT-Creation-Date: 2026-12-17 19:27+0000\n"
 "Report-Msgid-Bugs-To: https://fluidcheckout.com/support\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
@@ -59,168 +59,172 @@ msgstr ""
 msgid "Only used for shipping-related questions."
 msgstr ""
 
-#: inc/checkout-steps.php:1261
+#: inc/checkout-steps.php:1282
 msgid "Click to go to the order summary"
 msgstr ""
 
-#: inc/checkout-steps.php:1261
+#: inc/checkout-steps.php:1282
 msgid "Cart total:"
 msgstr ""
 
-#: inc/checkout-steps.php:2236
+#: inc/checkout-steps.php:2257
 msgctxt "Used as fallback for \"Proceed to next step\" button label"
 msgid "next step"
 msgstr ""
 
 #. translators: Next checkout step title
 #. translators: %s: next guided setup step label
-#: inc/checkout-steps.php:2241, inc/admin/guided-setup/guided-setup-fluid-checkout.php:1142
+#: inc/checkout-steps.php:2262, inc/admin/guided-setup/guided-setup-fluid-checkout.php:1142
 msgid "Proceed to %s"
 msgstr ""
 
-#: inc/checkout-steps.php:2830
+#: inc/checkout-steps.php:2851
 msgctxt "Checkout step title"
 msgid "Contact"
 msgstr ""
 
-#: inc/checkout-steps.php:2831
+#: inc/checkout-steps.php:2852
 msgid "Proceed to contact"
 msgstr ""
 
-#: inc/checkout-steps.php:2841
+#: inc/checkout-steps.php:2862
 msgctxt "Checkout step title"
 msgid "Shipping"
 msgstr ""
 
-#: inc/checkout-steps.php:2842
+#: inc/checkout-steps.php:2863
 msgid "Proceed to shipping"
 msgstr ""
 
-#: inc/checkout-steps.php:2850
+#: inc/checkout-steps.php:2871
 msgctxt "Checkout step title"
 msgid "Billing"
 msgstr ""
 
-#: inc/checkout-steps.php:2851
+#: inc/checkout-steps.php:2872
 msgid "Proceed to billing"
 msgstr ""
 
-#: inc/checkout-steps.php:2859
+#: inc/checkout-steps.php:2880
 msgctxt "Checkout step title"
 msgid "Payment"
 msgstr ""
 
-#: inc/checkout-steps.php:2860
+#: inc/checkout-steps.php:2881
 msgid "Proceed to payment"
 msgstr ""
 
-#: inc/checkout-steps.php:2871
+#: inc/checkout-steps.php:2892
 msgid "Contact"
 msgstr ""
 
-#: inc/checkout-steps.php:2881, inc/admin/admin-settings-checkout.php:639, inc/admin/admin-settings-international-phone.php:94
+#: inc/checkout-steps.php:2902, inc/admin/admin-settings-checkout.php:639, inc/admin/admin-settings-international-phone.php:94
 msgid "Shipping address"
 msgstr ""
 
-#: inc/checkout-steps.php:2891
+#: inc/checkout-steps.php:2912
 msgid "Shipping method"
 msgstr ""
 
-#: inc/checkout-steps.php:2901
+#: inc/checkout-steps.php:2922
 msgid "Additional notes"
 msgstr ""
 
-#: inc/checkout-steps.php:2915, inc/admin/admin-settings-checkout.php:603, inc/admin/admin-settings-international-phone.php:141
+#: inc/checkout-steps.php:2936, inc/admin/admin-settings-checkout.php:603, inc/admin/admin-settings-international-phone.php:141
 msgid "Billing address"
 msgstr ""
 
-#: inc/checkout-steps.php:2925
+#: inc/checkout-steps.php:2946
 msgid "Payment method"
 msgstr ""
 
 #. translators: %1$s is replaced with html for "current checkout step number", %2$s is replaced with html for "total number of checkout steps".
-#: inc/checkout-steps.php:3253
+#: inc/checkout-steps.php:3274
 msgid "Step %1$s of %2$s"
 msgstr ""
 
 #. translators: %s: Substep title.
-#: inc/checkout-steps.php:3789
+#: inc/checkout-steps.php:3810
 msgid "Change: %s"
 msgstr ""
 
-#: inc/checkout-steps.php:3797
+#: inc/checkout-steps.php:3818
 msgctxt "Checkout substep change link label"
 msgid "Change"
 msgstr ""
 
-#: inc/checkout-steps.php:3816
+#: inc/checkout-steps.php:3837
 msgctxt "Checkout substep save link label"
 msgid "Save changes"
 msgstr ""
 
-#: inc/checkout-steps.php:4002
+#: inc/checkout-steps.php:4103
 msgctxt "Substep review text"
 msgid "None."
 msgstr ""
 
-#: inc/checkout-steps.php:4333
+#: inc/checkout-steps.php:4450
 msgid "An account will be created with the information provided at checkout when completing the order."
 msgstr ""
 
 #. translators: Substep review field format
-#: inc/checkout-steps.php:4696
+#: inc/checkout-steps.php:4819
 msgctxt "Substep review field format"
 msgid "%1$s"
 msgstr ""
 
 #. translators: %1$s the selected option text, %2$s the field label.
-#: inc/checkout-steps.php:4701
+#: inc/checkout-steps.php:4824
 msgctxt "Substep review field format: with label"
 msgid "%2$s: %1$s"
 msgstr ""
 
-#: inc/checkout-steps.php:4844
+#: inc/checkout-steps.php:4967
 msgid "yes"
 msgstr ""
 
-#: inc/checkout-steps.php:5519, inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php:892
+#: inc/checkout-steps.php:5642, inc/compat/plugins/compat-plugin-woocommerce-subscriptions.php:892
 msgid "Not selected yet."
 msgstr ""
 
 #. translators: %d: shipping package number
 #. translators: %d: Package number
-#: inc/checkout-steps.php:5532, inc/checkout-steps.php:6339, inc/checkout-steps.php:8965
+#: inc/checkout-steps.php:5655, inc/checkout-steps.php:6462, inc/checkout-steps.php:9088
 msgctxt "shipping packages"
 msgid "Shipping %d"
 msgstr ""
 
-#: inc/checkout-steps.php:5532, inc/checkout-steps.php:6339, inc/checkout-steps.php:8965
+#: inc/checkout-steps.php:5655, inc/checkout-steps.php:6462, inc/checkout-steps.php:9088
 msgctxt "shipping packages"
 msgid "Shipping"
 msgstr ""
 
-#: inc/checkout-steps.php:6809
+#: inc/checkout-steps.php:6932
 msgid "Same as shipping address"
 msgstr ""
 
-#: inc/checkout-steps.php:6868
+#: inc/checkout-steps.php:6991
 msgid "Same as billing address"
 msgstr ""
 
-#: inc/checkout-steps.php:8631, inc/admin/admin-settings-cart.php:134, inc/admin/admin-settings-checkout.php:341, inc/admin/admin-settings-checkout.php:348, inc/admin/admin-settings-order-received.php:304
+#: inc/checkout-steps.php:8754, inc/admin/admin-settings-cart.php:134, inc/admin/admin-settings-checkout.php:341, inc/admin/admin-settings-checkout.php:348, inc/admin/admin-settings-order-received.php:304
 msgid "Order summary"
 msgstr ""
 
-#: inc/checkout-steps.php:8728, inc/checkout-steps.php:9032
+#: inc/checkout-steps.php:8851, inc/checkout-steps.php:9155
 msgid "Edit cart"
 msgstr ""
 
-#: inc/checkout-steps.php:9042
+#: inc/checkout-steps.php:9165
 msgid "Close and continue with checkout"
 msgstr ""
 
-#: inc/checkout-steps.php:9042, inc/admin/guided-setup/guided-setup-fluid-checkout.php:1135
+#: inc/checkout-steps.php:9165, inc/admin/guided-setup/guided-setup-fluid-checkout.php:1135
 msgid "Continue"
+msgstr ""
+
+#: inc/checkout-steps.php:9477
+msgid "Password saved for this checkout. Enter a new value only if you want to change it."
 msgstr ""
 
 #. translators: %s: html for the email address typo correction suggestion link
@@ -304,11 +308,11 @@ msgstr ""
 msgid "Display widgets on the checkout footer. Only displayed if using the plugin's checkout footer."
 msgstr ""
 
-#: inc/settings.php:530
+#: inc/settings.php:531
 msgid "Settings profiles"
 msgstr ""
 
-#: inc/settings.php:531
+#: inc/settings.php:532
 msgid "Settings profile"
 msgstr ""
 
@@ -316,15 +320,19 @@ msgstr ""
 msgid "You do not have permission to perform this action."
 msgstr ""
 
-#: inc/admin/admin-dashboard-actions.php:58
-msgid "You do not have permission to activate plugins."
-msgstr ""
-
-#: inc/admin/admin-dashboard-actions.php:65
+#: inc/admin/admin-dashboard-actions.php:82
 msgid "Missing plugin."
 msgstr ""
 
-#: inc/admin/admin-dashboard-actions.php:76
+#: inc/admin/admin-dashboard-actions.php:87
+msgid "You do not have permission to activate plugins."
+msgstr ""
+
+#: inc/admin/admin-dashboard-actions.php:92
+msgid "This plugin cannot be activated from the dashboard."
+msgstr ""
+
+#: inc/admin/admin-dashboard-actions.php:104
 msgid "Plugin activated."
 msgstr ""
 
@@ -2358,6 +2366,22 @@ msgid ""
 "✔ View order status and history"
 msgstr ""
 
+#: inc/admin/admin-settings-customer-accounts.php:283, inc/admin/admin-settings-customer-accounts.php:291
+msgid "Update account from order"
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:285
+msgid "Let customers update their account with the addresses and contact details from an order."
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:292
+msgid "Enable updating the account from an order"
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:293
+msgid "Displays a button on the order received and view order pages when the order details are different from the details saved to the customer's account."
+msgstr ""
+
 #: inc/admin/admin-settings-dashboard.php:38, inc/admin/admin-settings-page.php:162, inc/admin/admin-settings-page.php:765, inc/admin/admin-settings-page.php:1248, inc/admin/admin-settings-page.php:1465
 msgid "Dashboard"
 msgstr ""
@@ -2539,7 +2563,7 @@ msgstr ""
 msgid "Phone number validation types used when precise validation is enabled."
 msgstr ""
 
-#: inc/admin/admin-settings-international-phone.php:244, inc/admin/admin-settings-preview.php:492, inc/admin/admin-settings-preview.php:498
+#: inc/admin/admin-settings-international-phone.php:244, inc/admin/admin-settings-preview.php:511, inc/admin/admin-settings-preview.php:517
 msgid "Mobile"
 msgstr ""
 
@@ -2691,7 +2715,7 @@ msgstr ""
 msgid "Allows customers to make payments for orders that are either created manually by the store admin or not completed during checkout."
 msgstr ""
 
-#: inc/admin/admin-settings-order-pay.php:109, inc/admin/admin-settings-page.php:648, inc/admin/admin-settings-preview.php:119, inc/admin/admin-settings-trust-symbols.php:164
+#: inc/admin/admin-settings-order-pay.php:109, inc/admin/admin-settings-page.php:648, inc/admin/admin-settings-preview.php:120, inc/admin/admin-settings-trust-symbols.php:164
 msgid "Order pay"
 msgstr ""
 
@@ -2872,7 +2896,7 @@ msgstr ""
 msgid "Cart"
 msgstr ""
 
-#: inc/admin/admin-settings-page.php:647, inc/admin/admin-settings-preview.php:113, inc/admin/admin-settings-trust-symbols.php:136
+#: inc/admin/admin-settings-page.php:647, inc/admin/admin-settings-preview.php:114, inc/admin/admin-settings-trust-symbols.php:136
 msgid "Thank you"
 msgstr ""
 
@@ -2932,7 +2956,7 @@ msgstr ""
 msgid "Close settings menu"
 msgstr ""
 
-#: inc/admin/admin-settings-page.php:1405, inc/admin/admin-settings-preview.php:347
+#: inc/admin/admin-settings-page.php:1405, inc/admin/admin-settings-preview.php:366
 msgid "Preview"
 msgstr ""
 
@@ -2944,98 +2968,98 @@ msgstr ""
 msgid "Settings navigation"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:345, inc/admin/admin-settings-preview.php:471, inc/admin/admin-settings-preview.php:471
+#: inc/admin/admin-settings-preview.php:364, inc/admin/admin-settings-preview.php:490, inc/admin/admin-settings-preview.php:490
 msgid "Expand preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:346
+#: inc/admin/admin-settings-preview.php:365
 msgid "Collapse preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:348, inc/admin/admin-settings-preview.php:548, inc/admin/admin-settings-preview.php:548
+#: inc/admin/admin-settings-preview.php:367, inc/admin/admin-settings-preview.php:567, inc/admin/admin-settings-preview.php:567
 msgid "Show header and footer"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:349, inc/admin/admin-settings-preview.php:404
+#: inc/admin/admin-settings-preview.php:368, inc/admin/admin-settings-preview.php:423
 msgid "Hide header and footer"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:465, inc/admin/admin-settings-preview.php:602
+#: inc/admin/admin-settings-preview.php:484, inc/admin/admin-settings-preview.php:621
 msgid "Page preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:491
+#: inc/admin/admin-settings-preview.php:510
 msgid "Preview viewport"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:500, inc/admin/admin-settings-preview.php:506
+#: inc/admin/admin-settings-preview.php:519, inc/admin/admin-settings-preview.php:525
 msgid "Tablet"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:508, inc/admin/admin-settings-preview.php:514
+#: inc/admin/admin-settings-preview.php:527, inc/admin/admin-settings-preview.php:533
 msgid "Desktop"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:518
+#: inc/admin/admin-settings-preview.php:537
 msgid "Preview width"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:523, inc/admin/admin-settings-preview.php:524
+#: inc/admin/admin-settings-preview.php:542, inc/admin/admin-settings-preview.php:543
 msgid "Decrease width"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:530, inc/admin/admin-settings-preview.php:531
+#: inc/admin/admin-settings-preview.php:549, inc/admin/admin-settings-preview.php:550
 msgid "Preview width in pixels"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:538, inc/admin/admin-settings-preview.php:539
+#: inc/admin/admin-settings-preview.php:557, inc/admin/admin-settings-preview.php:558
 msgid "Increase width"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:556
+#: inc/admin/admin-settings-preview.php:575
 msgid "Preview as"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:557, inc/admin/admin-settings-preview.php:559
+#: inc/admin/admin-settings-preview.php:576, inc/admin/admin-settings-preview.php:578
 msgid "Guest"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:562, inc/admin/admin-settings-preview.php:564
+#: inc/admin/admin-settings-preview.php:581, inc/admin/admin-settings-preview.php:583
 msgid "Logged in"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:578
+#: inc/admin/admin-settings-preview.php:597
 msgid "Preview page"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:597
+#: inc/admin/admin-settings-preview.php:616
 msgid "Expand preview for a closer look"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:641
+#: inc/admin/admin-settings-preview.php:660
 msgid "Fluid Checkout PRO"
 msgstr ""
 
 #. translators: %s: HTML link to Fluid Checkout PRO pricing page
-#: inc/admin/admin-settings-preview.php:646
+#: inc/admin/admin-settings-preview.php:665
 msgid "Available with %s."
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:663
+#: inc/admin/admin-settings-preview.php:685
 msgid "Turn them on"
 msgstr ""
 
 #. translators: %s: HTML link to the setting that enables the optimizations of the page
-#: inc/admin/admin-settings-preview.php:668
+#: inc/admin/admin-settings-preview.php:690
 msgid "Optimizations for this page are turned off. %s to preview the page."
 msgstr ""
 
 #. translators: %s: preview page label, e.g. Checkout
-#: inc/admin/admin-settings-preview.php:702
+#: inc/admin/admin-settings-preview.php:724
 msgid "%s preview"
 msgstr ""
 
-#: inc/admin/admin-settings-preview.php:716
+#: inc/admin/admin-settings-preview.php:738
 msgid "Isolated session · nothing is saved"
 msgstr ""
 
@@ -3979,7 +4003,7 @@ msgstr ""
 msgid "When enabled, the shipping email field from the Bluehost plugin will be added to the checkout form."
 msgstr ""
 
-#: inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:102, inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:405, inc/compat/plugins/compat-plugin-gls-for-woocommerce.php:142, inc/compat/plugins/compat-plugin-gls-shipping-for-woocommerce.php:148, inc/compat/plugins/compat-plugin-hungarian-pickup-points-for-woocommerce.php:138, inc/compat/plugins/compat-plugin-mondialrelay-wordpress.php:142, inc/compat/plugins/compat-plugin-omniva-woocommerce.php:109, inc/compat/plugins/compat-plugin-packlink-pro-shipping.php:114, inc/compat/plugins/compat-plugin-seur.php:105, inc/compat/plugins/compat-plugin-woo-carrier-agents.php:124
+#: inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:102, inc/compat/plugins/compat-plugin-box-now-delivery-croatia.php:409, inc/compat/plugins/compat-plugin-gls-for-woocommerce.php:142, inc/compat/plugins/compat-plugin-gls-shipping-for-woocommerce.php:148, inc/compat/plugins/compat-plugin-hungarian-pickup-points-for-woocommerce.php:138, inc/compat/plugins/compat-plugin-mondialrelay-wordpress.php:142, inc/compat/plugins/compat-plugin-omniva-woocommerce.php:109, inc/compat/plugins/compat-plugin-packlink-pro-shipping.php:114, inc/compat/plugins/compat-plugin-seur.php:105, inc/compat/plugins/compat-plugin-woo-carrier-agents.php:129
 msgid "Selecting a pickup point is required before proceeding."
 msgstr ""
 

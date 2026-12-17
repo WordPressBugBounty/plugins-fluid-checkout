@@ -56,6 +56,13 @@ class FluidCheckout_Steps extends FluidCheckout {
 	 */
 	private $is_resolving_shipping_same_billing_fields_keys = false;
 
+	/**
+	 * Lazy-loaded encrypted account password store.
+	 *
+	 * @var FluidCheckout_Checkout_Account_Password_Store|null
+	 */
+	private $account_password_store = null;
+
 
 
 	/**
@@ -116,6 +123,9 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// that move these hooks to other positions or call them early.
 		$this->checkout_form_hooks();
 		add_action( 'woocommerce_checkout_init', array( $this, 'checkout_form_hooks' ), 1 );
+
+		// Checkout field values
+		add_filter( 'woocommerce_form_field', array( $this, 'maybe_neutralize_shortcodes_in_checkout_form_field' ), 1000, 4 ); // After other checkout field HTML filters
 
 		// Notices
 		add_action( 'woocommerce_before_checkout_form', array( $this, 'output_checkout_notices_wrapper_start_tag' ), 5 );
@@ -243,6 +253,10 @@ class FluidCheckout_Steps extends FluidCheckout {
 		add_action( 'wp_login', array( $this, 'unset_all_session_customer_persisted_data' ), 100 );
 		add_action( 'woocommerce_customer_reset_password', array( $this, 'unset_all_session_customer_persisted_data' ), 100 );
 		add_action( 'template_redirect', array( $this, 'maybe_update_checkout_address_from_account' ), 5 );
+
+		// Encrypted account password session
+		add_filter( 'woocommerce_checkout_posted_data', array( $this, 'maybe_merge_stored_account_password_into_posted_data' ), 5 );
+		add_filter( 'woocommerce_form_field_args', array( $this, 'maybe_add_account_password_stored_field_args' ), 20, 3 );
 
 		// Order attribution
 		// Run immediatelly for compatibility with WooCommerce versions prior to 9.2.0
@@ -531,6 +545,9 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// Checkout form hooks
 		remove_action( 'woocommerce_checkout_init', array( $this, 'checkout_form_hooks' ), 1 );
 
+		// Checkout field values
+		remove_filter( 'woocommerce_form_field', array( $this, 'maybe_neutralize_shortcodes_in_checkout_form_field' ), 1000 );
+
 		// Notices
 		remove_action( 'woocommerce_before_checkout_form', array( $this, 'output_checkout_notices_wrapper_start_tag' ), 5 );
 		remove_action( 'woocommerce_before_checkout_form', array( $this, 'output_checkout_notices_wrapper_end_tag' ), 100 );
@@ -658,6 +675,10 @@ class FluidCheckout_Steps extends FluidCheckout {
 		remove_action( 'wp_login', array( $this, 'unset_all_session_customer_persisted_data' ), 100 );
 		remove_action( 'woocommerce_customer_reset_password', array( $this, 'unset_all_session_customer_persisted_data' ), 100 );
 		remove_action( 'template_redirect', array( $this, 'maybe_update_checkout_address_from_account' ), 5 );
+
+		// Encrypted account password session
+		remove_filter( 'woocommerce_checkout_posted_data', array( $this, 'maybe_merge_stored_account_password_into_posted_data' ), 5 );
+		remove_filter( 'woocommerce_form_field_args', array( $this, 'maybe_add_account_password_stored_field_args' ), 20 );
 
 		// Re-hook removed WooCommerce functions
 		add_action( 'woocommerce_checkout_billing', array( WC()->checkout(), 'checkout_form_billing' ), 10 );
@@ -3986,6 +4007,86 @@ class FluidCheckout_Steps extends FluidCheckout {
 
 
 	/**
+	 * Escape shortcode delimiters so later content filters cannot run them.
+	 *
+	 * Required since wp_kses_post(), esc_html() and esc_textarea() keep square brackets.
+	 * Use it after wp_kses(), which removes the leading zero from the entities since WordPress 7.2.
+	 *
+	 * @param   string  $text  Text that may contain square brackets.
+	 * @return  string
+	 *
+	 * @since   5.1.1
+	 */
+	public function escape_shortcode_delimiters( $text ) {
+		// Bail if the value is not text
+		if ( ! is_scalar( $text ) ) { return $text; }
+
+		// Use entities with a leading zero, as do_shortcode() turns `&#91;` and `&#93;` back into brackets
+		return str_replace( array( '[', ']', '&#91;', '&#93;' ), array( '&#091;', '&#093;', '&#091;', '&#093;' ), (string) $text );
+	}
+
+	/**
+	 * Neutralize shortcode delimiters in a rendered checkout field value.
+	 *
+	 * @param   string  $field  Field HTML.
+	 * @param   string  $key    Field key.
+	 * @param   array   $args   Field arguments.
+	 * @param   mixed   $value  Field value.
+	 * @return  string
+	 *
+	 * @since   5.1.1
+	 */
+	public function neutralize_shortcodes_in_checkout_form_field( $field, $key, $args, $value ) {
+		// Bail if the markup or value cannot contain a shortcode
+		if ( ! is_string( $field ) || ! is_scalar( $value ) ) { return $field; }
+
+		// Make sure the value is a string
+		$value = (string) $value;
+
+		// Bail if the value has no shortcode delimiters
+		if ( false === strpbrk( $value, '[]' ) ) { return $field; }
+
+		// Get the value as printed in the field markup, to replace only that text and not other brackets.
+		// `esc_html()` returns the same text as `esc_attr()`.
+		$escaped_values = array_unique( array( esc_textarea( $value ), esc_attr( $value ) ) );
+
+		// Iterate escaped values
+		foreach ( $escaped_values as $escaped_value ) {
+			// Get value without shortcode delimiters
+			$safe_value = $this->escape_shortcode_delimiters( $escaped_value );
+
+			// Replace attribute values
+			$field = str_replace( 'value="' . $escaped_value . '"', 'value="' . $safe_value . '"', $field );
+			$field = str_replace( "value='" . $escaped_value . "'", "value='" . $safe_value . "'", $field );
+
+			// Replace text content, including textarea values
+			$field = str_replace( '>' . $escaped_value . '<', '>' . $safe_value . '<', $field );
+		}
+
+		return $field;
+	}
+
+	/**
+	 * Maybe neutralize shortcode delimiters in a checkout field value.
+	 *
+	 * @param   string  $field  Field HTML.
+	 * @param   string  $key    Field key.
+	 * @param   array   $args   Field arguments.
+	 * @param   mixed   $value  Field value.
+	 * @return  string
+	 *
+	 * @since   5.1.1
+	 */
+	public function maybe_neutralize_shortcodes_in_checkout_form_field( $field, $key, $args, $value ) {
+		// Bail if not on checkout
+		if ( ! $this->is_checkout_page_or_fragment() ) { return $field; }
+
+		return $this->neutralize_shortcodes_in_checkout_form_field( $field, $key, $args, $value );
+	}
+
+
+
+	/**
 	 * Get the substep review text notice for when there is no review text.
 	 * 
 	 * @param   string  $substep_id  Id of the substep.
@@ -4045,9 +4146,14 @@ class FluidCheckout_Steps extends FluidCheckout {
 			$review_text_lines[] = $this->get_no_substep_review_text_notice( $substep_id );
 		}
 
-		// Add each review text line to the output html
-		foreach( $review_text_lines as $text_line ) {
-			$html .= '<div class="fc-step__substep-text-line">' . wp_kses_post( $text_line ) . '</div>';
+		// Iterate review text lines
+		foreach ( $review_text_lines as $text_line ) {
+			// Skip values that cannot be printed as text
+			if ( ! is_scalar( $text_line ) ) { continue; }
+
+			// Allow limited HTML, then escape shortcode delimiters
+			$safe_line = $this->escape_shortcode_delimiters( wp_kses_post( (string) $text_line ) );
+			$html .= '<div class="fc-step__substep-text-line">' . $safe_line . '</div>';
 		}
 
 		$html .= '</div>';
@@ -4286,6 +4392,17 @@ class FluidCheckout_Steps extends FluidCheckout {
 			}
 		}
 
+		// Maybe add a masked password line when an encrypted password is stored for this checkout
+		if ( ! is_user_logged_in() && $this->is_create_account_checked() && $this->get_account_password_store()->has_stored_password() ) {
+			$account_fields = WC()->checkout()->get_checkout_fields( 'account' );
+
+			// Maybe add review text line when the account password field is registered
+			if ( isset( $account_fields[ 'account_password' ] ) ) {
+				// Use a sentinel value so the password display path masks without reading the real secret
+				$review_text_lines[] = $this->get_field_display_value( '********', 'account_password', $account_fields[ 'account_password' ] );
+			}
+		}
+
 		return $review_text_lines;
 	}
 
@@ -4390,10 +4507,16 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// Iterate create account fields when option to create account is checked
 		if ( ! is_user_logged_in() && $this->is_create_account_checked() ) {
 			$account_fields = WC()->checkout()->get_checkout_fields( 'account' );
+			$has_stored_account_password = $this->get_account_password_store()->has_stored_password();
+
+			// Iterate account fields
 			foreach ( $account_fields as $field_key => $field_args ) {
 				// Check required fields
 				// Use loose comparison for `required` attribute to allow type casting as some plugins use `1` instead of `true` to set fields as required.
 				if ( array_key_exists( 'required', $field_args ) && true == $field_args[ 'required' ] && ! WC()->checkout()->get_value( $field_key ) ) {
+					// Treat a stored encrypted account password as satisfying the required password field
+					if ( 'account_password' === $field_key && $has_stored_account_password ) { continue; }
+
 					$is_substep_complete = false;
 					break;
 				}
@@ -5714,9 +5837,9 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// Get order notes
 		$order_notes = WC()->checkout()->get_value( 'order_comments' );
 
-		// The order notes value
+		// Maybe add the order notes, which are plain text
 		if ( ! empty( $order_notes ) ) {
-			$review_text_lines[] = $order_notes;
+			$review_text_lines[] = esc_html( $order_notes );
 		}
 
 		return $review_text_lines;
@@ -9237,6 +9360,153 @@ class FluidCheckout_Steps extends FluidCheckout {
 		return $customer_supported_field_keys;
 	}
 
+
+
+	/**
+	 * Get the lazy-loaded encrypted account password store.
+	 */
+	public function get_account_password_store() {
+		// Maybe load the store class on first use
+		if ( null === $this->account_password_store ) {
+			// Maybe require the store class file
+			if ( ! class_exists( 'FluidCheckout_Checkout_Account_Password_Store', false ) ) {
+				require_once FluidCheckout::$directory_path . 'inc/checkout-account-password-store.php';
+			}
+
+			$this->account_password_store = new FluidCheckout_Checkout_Account_Password_Store();
+		}
+
+		return $this->account_password_store;
+	}
+
+	/**
+	 * Maybe encrypt and save the account password, or clear the saved password.
+	 *
+	 * @param   array  $posted_data  Parsed posted checkout data.
+	 */
+	public function maybe_update_encrypted_account_password_session( $posted_data ) {
+		// Get password store
+		$store = $this->get_account_password_store();
+
+		// Clear when the customer is logged in
+		if ( is_user_logged_in() ) {
+			$store->clear_stored_password();
+			return;
+		}
+
+		// Prefer createaccount from this request when present, otherwise use the session helper
+		if ( array_key_exists( 'createaccount', $posted_data ) ) {
+			$is_create_account = '1' === (string) $posted_data[ 'createaccount' ];
+		}
+		// Otherwise use the create account checked helper
+		else {
+			$is_create_account = $this->is_create_account_checked();
+		}
+
+		// Treat registration required as create account for password persistence
+		if ( WC()->checkout()->is_registration_required() ) {
+			$is_create_account = true;
+		}
+
+		// Clear when create account is not active
+		if ( ! $is_create_account ) {
+			$store->clear_stored_password();
+			return;
+		}
+
+		// Bail if the password field was not part of this request
+		if ( ! array_key_exists( 'account_password', $posted_data ) ) { return; }
+
+		// Save password, empty values are not saved to keep the password typed before a page reload
+		$store->save_password( $posted_data[ 'account_password' ] );
+	}
+
+	/**
+	 * Merge a stored encrypted account password into WooCommerce checkout posted data.
+	 *
+	 * @param   array  $data  Checkout posted data.
+	 */
+	public function maybe_merge_stored_account_password_into_posted_data( $data ) {
+		return $this->get_account_password_store()->maybe_merge_into_checkout_posted_data( $data );
+	}
+
+	/**
+	 * Mark the account password field as stored without printing the password value.
+	 *
+	 * @param   array   $args   Form field arguments.
+	 * @param   string  $key    Field key.
+	 * @param   mixed   $value  Field value.
+	 */
+	public function maybe_add_account_password_stored_field_args( $args, $key, $value ) {
+		// Bail if not the account password field
+		if ( 'account_password' !== $key ) { return $args; }
+
+		// Bail if customer is logged in
+		if ( is_user_logged_in() ) { return $args; }
+
+		// Bail if no saved password
+		if ( ! $this->get_account_password_store()->has_stored_password() ) { return $args; }
+
+		// Bail if create account is not checked
+		if ( ! $this->is_create_account_checked() ) { return $args; }
+
+		// Keep the field empty by default, as the saved password is never printed
+		$args[ 'default' ] = '';
+
+		// Use a fixed length placeholder, to not show the length of the saved password
+		$args[ 'placeholder' ] = str_repeat( '•', 8 );
+
+		// Maybe initialize the class list
+		if ( ! isset( $args[ 'class' ] ) || ! is_array( $args[ 'class' ] ) ) {
+			$args[ 'class' ] = array();
+		}
+
+		// Add class for the saved password state
+		$args[ 'class' ][] = 'fc-password-stored';
+
+		// Maybe initialize custom attributes
+		if ( ! isset( $args[ 'custom_attributes' ] ) || ! is_array( $args[ 'custom_attributes' ] ) ) {
+			$args[ 'custom_attributes' ] = array();
+		}
+
+		// Add attributes used by the password strength meter and the checkout validation
+		$args[ 'custom_attributes' ][ 'data-fc-password-stored' ] = '1';
+		$args[ 'custom_attributes' ][ 'data-fc-skip-required-when-empty' ] = '1';
+
+		// Set description
+		$args[ 'description' ] = __( 'Password saved for this checkout. Enter a new value only if you want to change it.', 'fluid-checkout' );
+
+		return $args;
+	}
+
+
+
+	/**
+	 * Get list of checkout field keys for password fields, which should never be saved to the session.
+	 *
+	 * @return  array  List of checkout field keys.
+	 */
+	public function get_password_field_keys() {
+		// Account password is always included, even when the field is not registered
+		$password_field_keys = array( 'account_password' );
+
+		// Get checkout fields
+		$fields = WC()->checkout()->get_checkout_fields();
+
+		// Iterate checkout fieldset groups (ie. billing, shipping, account)
+		foreach ( $fields as $fieldset ) {
+			// Iterate checkout fields
+			foreach ( $fieldset as $field_key => $field ) {
+				// Skip fields that are not password fields
+				if ( ! isset( $field[ 'type' ] ) || 'password' !== $field[ 'type' ] ) { continue; }
+
+				$password_field_keys[] = $field_key;
+			}
+		}
+
+		return array_unique( $password_field_keys );
+	}
+
 	/**
 	 * Get list of checkout field keys that are not supported by `WC_Customer` object, and therefore needs to be saved to the session.
 	 * 
@@ -9259,6 +9529,9 @@ class FluidCheckout_Steps extends FluidCheckout {
 			'terms-field',
 			'_wp_http_referer',
 		);
+
+		// Add password fields to the skip list
+		$skip_field_keys = array_merge( $skip_field_keys, $this->get_password_field_keys() );
 
 		// Add some fields to the skip list
 		foreach ( $session_field_keys as $field_key ) {
@@ -9344,6 +9617,12 @@ class FluidCheckout_Steps extends FluidCheckout {
 
 				// Add new field value
 				$new_posted_data[ $new_field_key ][ $value_index ] = array_key_exists( 1, $decoded_data ) ? wc_clean( wp_unslash( $decoded_data[1] ) ) : null;
+			}
+			// Handle account password, which is kept as typed
+			else if ( 'account_password' === $field_key ) {
+				// Get password from the undecoded data, as it might contain the `=` character
+				$password_data = explode( '=', $value, 2 );
+				$new_posted_data[ $field_key ] = array_key_exists( 1, $password_data ) ? urldecode( $password_data[1] ) : null;
 			}
 			// Handle single value fields
 			else {
@@ -9721,6 +10000,21 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// Get list of fields to save to the session
 		$session_field_keys = $this->get_customer_session_field_keys( $posted_data );
 
+		// Remove passwords saved to the session by previous versions
+		foreach ( $this->get_password_field_keys() as $field_key ) {
+			WC()->session->__unset( self::SESSION_PREFIX . $field_key );
+		}
+
+		/**
+		 * Filters the maximum size of the posted checkout data saved to the session on each request.
+		 *
+		 * @since 5.1.1
+		 *
+		 * @param int $max_data_size Maximum size in bytes. Default 200 KB.
+		 */
+		$max_data_size = apply_filters( 'fc_customer_persisted_data_max_size', 200 * KB_IN_BYTES );
+		$saved_data_size = 0;
+
 		// Save customer data to the session
 		foreach ( $session_field_keys as $field_key ) {
 			// Set property value to the customer object
@@ -9734,8 +10028,18 @@ class FluidCheckout_Steps extends FluidCheckout {
 					continue;
 				}
 
+				// Get size of the field data, including the field key
+				$field_data_size = strlen( $field_key ) + strlen( (string) maybe_serialize( $posted_data[ $field_key ] ) );
+
+				// Maybe skip field if over the maximum size, and remove the value saved previously
+				if ( $saved_data_size + $field_data_size > $max_data_size ) {
+					WC()->session->__unset( self::SESSION_PREFIX . $field_key );
+					continue;
+				}
+
 				// Set session value
 				$this->set_checkout_field_value_to_session( $field_key, $posted_data[ $field_key ] );
+				$saved_data_size += $field_data_size;
 			}
 			else {
 				// Keep the contact email when the field is missing from the payload
@@ -9749,6 +10053,9 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// Clear values for remaining checkout fields
 		// Usually optional empty `checkbox`, `radio` and `select` fields
 		$posted_data = $this->reset_remaining_customer_persisted_data( $posted_data );
+
+		// Maybe save or clear the encrypted account password, after the create account value is updated when not posted
+		$this->maybe_update_encrypted_account_password_session( $posted_data );
 
 		return $posted_data;
 	}
@@ -9960,6 +10267,9 @@ class FluidCheckout_Steps extends FluidCheckout {
 	 * Clear session values for checkout fields when the order is processed.
 	 **/
 	public function unset_session_customer_persisted_data_order_processed() {
+		// Clear encrypted account password stored for this checkout
+		$this->get_account_password_store()->clear_stored_password();
+
 		$clear_field_keys = array(
 			'account_username',
 			'account_password',
@@ -10044,7 +10354,6 @@ class FluidCheckout_Steps extends FluidCheckout {
 		// Bail if session not available
 		if ( ! function_exists( 'WC' ) || ! isset( WC()->session ) ) { return; }
 
-		// Filter clear fields to allow developers to add more fields to skip being cleared
 		/**
 		 * Filters the persisted field keys that are not cleared.
 		 *

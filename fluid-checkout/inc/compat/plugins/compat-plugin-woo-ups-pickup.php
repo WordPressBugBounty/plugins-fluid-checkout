@@ -223,8 +223,8 @@ class FluidCheckout_WooUPSPickup extends FluidCheckout {
 		?>
 		<div class="ups-pickup-location-hidden-fields form-row validate-required fc-no-validation-icon">
 			<span class="woocommerce-input-wrapper">
-				<input type="hidden" name="pickups_location1" value="<?php echo esc_attr( $pickups_location1_value ); ?>" />
-				<input type="hidden" name="pickups_location2" value="<?php echo esc_attr( $pickups_location2_value ); ?>" />
+				<input type="hidden" name="pickups_location1" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $pickups_location1_value ) ); ?>" />
+				<input type="hidden" name="pickups_location2" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $pickups_location2_value ) ); ?>" />
 			</span>
 		</div>
 		<?php

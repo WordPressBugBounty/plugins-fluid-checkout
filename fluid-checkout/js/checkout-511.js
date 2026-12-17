@@ -134,6 +134,16 @@ jQuery( function ( $ ) {
 						}
 
 						if ( isEmpty ) {
+							// CHANGE: Honor field hints for required validation (see CheckoutValidation)
+							if (
+								window.CheckoutValidation &&
+								$input.length &&
+								CheckoutValidation.shouldSkipRequiredValidation( $input[0] )
+							) {
+								return;
+							}
+							// CHANGE: END - Honor field hints for required validation (see CheckoutValidation)
+
 							hasError = true;
 							$field.addClass( 'woocommerce-invalid woocommerce-invalid-required-field' );
 						}

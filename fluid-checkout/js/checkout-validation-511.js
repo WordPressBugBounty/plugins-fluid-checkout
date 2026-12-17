@@ -53,6 +53,8 @@
 			email:                               'This is not a valid email address.',
 			confirmation:                        'This field does not match the related field value.',
 		},
+
+		skipRequiredWhenEmptyAttribute:          'data-fc-skip-required-when-empty',
 	};
 
 
@@ -266,6 +268,25 @@
 	};
 
 	/**
+	 * Whether required validation should be skipped for an empty field (field hint).
+	 *
+	 * @param  {Field}  field  Form field.
+	 * @return {Boolean}       True when the field opts out of required validation while empty.
+	 */
+	_publicMethods.shouldSkipRequiredValidation = function( field ) {
+		// Bail if field is not valid
+		if ( ! field ) { return false; }
+
+		// Bail if the field does not opt out of required validation while empty
+		if ( ! field.hasAttribute( _settings.skipRequiredWhenEmptyAttribute ) ) { return false; }
+
+		// Bail if the field has a value
+		if ( _publicMethods.hasValue( field ) ) { return false; }
+
+		return true;
+	};
+
+	/**
 	 * Validate required field.
 	 * @param  {Field}    field            Field for validation.
 	 * @param  {Element}  formRow          Form row element.
@@ -273,6 +294,9 @@
 	 * @return {Boolean}                   Whether the required field has a value or not.
 	 */
 	var validateRequired = function( field, formRow, validationEvent ) {
+		// Bail if required validation is skipped for this empty field
+		if ( _publicMethods.shouldSkipRequiredValidation( field ) ) { return { valid: true }; }
+
 		// Bail if field does not have a value
 		if ( ! _publicMethods.hasValue( field ) ) { return { valid: false, message: _settings.validationMessages.required }; }
 

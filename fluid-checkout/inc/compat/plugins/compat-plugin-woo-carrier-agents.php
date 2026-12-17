@@ -21,6 +21,11 @@ class FluidCheckout_WooCarrierAgents extends FluidCheckout {
 	 */
 	public const SESSION_FIELD_NAME_DATA = 'carrier-agents-data';
 
+	/**
+	 * Maximum size of the pickup point data saved to the session, in bytes.
+	 */
+	public const SESSION_DATA_MAX_SIZE = 50 * KB_IN_BYTES;
+
 
 
 	/**
@@ -156,8 +161,8 @@ class FluidCheckout_WooCarrierAgents extends FluidCheckout {
 		// Output custom hidden fields
 		echo '<div id="woo_carrier_agents-custom_checkout_fields" class="form-row fc-no-validation-icon">';
 		echo '<div class="woocommerce-input-wrapper">';
-		echo '<input type="hidden" id="woo_carrier_agents-terminal_id" name="woo_carrier_agents-terminal_id" value="'. esc_attr( $selected_terminal_id ) .'" class="validate-woo-carrier-agents">';
-		echo '<input type="hidden" id="woo_carrier_agents-entered_postcode" name="woo_carrier_agents-entered_postcode" value="'. esc_attr( $entered_postcode ) .'">';
+		echo '<input type="hidden" id="woo_carrier_agents-terminal_id" name="woo_carrier_agents-terminal_id" value="'. FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $selected_terminal_id ) ) .'" class="validate-woo-carrier-agents">';
+		echo '<input type="hidden" id="woo_carrier_agents-entered_postcode" name="woo_carrier_agents-entered_postcode" value="'. FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $entered_postcode ) ) .'">';
 		echo '</div>';
 		echo '</div>';
 	}
@@ -266,6 +271,32 @@ class FluidCheckout_WooCarrierAgents extends FluidCheckout {
 
 
 	/**
+	 * Get the posted data for the selected pickup points only.
+	 *
+	 * @param   array  $terminal_data      The posted data for all pickup points, with keys such as `{instance_id}][{terminal_id}][title`.
+	 * @param   array  $selected_terminal  The selected terminal IDs, with the shipping method instance ID as the key.
+	 */
+	public function get_posted_data_for_selected_terminals( $terminal_data, $selected_terminal ) {
+		$selected_terminals_data = array();
+
+		// Iterate posted data for all pickup points
+		foreach ( $terminal_data as $key => $value ) {
+			// Get the shipping method instance ID, the terminal ID and the field name
+			$key_parts = explode( '][', $key, 3 );
+
+			// Skip values with an unexpected format
+			if ( 3 !== count( $key_parts ) || ! is_string( $value ) ) { continue; }
+
+			// Skip pickup points that are not selected
+			if ( ! isset( $selected_terminal[ $key_parts[ 0 ] ] ) || $selected_terminal[ $key_parts[ 0 ] ] !== $key_parts[ 1 ] ) { continue; }
+
+			$selected_terminals_data[ $key ] = $value;
+		}
+
+		return $selected_terminals_data;
+	}
+
+	/**
 	 * Maybe set session data for the terminals field.
 	 *
 	 * @param  array  $posted_data   Post data for all checkout fields.
@@ -274,8 +305,12 @@ class FluidCheckout_WooCarrierAgents extends FluidCheckout {
 		// Bail if field values were not posted
 		if ( ! array_key_exists( self::SESSION_FIELD_NAME, $posted_data ) || ! array_key_exists( self::SESSION_FIELD_NAME_DATA, $posted_data ) ) { return $posted_data; }
 
-		// Get selected terminal from posted data
+		// Get selected terminal and terminal data from posted data
 		$selected_terminal = $posted_data[ self::SESSION_FIELD_NAME ];
+		$terminal_data = $posted_data[ self::SESSION_FIELD_NAME_DATA ];
+
+		// Bail if posted values are not in the expected format
+		if ( ! is_array( $selected_terminal ) || ! is_array( $terminal_data ) ) { return $posted_data; }
 
 		// Maybe change terminal ID when using the "Select" display style for AJAX calls
 		if ( wp_doing_ajax() && 'select' === FluidCheckout_Settings::instance()->get_option( 'woo_carrier_agents_display_style', 'search' ) ) { 
@@ -283,8 +318,14 @@ class FluidCheckout_WooCarrierAgents extends FluidCheckout {
 			$selected_terminal = $this->maybe_change_terminal_id_to_cookie( $selected_terminal );
 		}
 
+		// Keep only the data for the selected pickup points, as the data for all pickup points listed is posted
+		$terminal_data = $this->get_posted_data_for_selected_terminals( $terminal_data, $selected_terminal );
+
+		// Bail if the data is larger than expected for the selected pickup points
+		if ( strlen( maybe_serialize( array( $selected_terminal, $terminal_data ) ) ) > self::SESSION_DATA_MAX_SIZE ) { return $posted_data; }
+
 		// Save field value to session, as it is needed for the plugin to recover its value
-		WC()->session->set( self::SESSION_FIELD_NAME_DATA, $posted_data[ self::SESSION_FIELD_NAME_DATA ] );
+		WC()->session->set( self::SESSION_FIELD_NAME_DATA, $terminal_data );
 		WC()->session->set( self::SESSION_FIELD_NAME, $selected_terminal );
 
 		// Return unchanged posted data

@@ -251,9 +251,9 @@ class FluidCheckout_GLSShippingForWooCommerce extends FluidCheckout {
 		if ( ! empty( $terminal_data ) && ! empty( $terminal_data['address_1'] ) ) {
 			$html .= '<div id="gls-pickup-info">';
 			$html .= '<strong>' . __('Pickup Location', 'gls-shipping-for-woocommerce') . ':</strong>' . '<br>';
-			$html .= __('Name', 'gls-shipping-for-woocommerce') . ': ' . esc_html( $terminal_data['company'] ) . '<br>';
-			$html .= __('Address', 'gls-shipping-for-woocommerce') . ': ' . esc_html( $terminal_data['address_1'] ) . ', ' . esc_html( $terminal_data['city'] ) . ', ' . esc_html( $terminal_data['postcode'] ) . '<br>';
-			$html .= __('Country', 'gls-shipping-for-woocommerce') . ': ' . esc_html( $terminal_data['country'] );
+			$html .= __('Name', 'gls-shipping-for-woocommerce') . ': ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'company' ] ) ) . '<br>';
+			$html .= __('Address', 'gls-shipping-for-woocommerce') . ': ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'address_1' ] ) ) . ', ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'city' ] ) ) . ', ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'postcode' ] ) ) . '<br>';
+			$html .= __('Country', 'gls-shipping-for-woocommerce') . ': ' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $terminal_data[ 'country' ] ) );
 			$html .= '</div>';
 		}
 
@@ -307,13 +307,17 @@ class FluidCheckout_GLSShippingForWooCommerce extends FluidCheckout {
 		// Decode terminal data
 		$terminal_data = json_decode( $terminal_data, true );
 
-		// Assign terminal object property values to the corresponding array keys
+		// Bail if terminal data is invalid
+		if ( ! is_array( $terminal_data ) ) { return; }
+
+		// Assign terminal object property values to the corresponding array keys.
+		// Sanitize here and escape when the address is printed.
 		$selected_terminal_data = array(
-			'company' => isset( $terminal_data['name'] ) ? esc_html( $terminal_data['name'] ) : '',
-			'address_1' => isset( $terminal_data['contact']['address'] ) ? $terminal_data['contact']['address'] : '',
-			'postcode' => isset( $terminal_data['contact']['postalCode'] ) ? esc_html( $terminal_data['contact']['postalCode'] ) : '',
-			'city' => isset( $terminal_data['contact']['city'] ) ? esc_html( $terminal_data['contact']['city'] ) : '',
-			'country' => isset( $terminal_data['contact']['countryCode'] ) ? esc_html( $terminal_data['contact']['countryCode'] ) : '',
+			'company' => isset( $terminal_data[ 'name' ] ) ? sanitize_text_field( $terminal_data[ 'name' ] ) : '',
+			'address_1' => isset( $terminal_data[ 'contact' ][ 'address' ] ) ? sanitize_text_field( $terminal_data[ 'contact' ][ 'address' ] ) : '',
+			'postcode' => isset( $terminal_data[ 'contact' ][ 'postalCode' ] ) ? sanitize_text_field( $terminal_data[ 'contact' ][ 'postalCode' ] ) : '',
+			'city' => isset( $terminal_data[ 'contact' ][ 'city' ] ) ? sanitize_text_field( $terminal_data[ 'contact' ][ 'city' ] ) : '',
+			'country' => isset( $terminal_data[ 'contact' ][ 'countryCode' ] ) ? sanitize_text_field( $terminal_data[ 'contact' ][ 'countryCode' ] ) : '',
 		);
 
 		return $selected_terminal_data;
@@ -451,7 +455,7 @@ class FluidCheckout_GLSShippingForWooCommerce extends FluidCheckout {
 		// Output custom hidden fields
 		echo '<div id="gls_shipping-custom_checkout_fields" class="form-row fc-no-validation-icon">';
 		echo '<div class="woocommerce-input-wrapper">';
-		echo '<input type="hidden" id="gls_shipping-terminal" name="gls_shipping-terminal" value="'. esc_attr( $terminal_data ) .'" class="validate-gls-shipping">';
+		echo '<input type="hidden" id="gls_shipping-terminal" name="gls_shipping-terminal" value="'. FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $terminal_data ) ) .'" class="validate-gls-shipping">';
 		echo '</div>';
 		echo '</div>';
 	}

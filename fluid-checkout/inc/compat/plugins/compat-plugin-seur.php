@@ -211,13 +211,13 @@ class FluidCheckout_Seur extends FluidCheckout {
 		// Bail if not local pickup shipping method
 		if ( ! $this->is_shipping_method_local_pickup( $method->get_method_id(), $method ) ) { return $markup; }
 
-		// Get location id
-		$location_id = WC()->checkout()->get_value( 'seur_pickup' );
+		// Get location id, which is the position of the location in the list
+		$location_id = absint( WC()->checkout()->get_value( 'seur_pickup' ) );
 
 		// Change script in the markup
 		// to set location id option as selected
 		$replace = "html += '<option value=\"' + (a + 1) + '\">' + (this.o.locations[a].title || ('#' + (a + 1))) + '</option>';";
-		$with = "html += '<option value=\"' + (a + 1) + '\" ' + ( (a + 1) == '" . esc_html( $location_id ) . "' ? 'selected=\"selected\"' : '' ) + '>' + (this.o.locations[a].title || ('#' + (a + 1))) + '</option>';";
+		$with = "html += '<option value=\"' + (a + 1) + '\" ' + ( (a + 1) == " . $location_id . " ? 'selected=\"selected\"' : '' ) + '>' + (this.o.locations[a].title || ('#' + (a + 1))) + '</option>';";
 		$markup = str_replace( $replace, $with, $markup );
 
 		return $markup;

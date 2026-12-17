@@ -277,6 +277,33 @@ class FluidCheckout_Settings_AccountMatching {
 					'id'   => 'fc_pro_delayed_account_creation_options',
 				),
 
+
+
+				array(
+					'title' => __( 'Update account from order', 'fluid-checkout' ),
+					'type'  => 'title',
+					'desc'  => __( 'Let customers update their account with the addresses and contact details from an order.', 'fluid-checkout' ),
+					'id'    => 'fc_pro_apply_order_to_profile_options',
+					'promo' => FluidCheckout_Admin::instance()->get_pro_feature_badge_html( 'apply-order-to-profile' ),
+				),
+
+				array(
+					'title'                 => __( 'Update account from order', 'fluid-checkout' ),
+					'desc'                  => __( 'Enable updating the account from an order', 'fluid-checkout' ),
+					'desc_tip'              => __( 'Displays a button on the order received and view order pages when the order details are different from the details saved to the customer\'s account.', 'fluid-checkout' ),
+					'id'                    => 'fc_pro_enable_apply_order_to_profile',
+					'type'                  => 'checkbox',
+					'default'               => FluidCheckout_Settings::instance()->get_option_default( 'fc_pro_enable_apply_order_to_profile' ),
+					'autoload'              => false,
+					'disabled'              => true,
+					'requires'              => 'pro',
+				),
+
+				array(
+					'type' => 'sectionend',
+					'id'   => 'fc_pro_apply_order_to_profile_options',
+				),
+
 			)
 		);
 	}

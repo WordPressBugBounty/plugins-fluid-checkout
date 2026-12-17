@@ -107,6 +107,7 @@ class FluidCheckout_Admin_Settings_Preview extends FluidCheckout {
 				'label'             => __( 'Side cart', 'fluid-checkout' ),
 				'requires_pro'      => ! $is_pro_activated,
 				'enable_setting'    => 'fc_pro_enable_side_cart',
+				'settings_tab'      => 'cart',
 				'url'               => $this->get_side_cart_preview_url(),
 			),
 			'order_received' => array(
@@ -125,11 +126,10 @@ class FluidCheckout_Admin_Settings_Preview extends FluidCheckout {
 
 		/**
 		 * Filters preview page tabs on the Fluid Checkout settings page.
-		 * Each page is an array with the keys `label`, `requires_pro`, `url` of the frontend page to preview, and optionally `enable_setting`, the setting that enables the page on the settings tab with the same slug.
 		 *
 		 * @since  5.0.0
 		 *
-		 * @param  array  $pages  Preview page definitions by page slug.
+		 * @param  array  $pages  Preview page definitions by page slug. Each page may include `label`, `requires_pro`, `url`, `enable_setting`, and `settings_tab`. When `settings_tab` is omitted, links to the setting that enables the page use the preview page slug as the settings tab.
 		 *
 		 * @return array  Preview page definitions.
 		 */
@@ -210,6 +210,25 @@ class FluidCheckout_Admin_Settings_Preview extends FluidCheckout {
 		// Otherwise, use the default preview page
 		$config = $this->get_preview_config( $tab );
 		return $config[ 'default_page' ];
+	}
+
+	/**
+	 * Get the settings tab that holds the setting which enables a preview page.
+	 * Defaults to the preview page slug when the page does not declare another tab.
+	 *
+	 * @param  string  $page_slug  Preview page slug.
+	 * @return string              Settings tab slug.
+	 */
+	public function get_preview_page_settings_tab( $page_slug ) {
+		$pages = $this->get_preview_pages();
+
+		// Use the settings tab declared on the preview page
+		if ( isset( $pages[ $page_slug ][ 'settings_tab' ] ) && '' !== $pages[ $page_slug ][ 'settings_tab' ] ) {
+			return $pages[ $page_slug ][ 'settings_tab' ];
+		}
+
+		// Otherwise, the setting lives on the tab with the same slug
+		return $page_slug;
 	}
 
 	/**
@@ -651,15 +670,18 @@ class FluidCheckout_Admin_Settings_Preview extends FluidCheckout {
 	/**
 	 * Get the subtitle HTML for the preview placeholder of a disabled page, with a link to the setting that enables it.
 	 *
-	 * @param  string  $page_slug       Preview page slug, also the slug of the settings tab with the setting.
+	 * @param  string  $page_slug       Preview page slug.
 	 * @param  string  $enable_setting  Setting that enables the page.
 	 * @return string
 	 */
 	public function get_disabled_preview_subtitle_html( $page_slug, $enable_setting ) {
+		// Get the settings tab that holds the setting, defaulting to the preview page slug
+		$settings_tab = $this->get_preview_page_settings_tab( $page_slug );
+
 		// Get link to the setting
 		$link = sprintf(
 			'<a href="%1$s" target="_parent">%2$s</a>',
-			esc_url( FluidCheckout_Admin_Settings_Page::instance()->get_settings_url( $page_slug ) . '#' . $enable_setting ),
+			esc_url( FluidCheckout_Admin_Settings_Page::instance()->get_settings_url( $settings_tab ) . '#' . $enable_setting ),
 			esc_html__( 'Turn them on', 'fluid-checkout' )
 		);
 

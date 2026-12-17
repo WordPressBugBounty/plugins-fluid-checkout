@@ -282,10 +282,10 @@ class FluidCheckout_HungarianPickupPointsForWooCommerce extends FluidCheckout {
 			$html .= '<div class="vp-woo-pont-review-order-selected">';
 
 			// Icon
-			$html .= '<i class="vp-woo-pont-provider-icon vp-woo-pont-provider-icon-' . esc_attr( $selected_vp_pont[ 'provider' ] ) . '"></i>';
+			$html .= '<i class="vp-woo-pont-provider-icon vp-woo-pont-provider-icon-' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $selected_vp_pont[ 'provider' ] ) ) . '"></i>';
 
 			// Name
-			$html .= '<strong>' . esc_html( $selected_vp_pont[ 'name' ] ) . ':</strong>';
+			$html .= '<strong>' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $selected_vp_pont[ 'name' ] ) ) . ':</strong>';
 
 			// Costs
 			if ( WC()->cart->display_prices_including_tax() ) {
@@ -296,9 +296,9 @@ class FluidCheckout_HungarianPickupPointsForWooCommerce extends FluidCheckout {
 			}
 
 			// Address
-			$html .= '<div>' . esc_html( $selected_vp_pont[ 'addr' ] ) . ', ';
-			$html .= esc_html( $selected_vp_pont[ 'zip' ] ) . ' ';
-			$html .= esc_html( $selected_vp_pont[ 'city' ] );
+			$html .= '<div>' . FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $selected_vp_pont[ 'addr' ] ) ) . ', ';
+			$html .= FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $selected_vp_pont[ 'zip' ] ) ) . ' ';
+			$html .= FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $selected_vp_pont[ 'city' ] ) );
 			$html .= '</div>';
 
 			// Button
@@ -308,7 +308,7 @@ class FluidCheckout_HungarianPickupPointsForWooCommerce extends FluidCheckout {
 		}
 
 		// Hidden fields
-		$html .= '<input type="hidden" id="vp_pont_id" name="vp_pont_id" value="'. esc_attr( $selected_vp_pont_id ) .'" class="validate-hungarian-shipping-method">';
+		$html .= '<input type="hidden" id="vp_pont_id" name="vp_pont_id" value="'. FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $selected_vp_pont_id ) ) .'" class="validate-hungarian-shipping-method">';
 		
 		$html .= '</div>';
 

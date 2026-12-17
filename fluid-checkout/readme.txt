@@ -4,7 +4,7 @@ Tags: woocommerce, checkout, woocommerce checkout, one page checkout, multi-step
 Requires PHP: 7.4
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 5.1.0
+Stable tag: 5.1.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -410,6 +410,15 @@ Fluid Checkout Lite users can get help on our [support page](https://fluidchecko
 
 
 == Changelog ==
+
+= 5.1.1 - 2026-12-17 =
+
+* Improved: Keep the create-account password across checkout reloads without printing it in the page, by storing it encrypted in the session.
+* Improved: Skip account passwords and oversized values when saving checkout data to the customer session.
+* Improved: "Turn them on" link on the side cart settings preview now opens the Cart settings, where the side cart option is.
+* Fixed: Permission checks when activating Fluid Checkout add-ons from the dashboard.
+* Fixed: Pickup point names and addresses with square brackets not always shown correctly.
+* Fixed: Text with square brackets entered in the checkout fields not always shown as entered.
 
 = 5.1.0 - 2026-12-14 =
 

@@ -222,7 +222,7 @@ class FluidCheckout_MondialRelayWordpress extends FluidCheckout {
 		// Output custom hidden fields
 		echo '<div id="mondial_relay-custom_checkout_fields" class="form-row fc-no-validation-icon">';
 		echo '<div class="woocommerce-input-wrapper">';
-		echo '<input type="hidden" id="mondial_relay-terminal" name="mondial_relay-terminal" value="'. esc_attr( $selected_terminal ) .'" class="validate-mondial-relay">';
+		echo '<input type="hidden" id="mondial_relay-terminal" name="mondial_relay-terminal" value="'. FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $selected_terminal ) ) .'" class="validate-mondial-relay">';
 		echo '</div>';
 		echo '</div>';
 	}
@@ -265,7 +265,10 @@ class FluidCheckout_MondialRelayWordpress extends FluidCheckout {
 		// If selected terminal info is available, use it to replace the default plugin output
 		if ( ! empty( $selected_terminal_info ) ) {
 			// Turn into a string and separate array elements by line breaks (use array_filter to avoid using empty elements)
-			$terminal_location = implode( '<br>', array_filter( $selected_terminal_info ) );
+			$terminal_location = implode( '<br>', array_map( 'esc_html', array_filter( $selected_terminal_info ) ) );
+
+			// Escape shortcode delimiters in the selected terminal info
+			$terminal_location = FluidCheckout_Steps::instance()->escape_shortcode_delimiters( $terminal_location );
 
 			// Prepend translated text to selected terminal info
 			$terminal_location = __( 'Livraison en Point Relais®', 'mondialrelay-wordpress' ) . '<br>' . $terminal_location;

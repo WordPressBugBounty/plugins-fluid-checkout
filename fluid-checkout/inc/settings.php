@@ -300,6 +300,7 @@ class FluidCheckout_Settings extends FluidCheckout_ProfileStorage {
 				// Delayed account creation enabled/disable feature tied to WooCommerce setting `woocommerce_enable_delayed_account_creation`.
 				'fc_pro_delayed_account_creation_section_position'              => 'after_order_overview',
 				'fc_pro_delayed_account_creation_benefits'                      => '',
+				'fc_pro_enable_apply_order_to_profile'                          => 'yes',
 
 				// =============================== WOOCOMMERCE SETTINGS (FOR OVERRIDES) ===============================
 				'woocommerce_enable_guest_checkout'                             => 'yes',

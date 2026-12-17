@@ -49,14 +49,31 @@ class FluidCheckout_AdminDashboardActions extends FluidCheckout {
 
 
 	/**
+	 * Get the plugin files that can be activated from the dashboard.
+	 */
+	public function get_activatable_plugin_files() {
+		$plugin_files = array(
+			'fluid-checkout-pro/fluid-checkout-pro.php',
+			'fc-google-address-autocomplete/fc-google-address-autocomplete.php',
+		);
+
+		/**
+		 * Filters the plugin files that can be activated from the dashboard.
+		 *
+		 * @since 5.1.1
+		 *
+		 * @param array $plugin_files Plugin basenames, such as `fluid-checkout-pro/fluid-checkout-pro.php`.
+		 */
+		return (array) apply_filters( 'fc_activatable_plugin_files', $plugin_files );
+	}
+
+
+
+	/**
 	 * AJAX: activate a locally installed plugin.
 	 */
 	public function ajax_activate_plugin() {
 		$this->verify_ajax_request( 'fc-activate-plugin' );
-
-		if ( ! current_user_can( 'install_plugins' ) && ! current_user_can( 'activate_plugins' ) ) {
-			wp_send_json_error( array( 'message' => __( 'You do not have permission to activate plugins.', 'fluid-checkout' ) ), 403 );
-		}
 
 		$plugin = sanitize_text_field( wp_unslash( $_POST['plugin'] ?? '' ) ); // phpcs:ignore WordPress.Security.NonceVerification.Missing
 
@@ -65,8 +82,19 @@ class FluidCheckout_AdminDashboardActions extends FluidCheckout {
 			wp_send_json_error( array( 'message' => __( 'Missing plugin.', 'fluid-checkout' ) ) );
 		}
 
+		// Bail if the user cannot activate this plugin
+		if ( ! current_user_can( 'activate_plugin', $plugin ) ) {
+			wp_send_json_error( array( 'message' => __( 'You do not have permission to activate plugins.', 'fluid-checkout' ) ), 403 );
+		}
+
+		// Bail if the plugin is not in the list of plugins that can be activated from the dashboard
+		if ( ! in_array( $plugin, $this->get_activatable_plugin_files(), true ) ) {
+			wp_send_json_error( array( 'message' => __( 'This plugin cannot be activated from the dashboard.', 'fluid-checkout' ) ), 403 );
+		}
+
 		$result = activate_plugin( $plugin );
 
+		// Bail if activation failed
 		if ( is_wp_error( $result ) ) {
 			wp_send_json_error( array( 'message' => $result->get_error_message() ) );
 		}

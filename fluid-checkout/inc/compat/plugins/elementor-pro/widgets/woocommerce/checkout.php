@@ -148,8 +148,8 @@ class FluidCheckout_ElementorPRO_Checkout extends Base_Widget {
 		// CHANGE: Removed simulation of guest customer
 		// CHANGE: Removed extra actions and filters
 
-		// Display our Widget.
-		echo do_shortcode( '[woocommerce_checkout]' );
+		// CHANGE: Use the same checkout markup as the replaced checkout block, to prevent processing shortcodes in text typed by customers
+		echo FluidCheckout_CheckoutBlock::instance()->get_checkout_block_markup(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 
 		// CHANGE: Removed extra actions and filters
 		// CHANGE: Removed simulation of guest customer

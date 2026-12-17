@@ -5516,6 +5516,36 @@ msgstr ""
 msgid "Please select a delivery location on the map."
 msgstr "Kies asseblief &#39;n afleweringsligging op die kaart."
 
+#: inc/checkout-steps.php:9477
+msgid ""
+"Password saved for this checkout. Enter a new value only if you want to "
+"change it."
+msgstr ""
+
+#: inc/admin/admin-dashboard-actions.php:92
+msgid "This plugin cannot be activated from the dashboard."
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:283, inc/admin/admin-settings-customer-accounts.php:291
+msgid "Update account from order"
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:285
+msgid ""
+"Let customers update their account with the addresses and contact details "
+"from an order."
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:292
+msgid "Enable updating the account from an order"
+msgstr ""
+
+#: inc/admin/admin-settings-customer-accounts.php:293
+msgid ""
+"Displays a button on the order received and view order pages when the order "
+"details are different from the details saved to the customer's account."
+msgstr ""
+
 #: inc/checkout-coupon-codes.php:275
 msgctxt "Button label for applying coupon codes"
 msgid "Apply"

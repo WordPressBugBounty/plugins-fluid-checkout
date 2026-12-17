@@ -32,6 +32,30 @@ jQuery( function ( $ ) {
 				);
 				// CHANGE: Remove stop checkout logic as it does not apply correctly with Fluid Checkout
 
+			// CHANGE: When the customer types a new password, drop the stored-password marker from the field
+			if (
+				field.is( '#account_password' ) &&
+				field.attr( 'data-fc-password-stored' ) &&
+				'' !== field.val()
+			) {
+				field.removeAttr( 'data-fc-password-stored' );
+				field.removeAttr( 'data-fc-skip-required-when-empty' );
+				field
+					.closest( '.form-row' )
+					.removeClass( 'fc-password-stored' );
+			}
+			// CHANGE: When the customer types a new password, drop the stored-password marker from the field
+
+			// CHANGE: Skip the strength meter when the field is empty but a password is already stored for this checkout
+			if (
+				field.is( '#account_password' ) &&
+				'' === field.val() &&
+				field.attr( 'data-fc-password-stored' )
+			) {
+				return;
+			}
+			// CHANGE: END - Skip the strength meter when the field is empty but a password is already stored for this checkout
+
 			wc_password_strength_meter.includeMeter( wrapper, field );
 
 			// CHANGE: Trigger password strength meter without associating result to a variable

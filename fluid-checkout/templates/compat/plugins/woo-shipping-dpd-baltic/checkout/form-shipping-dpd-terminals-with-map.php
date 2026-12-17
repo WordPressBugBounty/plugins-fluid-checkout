@@ -16,9 +16,11 @@ defined( 'ABSPATH' ) || exit;
 	<?php // CHANGE: Add label to use `label` element and fix markup for required attribute ?>
 	<label for="<?php echo $field_id ?>"><?php echo esc_html( __( 'Choose a Pickup Point', 'woo-shipping-dpd-baltic' ) ); ?>&nbsp;<abbr class="required" aria-label="<?php echo esc_attr( __( '(Required)', 'fluid-checkout' ) ); ?>" title="<?php echo esc_attr( __( 'required', 'woocommerce' ) ); ?>">*</abbr></label>
 	<div class="woocommerce-input-wrapper">
-		<input type="hidden" name="<?php echo esc_attr( $field_name ); ?>" id="<?php echo esc_attr( $field_id ); ?>" value="<?php echo esc_attr( $selected ); ?>">
+		<?php // CHANGE: Escape shortcode delimiters in the selected pickup point ?>
+		<input type="hidden" name="<?php echo esc_attr( $field_name ); ?>" id="<?php echo esc_attr( $field_id ); ?>" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $selected ) ); ?>">
 		<?php // CHANGE: Remove `<br>` element adding unnecessary spacing ?>
-		<span id="dpd-selected-parcel"><?php echo esc_html( $selected_name ); ?></span>
+		<?php // CHANGE: Escape shortcode delimiters in the selected pickup point ?>
+		<span id="dpd-selected-parcel"><?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( $selected_name ) ); ?></span>
 		<a href="#" id="dpd-show-parcel-modal"><?php esc_html_e( 'Show Pickup Points', 'woo-shipping-dpd-baltic' ); ?></a>
 
 		<style>
@@ -128,9 +130,10 @@ defined( 'ABSPATH' ) || exit;
 
 				<div class="form-inline">
 					<div class="form-group">
-						<input name="dpd-modal-address" value="<?php echo esc_attr( WC()->customer->get_shipping_address() ); ?>" type="text" class="form-control" placeholder="<?php echo esc_attr_e( 'Address', 'woo-shipping-dpd-baltic' ); ?>">
-						<label class="dpd-city-label"><?php echo esc_html( WC()->customer->get_shipping_city() ); ?></label>
-						<input type="hidden" name="dpd-modal-city" value="<?php echo esc_attr( WC()->customer->get_shipping_city() ); ?>">
+						<?php // CHANGE: Escape shortcode delimiters in the address typed by customers ?>
+						<input name="dpd-modal-address" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( WC()->customer->get_shipping_address() ) ); ?>" type="text" class="form-control" placeholder="<?php echo esc_attr_e( 'Address', 'woo-shipping-dpd-baltic' ); ?>">
+						<label class="dpd-city-label"><?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_html( WC()->customer->get_shipping_city() ) ); ?></label>
+						<input type="hidden" name="dpd-modal-city" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( WC()->customer->get_shipping_city() ) ); ?>">
 						<a href="#" class="button search-location"><?php echo esc_html_e( 'Search', 'woo-shipping-dpd-baltic' ); ?></a>
 					</div>
 				</div>

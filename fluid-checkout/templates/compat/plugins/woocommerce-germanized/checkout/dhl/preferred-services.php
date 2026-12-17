@@ -11,7 +11,7 @@
  * the readme will list any important changes.
  *
  * @version 3.7.0
- * @fc-version 4.0.6
+ * @fc-version 5.1.1
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -90,7 +90,8 @@ $preferred_day = FluidCheckout_Steps::instance()->get_checkout_field_value_from_
 						<div class="dhl-preferred-service-item dhl-preferred-service-location-data dhl-preferred-service-location-place dhl-hidden">
 							<div class="dhl-preferred-service-title"><?php echo esc_html_x( 'Drop-off location', 'dhl', 'shiptastic-integration-for-dhl' ); ?> <?php echo wc_help_tip( _x( 'Choose a weather-protected and non-visible place on your property, where we can deposit the parcel in your absence.', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?></div>
 							<div class="dhl-preferred-service-data">
-								<input type="text" name="dhl_preferred_location" id="dhl-preferred-location" class="" value="<?php echo esc_attr( $preferred_location ); ?>" maxlength="80" placeholder="<?php echo esc_attr( _x( 'e.g. Garage, Terrace', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?>" />
+								<?php // CHANGE: Escape shortcode delimiters in values entered by customers ?>
+								<input type="text" name="dhl_preferred_location" id="dhl-preferred-location" class="" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $preferred_location ) ); ?>" maxlength="80" placeholder="<?php echo esc_attr( _x( 'e.g. Garage, Terrace', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?>" />
 							</div>
 						</div>
 					<?php endif; ?>
@@ -99,8 +100,9 @@ $preferred_day = FluidCheckout_Steps::instance()->get_checkout_field_value_from_
 						<div class="dhl-preferred-service-item dhl-preferred-service-location-data dhl-preferred-service-location-neighbor dhl-hidden">
 							<div class="dhl-preferred-service-title"><?php echo esc_html_x( 'Neighbor', 'dhl', 'shiptastic-integration-for-dhl' ); ?> <?php echo wc_help_tip( _x( 'Determine a person in your immediate neighborhood whom we can hand out your parcel in your absence. This person should live in the same building, directly opposite or next door.', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?></div>
 							<div class="dhl-preferred-service-data">
-								<input type="text" name="dhl_preferred_location_neighbor_name" id="dhl-preferred-location-neighbor-name" class="" value="<?php echo esc_attr( $preferred_location_neighbor_name ); ?>" maxlength="25" placeholder="<?php echo esc_attr( _x( 'First name, last name of neighbor', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?>" />
-								<input type="text" name="dhl_preferred_location_neighbor_address" id="dhl-preferred-location-neighbor-address" class="" value="<?php echo esc_attr( $preferred_location_neighbor_address ); ?>" maxlength="55" placeholder="<?php echo esc_attr( _x( 'Street, number, postal code, city', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?>" />
+								<?php // CHANGE: Escape shortcode delimiters in values entered by customers ?>
+								<input type="text" name="dhl_preferred_location_neighbor_name" id="dhl-preferred-location-neighbor-name" class="" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $preferred_location_neighbor_name ) ); ?>" maxlength="25" placeholder="<?php echo esc_attr( _x( 'First name, last name of neighbor', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?>" />
+								<input type="text" name="dhl_preferred_location_neighbor_address" id="dhl-preferred-location-neighbor-address" class="" value="<?php echo FluidCheckout_Steps::instance()->escape_shortcode_delimiters( esc_attr( $preferred_location_neighbor_address ) ); ?>" maxlength="55" placeholder="<?php echo esc_attr( _x( 'Street, number, postal code, city', 'dhl', 'shiptastic-integration-for-dhl' ) ); ?>" />
 							</div>
 						</div>
 					<?php endif; ?>
